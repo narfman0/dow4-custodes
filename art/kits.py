@@ -267,7 +267,7 @@ KITS = {
         neckz=(31, 32), headzone=lambda p: (((p[:, 2] > 42.4) & (np.abs(p[:, 0] - .6) < 5.4)) | ((np.abs(p[:, 0] - .6) < 3.3) & (p[:, 1] < 2.6) & (p[:, 2] > 38)) | ((p[:, 1] > 6.8) & (np.abs(p[:, 0] - .8) < 4.6) & (p[:, 2] > 31.4))) * (p[:, 1] > -9.5) * 1.,
         cloth=lambda q, s, J: ((np.abs(q[:, 0] - .8) < 3.4) & (q[:, 2] > 7.6) & (q[:, 2] < 22) & (q[:, 1] < -4)) | (q[:, 0] < -11.5) | ((q[:, 1] > 5) & (q[:, 0] < 1.6) & (q[:, 2] > 5.5)) | ((q[:, 1] > 3.6) & (q[:, 0] < 0) & (q[:, 2] > 3)),
         zones=captain, clips=GK_CLIPS + ["fire_spear"], clipfrom=[("custodian_guard", "fire_spear")], butt={"R": ((-7.6, -13.6, 32.6), (0, -.068, -1), 6, .72)},
-        map={"idle": ["idle_1", "idle_2", "idle_3"], "move": ["run_stormbolter_1", "run_stormbolter_2"], "melee": ["melee_1_halberd", "melee_2_halberd", "melee_3_halberd"], "fire": ["fire_spear"], "die": ["die_1", "die_2", "die_3"], "height": None}),
+        map={"idle": ["idle_1", "idle_2", "idle_3"], "move": ["run_stormbolter_1", "run_stormbolter_2"], "melee": ["melee_1_halberd", "melee_2_halberd", "melee_3_halberd"], "fire": ["fire_spear"], "die": ["die_2", "die_3"], "height": None}),
     "trajann": dict(
         size=1.5, rig="grey_knight", sc=.047, budget=30000, swing=.2, voxel=.006, cap=700000,
         parts={"body": dict(file="traj/body_fix3.stl", role="fused"), "head": dict(file="traj/head_v3_fix.stl", role="head"), "axe": dict(file="traj/axe_fix.stl", role="handR")},
@@ -278,7 +278,7 @@ KITS = {
         padbone={}, padr=9, legr=(3.8, 4.4, 4.4), footr=5, armr=(3.4, 2.9), armin=-1., armzone=lambda p, s: ss(np.abs(p[:, 0]), 6.6, 7.8) * (p[:, 1] < 5) * ((p[:, 2] < 40.5) | (p[:, 1] < -2.5)),
         cloth=lambda q, s, J: (q[:, 1] > 6 + 3 * (q[:, 2] < 4)) | (np.abs(q[:, 0]) > 13) | ((np.abs(q[:, 0]) < 4) & (q[:, 1] < -2)),
         zones=trajann, clips=GK_CLIPS + ["fire_spear"], clipfrom=[("custodian_guard", "fire_spear")], butt={"R": ((-13, -6.7, 38.7), (0, 0, -1), 6, .66)},
-        map={"idle": ["idle_1", "idle_2", "idle_3"], "move": ["run_stormbolter_1", "run_stormbolter_2"], "melee": ["melee_1_halberd", "melee_2_halberd", "melee_3_halberd"], "fire": ["fire_spear"], "die": ["die_1", "die_2", "die_3"], "height": None}),
+        map={"idle": ["idle_1", "idle_2", "idle_3"], "move": ["run_stormbolter_1", "run_stormbolter_2"], "melee": ["melee_1_halberd", "melee_2_halberd", "melee_3_halberd"], "fire": ["fire_spear"], "die": ["die_2", "die_3"], "height": None}),
 }
 a = KITS["allarus"]
 KITS["allarus_captain"] = dict(a, size=1.5, budget=27000, zones=allarus_captain, waist=(27.6, 29),
@@ -287,7 +287,8 @@ KITS["allarus_captain"] = dict(a, size=1.5, budget=27000, zones=allarus_captain,
 KITS["allarus_captain"]["J"] = dict(a["J"], farmR=(1, -23, 36.3), handR=(-3, -30.5, 44.3), tipR=(-3.8, -32, 46))
 KITS["allarus_captain"]["hold"] = {"R": dict(a["hold"]["R"], tip=tuple(AXT), edge=tuple(AXE), line=((-4.2, -47, 13.3), (-3, -23, 58.3)), grip=(-3.6, -30.8, 45.1), r=14, keep=lambda p: (((p - np.array((-3.6, -30.8, 45.1))) @ AXT) > 2) | (((p - np.array((-3.6, -30.8, 45.1))) @ AXT) < -2.8) & (p[:, 0] < .5))}
 KITS["allarus_captain"]["butt"] = {"R": ((-3.6, -30.8, 45.1), tuple(-AXT), 6, .75)}
-KITS["knight_centura"] = dict(KITS["vigilator"], size=1.12, zones=centura)
+KITS["allarus_captain"]["map"] = {"idle": ["idle_01", "idle_02", "idle_04"], "move": ["run_1", "run_2"], "melee": ["melee_006", "melee_007", "melee_008"], "fire": ["fire_stormbolter"], "die": ["die_02", "die_1"], "height": None}
+KITS["knight_centura"] = dict(KITS["vigilator"], size=1.12, zones=centura, map={"height": None, "die": ["die_1", "die_3"]})
 
 # made by vehicles/ and dreads/ : what the pack's mapping says about them. "of": the model file of another entry
 _t = lambda **a: dict({"idle": ["idle_1"], "move": ["move_1"], "fire": ["fire_1"], "die": ["die_1"], "melee": [], "aim": [{"yaw": "turret", "pitch": ["gun"]}], "lift": None, "_note": None}, **a)
