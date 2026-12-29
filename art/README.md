@@ -2,7 +2,7 @@
 
 Sculpts, rigs, bakes and finished models are not in this repository (`CREDITS.md` names the makers). What is here rebuilds them.
 
-1. Kits: `ssh srv python3 - < pull.py [folder ...] | tar xz -C kits` unpacks only the parts used. `kits/sos1`: `obj2stl.py` joins the pieces of
+1. Kits: `KIT_ARCHIVES=<folder with the kit zips> python3 pull.py [folder ...] | tar xz -C kits` unpacks only the parts used. `kits/sos1`: `obj2stl.py` joins the pieces of
    `vigilator5fixed.obj`, `turn.py` stands it up and doubles it to `sister.stl`.
 2. Rigs: `rigs/` = `grey_knight`, `purifier`, `purgation`, `terminator` (from `dow4-inquisition/out/glb`), `prosecutor`, `vigilator`
    (this pack's own base conversion, `pack/sources.json`), `bld_hq` (`out/remake`).

@@ -1,7 +1,7 @@
 #!/usr/bin/python3
 """install.py <model> [mapping key=json value ...]: put a fitted kit model into the pack.
 
-Fetches out/<model>.glb and .share.npy from the build machine (KITHOST, default 9900x; "" = this one), stores the GLB as
+Fetches out/<model>.glb and .share.npy from the build machine (KITHOST, not set = this one), stores the GLB as
 out/glb/kit_<model>.glb, points pack/mapping.json at it ("source"), builds the .tyrm and the Army Painter shares (.paint),
 and prints how far each repaint moves the colours. Clip names come from art/kits.py.
 """
@@ -11,7 +11,7 @@ from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__)); REPO = os.path.dirname(HERE)
 TOOLS = os.environ.get("TOOLS", os.path.expanduser("~/workspace/dow4-factions-custodes/tools")); sys.path[:0] = [TOOLS, HERE]
 import pack_paint, kits  # noqa: E402
-LUM = np.array([.2126, .7152, .0722], np.float32); HOST = os.environ.get("KITHOST", "9900x")
+LUM = np.array([.2126, .7152, .0722], np.float32); HOST = os.environ.get("KITHOST", "")
 
 def base(glb):
     b = open(glb, "rb").read(); L = struct.unpack("<I", b[12:16])[0]; d = json.loads(b[20:20 + L]); o = 28 + L

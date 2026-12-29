@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Adeptus Custodes** as its own entry in the
 skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
-**Status:** experimental. Its AI wins check matches; nobody has played it by hand yet.
+**Status:** experimental. Its AI won its check match; nobody has played it by hand yet.
 
 <!-- base -->
 ![Adeptus Custodes: units and buildings in the game](docs/base.jpg)

@@ -1,6 +1,6 @@
 
-import zipfile,sys,io,tarfile
-R="/media/data/Media/Art/Warhammer 40000/Adeptus Custodes/"
+import zipfile,sys,io,os,tarfile
+R=os.environ["KIT_ARCHIVES"].rstrip("/")+"/"
 W=[("02_Troops/Custodian Guard (Spear) [jimsbeanz].zip","g2",["cus2_body","cus2_head","cus2_L","cus2_R"]),
 ("02_Troops/Custodian Guard (Sword and Shield) [jimsbeanz].zip","g3",["cus03_"]),
 ("03_Elite/Custodian Warden (Spear) [jimsbeanz].zip","g1",["cus_"]),
