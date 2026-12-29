@@ -1,0 +1,16 @@
+LocalInfo =
+{
+	badge_name = "inquisition_daemonhunt_race/lodge_destructio_badge",
+	associated_race = "inquisition_daemonhunt_race",
+	banner_name = "inquisition_daemonhunt_race/lodge_destructio_banner",
+}
+UnitCustomization =
+{
+	pattern_name = "default",
+	force_name = "Solar Watch",
+	Eyes = { r = 170, g = 20, b = 16, },
+	Weapons = { r = 190, g = 150, b = 80, },
+	Primary = { r = 206, g = 196, b = 170, },
+	Trim = { r = 206, g = 160, b = 72, },
+	Secondary = { r = 196, g = 110, b = 24, },
+}

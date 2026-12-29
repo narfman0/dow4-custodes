@@ -1,0 +1,77 @@
+{
+ "ids": {
+  "_infiltrat": [],
+  "_asintercessor": [],
+  "_intercessor": [
+   "gk_knight"
+  ],
+  "_infernus": [
+   "gk_knight"
+  ],
+  "_eradic": [
+   "gk_knight"
+  ],
+  "_bladeguard": [
+   "gk_knight"
+  ],
+  "_eliminator": [
+   "gk_knight"
+  ],
+  "_asintjumppack": [
+   "gk_knight"
+  ],
+  "_outrider": [
+   "gk_knight"
+  ],
+  "_terminator": [
+   "gk_terminator"
+  ],
+  "_dreadnoughtrdm": [
+   "gk_dreadnought"
+  ],
+  "_invictor": [
+   "gk_dreadnought"
+  ],
+  "_gladiator": [
+   "gk_landraider",
+   "landraider"
+  ],
+  "_repulsorexec": [
+   "gk_landraider",
+   "landraider"
+  ],
+  "_termcptuniq": [
+   "gk_commander"
+  ],
+  "_phoboscptuniq": [
+   "gk_commander"
+  ],
+  "_chaplainuniq": [
+   "gk_commander"
+  ],
+  "_primarch": [
+   "gk_commander"
+  ],
+  "_chflibruniq": [],
+  "unit_cus_trajann": [
+   "gk_commander"
+  ],
+  "unit_cus_shield_captain": [
+   "gk_commander"
+  ],
+  "unit_cus_allarus_captain": [
+   "gk_commander"
+  ],
+  "unit_cus_dawneagle_captain": [
+   "gk_commander"
+  ],
+  "unit_cus_knight_centura": []
+ },
+ "default": [
+  "gk_knight"
+ ],
+ "buildings": {
+  "voice": "buildings",
+  "events": []
+ }
+}

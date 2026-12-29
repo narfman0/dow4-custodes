@@ -1,0 +1,16 @@
+LocalInfo =
+{
+	badge_name = "inquisition_daemonhunt_race/lodge_destructio_badge",
+	associated_race = "inquisition_daemonhunt_race",
+	banner_name = "inquisition_daemonhunt_race/lodge_destructio_banner",
+}
+UnitCustomization =
+{
+	pattern_name = "default",
+	force_name = "Sisters of Silence",
+	Eyes = { r = 170, g = 20, b = 16, },
+	Weapons = { r = 190, g = 150, b = 80, },
+	Primary = { r = 150, g = 154, b = 162, },
+	Trim = { r = 206, g = 160, b = 72, },
+	Secondary = { r = 124, g = 14, b = 18, },
+}

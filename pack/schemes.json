@@ -1,0 +1,9 @@
+[
+  {"id": "auric", "name": "Shield Host", "primary": [178, 122, 40], "secondary": [124, 14, 18], "trim": [222, 176, 84]},
+  {"id": "aquilanshield", "name": "Aquilan Shield", "primary": [178, 122, 40], "secondary": [70, 26, 96], "trim": [222, 176, 84]},
+  {"id": "dreadhost", "name": "Dread Host", "primary": [178, 122, 40], "secondary": [22, 20, 22], "trim": [222, 176, 84]},
+  {"id": "emissariesimperatus", "name": "Emissaries Imperatus", "primary": [178, 122, 40], "secondary": [214, 206, 186], "trim": [222, 176, 84]},
+  {"id": "shadowkeepers", "name": "Shadowkeepers", "primary": [38, 36, 40], "secondary": [92, 12, 16], "trim": [196, 146, 62]},
+  {"id": "silversilence", "name": "Sisters of Silence", "primary": [150, 154, 162], "secondary": [124, 14, 18], "trim": [206, 160, 72]},
+  {"id": "solarwatch", "name": "Solar Watch", "primary": [206, 196, 170], "secondary": [196, 110, 24], "trim": [206, 160, 72]}
+]
