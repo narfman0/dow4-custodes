@@ -571,18 +571,251 @@
         "idle"
       ],
       "height": 10.3
+    },
+    "guard_pyrithite": {
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "run_stormbolter_1",
+        "run_stormbolter_2"
+      ],
+      "melee": [
+        "melee_1_halberd",
+        "melee_2_halberd",
+        "melee_3_halberd"
+      ],
+      "fire": [
+        "fire_spear"
+      ],
+      "die": [
+        "die_1",
+        "die_2",
+        "die_3"
+      ],
+      "moveSpeed": 6.0,
+      "source": "kit_guard_pyrithite",
+      "height": 3.07
+    },
+    "guard_vexilla": {
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "run_stormbolter_1",
+        "run_stormbolter_2"
+      ],
+      "melee": [
+        "melee_1_halberd",
+        "melee_2_halberd",
+        "melee_3_halberd"
+      ],
+      "fire": [
+        "fire_spear"
+      ],
+      "die": [
+        "die_1",
+        "die_2",
+        "die_3"
+      ],
+      "moveSpeed": 6.0,
+      "source": "kit_guard_vexilla",
+      "height": 3.16
+    },
+    "sentinel_leader": {
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "move_run_1"
+      ],
+      "melee": [
+        "melee_attack_1",
+        "melee_attack_2",
+        "melee_attack_3"
+      ],
+      "fire": [
+        "idle_firing"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ],
+      "moveSpeed": 4.0,
+      "source": "kit_sentinel_leader",
+      "height": 2.87,
+      "_cardYaw": -25
+    },
+    "warden_leader": {
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "run_stormbolter_1",
+        "run_stormbolter_2"
+      ],
+      "melee": [
+        "melee_1_halberd",
+        "melee_2_halberd",
+        "melee_3_halberd"
+      ],
+      "fire": [
+        "fire_spear"
+      ],
+      "die": [
+        "die_2",
+        "die_3"
+      ],
+      "moveSpeed": 6.0,
+      "source": "kit_warden_leader",
+      "height": 3.08
+    },
+    "sagittarum_leader": {
+      "idle": [
+        "idle_1_psycannon",
+        "idle_2_psycannon"
+      ],
+      "move": [
+        "run_1_psycannon"
+      ],
+      "melee": [
+        "melee_attack_2"
+      ],
+      "fire": [
+        "idle_firing_psycannon"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ],
+      "moveSpeed": 7.7,
+      "source": "kit_sagittarum_leader",
+      "height": 2.44,
+      "_cardYaw": -75
+    },
+    "venatari_leader": {
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "run_stormbolter_1",
+        "run_stormbolter_2"
+      ],
+      "melee": [
+        "melee_1_halberd",
+        "melee_2_halberd",
+        "melee_3_halberd"
+      ],
+      "fire": [
+        "fire_spear"
+      ],
+      "die": [
+        "die_1",
+        "die_2",
+        "die_3"
+      ],
+      "moveSpeed": 6.0,
+      "source": "kit_venatari_leader",
+      "height": 3.22
+    },
+    "allarus_leader": {
+      "idle": [
+        "idle_01",
+        "idle_02",
+        "idle_04"
+      ],
+      "move": [
+        "run_2"
+      ],
+      "melee": [
+        "melee_006",
+        "melee_007",
+        "melee_008"
+      ],
+      "fire": [
+        "fire_stormbolter"
+      ],
+      "die": [
+        "die_02",
+        "die_1"
+      ],
+      "moveSpeed": 4.8,
+      "source": "kit_allarus_leader",
+      "height": 3.81,
+      "_cardYaw": -60
+    },
+    "prosecutor_leader": {
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "move"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ],
+      "fire": [
+        "idle_aim_fire"
+      ],
+      "moveSpeed": 7.7,
+      "source": "kit_prosecutor_leader",
+      "height": 2.45
+    },
+    "vigilator_leader": {
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "run"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "idle_fire_boltpistol"
+      ],
+      "die": [
+        "die_1",
+        "die_2",
+        "die_3"
+      ],
+      "moveSpeed": 4.0,
+      "source": "kit_vigilator_leader",
+      "height": 2.28
     }
   },
   "units": {
     "spm_intercessor*": "custodian_guard",
     "mod_spm_intercessor*": "custodian_guard",
     "cus_intercessor*": "custodian_guard",
-    "spm_intercessorsgt*": "custodian_guard",
-    "mod_spm_intercessorsgt*": "custodian_guard",
+    "spm_intercessorsgt*": "guard_vexilla",
+    "mod_spm_intercessorsgt*": "guard_vexilla",
     "cus_intercessorsgt*": "custodian_guard",
-    "spm_infernus*": "custodian_guard",
-    "mod_spm_infernus*": "custodian_guard",
-    "cus_infernus*": "custodian_guard",
+    "spm_infernus*": "guard_pyrithite",
+    "mod_spm_infernus*": "guard_pyrithite",
+    "cus_infernus*": "guard_pyrithite",
     "spm_bladeguard*": "custodian_sentinel",
     "mod_spm_bladeguard*": "custodian_sentinel",
     "cus_bladeguard*": "custodian_sentinel",
@@ -647,6 +880,22 @@
     "bdg_cus_powergenerator*": "bld_generator",
     "bdg_cus_powernode*": "bld_powernode",
     "bdg_cus_turretsmall*": "bld_turret",
-    "bdg_cus_turretlarge*": "bld_bunker"
+    "bdg_cus_turretlarge*": "bld_bunker",
+    "spm_intercessor_pyreblaster*": "guard_pyrithite",
+    "mod_spm_intercessor_pyreblaster*": "guard_pyrithite",
+    "spm_bladeguardsgt*": "sentinel_leader",
+    "mod_spm_bladeguardsgt*": "sentinel_leader",
+    "spm_eradicsgt*": "warden_leader",
+    "mod_spm_eradicsgt*": "warden_leader",
+    "spm_eliminatorsgt*": "sagittarum_leader",
+    "mod_spm_eliminatorsgt*": "sagittarum_leader",
+    "spm_asintjumppacksgt*": "venatari_leader",
+    "mod_spm_asintjumppacksgt*": "venatari_leader",
+    "spm_terminatorsgt*": "allarus_leader",
+    "mod_spm_terminatorsgt*": "allarus_leader",
+    "spm_infiltratsgt*": "prosecutor_leader",
+    "mod_spm_infiltratsgt*": "prosecutor_leader",
+    "spm_asintercessorsgt*": "vigilator_leader",
+    "mod_spm_asintercessorsgt*": "vigilator_leader"
   }
 }

@@ -303,3 +303,41 @@ _w = lambda a, b: {"move": ["walk_1"], "moveSpeed": a, "run": ["walk_2"], "runSp
 MOVE = {"custodian_guard": _g(6.0), "custodian_warden": _g(6.0), "venatari": _g(6.0), "custodian_sentinel": _g(4.0), "sagittarum": _g(7.7), "prosecutor": _g(7.7), "vigilator": _g(4.0), "knight_centura": _g(4.5),
         "shield_captain": _g(6.5), "trajann": _g(7.8), "allarus": {"move": ["run_2"], "moveSpeed": 4.8}, "allarus_captain": {"move": ["run_2"], "moveSpeed": 5.1}, "achillus": _w(2.2, 4.2), "telemon": _w(2.0, 3.7),
         "pallas": {"aim": [{"yaw": "turret", "pitch": ["gun"], "arc": 8}]}}  # its cannons lie beside the keel
+
+# squad leaders and the flame spear: the troopers' kits with other parts. Leaders wear white where the squad wears crimson
+def pale(f, also=()):                               # the same zones, plume and cloth in white; "also": parts with a fixed zone
+    def g(n, p, r, W, I):
+        if n in dict(also): return dict(also)[n](n, p, r, W, I)
+        k, z = f(n, p, r, W, I); return ["white" if a in ("plume",) else a for a in k], z
+    return g
+def bare(n, p, r, W, I): x, y, z = p.T; t = (z - z.min()) / np.ptp(z); b = (y - y.min()) / np.ptp(y); return Zo(p, "skin").on(t < .36, "gold").on((t > .86) | ((t > .62) & (b > .62)), "hair").out()
+def vexilla(n, p, r, W, I):
+    x, y, z = p.T
+    if n != "armR": return warden(n, p, r, W, I)
+    h = W[:, I("handR")] > .5; return Zo(p, "gold").on(h & (z < 50), "gold2").on(h & (np.abs(z - 21.5) < 4), "gold").on(h & (z > 32.4) & (z < 52.6) & (y < -14.1) & (np.abs(x + 8.6) < 4.2), "red").on(h & (z > 52.6), "gold").on(h & (np.abs(z - 28.6) < 2.6), "gold").out()
+def pyrithite(n, p, r, W, I):
+    if n != "armR": return spear_guard(n, p, r, W, I)
+    x, y, z = p.T; h = W[:, I("handR")] > .5; return Zo(p, "gold").on(h & (y < -4), "black").on(h & (y > 2), "black").on(h & (y > 14), "gold").on(h & (y < -4) & (z < 18.6) & (y > -13), "gold2").on(h & (y < -12.6) & (z < 18.2), "steel").on(h & (y < -5) & (z < 13.8), "steel").out()
+_v = lambda n, **k: dict(KITS[n], **k); _p = lambda n, **k: dict(KITS[n]["parts"], **k); _j = lambda n, **k: dict(KITS[n]["J"], **k)
+KITS["guard_pyrithite"] = _v("custodian_guard", clips=GK_CLIPS + ["fire_spear"], zones=pyrithite, clipfrom=[("custodian_guard", "fire_spear")],
+    parts=_p("custodian_guard", armR=dict(file="pyr/Pyrithite_Spear.stl", role="armR", off=(1.9, 1.3, -1.9), tris=1.3)), J=_j("custodian_guard", uarmR=(-6.7, -1.7, 32.1), farmR=(-9.4, -.4, 26.1), handR=(-10.1, -2.1, 21.4), tipR=(-10.1, -2.7, 18.8)),
+    hold={"R": dict(HALBERD, tip=(0, -1, -.03), edge=(0, 0, -1), line=((-10.1, 27, 19.6), (-10.1, -30, 18.6)), grip=(-10.1, -2.6, 19.2), loose=1, r=12, fist=2.4, core=1.5, keep=lambda p: (p[:, 2] < 20.4) | (p[:, 1] < -7) & (p[:, 2] < 25) | (p[:, 1] > 6) & (p[:, 2] < 23))}, butt={"R": ((-10.1, -2.6, 19.2), (0, 1, .03), 6, .8)})
+KITS["guard_pyrithite"].pop("aimclip")
+KITS["guard_vexilla"] = _v("custodian_warden", zones=pale(vexilla), parts=_p("custodian_warden", armR=dict(file="vex/Banner_thingy_fixed.stl", role="armR", voxel=.006, tris=1.3)), J=_j("custodian_warden", farmR=(-10.6, -3.6, 28.4), handR=(-9.4, -9, 28.8), tipR=(-8.8, -12.6, 28.8)),
+    hold={"R": dict(HALBERD, tip=(0, 0, 1), edge=(0, -1, 0), line=((-8.6, -12.9, 0), (-8.6, -12.9, 69)), grip=(-8.6, -12.9, 28.6), loose=1, r=20, fist=2.4, core=1.6, keep=lambda p: p[:, 1] < -10.4)}, butt={"R": ((-8.6, -12.9, 28.6), (0, 0, -1), 6, .72)})
+KITS["warden_leader"] = _v("shield_captain", size=1.17, budget=22000, zones=pale(captain))
+KITS["sentinel_leader"] = _v("custodian_sentinel", zones=pale(sentinel, dict(head=bare)), parts=_p("custodian_sentinel", head=dict(file="al1/Head_NoHelmet.stl", role="head", off=(-8.5, 16, -5.4), tris=1.5)))
+KITS["sagittarum_leader"] = _v("sagittarum", zones=pale(sagit, dict(head=bare)), parts=_p("sagittarum", head=dict(file="ven/Venatari_Head_Hair.stl", role="head", off=(-.5, -21.3, -3.4), tris=1.5)))
+KITS["venatari_leader"] = _v("venatari", zones=pale(venat, dict(head=lambda n, p, r, W, I: Zo(p, "white").out())), parts=_p("venatari", head=dict(file="ven/Venatari_Helmet_Skull.stl", role="head", voxel=.005, tris=1.3), padL=dict(file="ven/Venatari_Pauldron_L_V3.stl", role="padL"), padR=dict(file="ven/Venatari_Pauldron_L_V3.stl", role="padR", mir=True, off=(.6, 0, 0))))
+KITS["allarus_leader"] = _v("allarus", zones=pale(lambda n, p, r, W, I: allarus_captain(n, p, r, W, I) if n in ("armR",) else allarus(n, p, r, W, I), dict(head=bare)), J=KITS["allarus_captain"]["J"], hold=KITS["allarus_captain"]["hold"], butt=KITS["allarus_captain"]["butt"],
+    parts=_p("allarus", head=dict(file="al1/Head_NoHelmet.stl", role="head", off=(0, 2.4, 0), tris=1.5), armR=KITS["allarus_captain"]["parts"]["armR"]))
+KITS["venatari_leader"]["zones"] = pale(lambda n, p, r, W, I: (lambda k, z: (["white" if a == "gold2" and n[:4] == "wing" else a for a in k], z))(*venat(n, p, r, W, I)), dict(head=lambda n, p, r, W, I: Zo(p, "white").out()))
+# Sisters: her own head goes, a plumed helmet of the other kit takes its place (helmc.stl, helma.stl: turn.py, see README)
+HC, HA = np.array((-2.2, 47.4, 36.2)), np.array((2., -.8, 39.6))
+def helm_c(n, p, r, W, I): x, y, z = (p - HC).T; return Zo(p, "skin").on((z < 4.9) & (y < -24.4), "steel").on((z > 7.3) | (y > -22.4), "white").out()
+def helm_a(n, p, r, W, I): x, y, z = (p - HA).T; return Zo(p, "steel").on((z > 6.3) | (y > -5.6), "white").out()
+_k = KITS["vigilator"]["parts"]["body"]["cut"]
+KITS["prosecutor_leader"] = _v("prosecutor", zones=pale(prosecutor, dict(head=helm_c)), parts=_p("prosecutor", body=dict(KITS["prosecutor"]["parts"]["body"], cut=lambda p, r: ~(((p[:, 2] < 22.6) & (p[:, 0] > 3.2) & (p[:, 1] < 25.8)) | ((p[:, 2] > 39) & (np.abs(p[:, 0] + 1.9) < 4)))), head=dict(file="sis/helmc.stl", role="head", off=tuple(HC), tris=1.6)))
+KITS["vigilator_leader"] = _v("vigilator", voxel=0, zones=pale(vigilator, dict(head=helm_a)), parts=_p("vigilator", body=dict(file="sos1/sister.stl", role="fused", solid=.07, biggest=1, cut=lambda p, r: _k(p, r) & ~(((p[:, 2] > 40.3) & (np.abs(p[:, 0] - .3) < 6)) | ((p[:, 1] > -3.2) & (p[:, 2] > 33.6)))), head=dict(file="sis/helma.stl", role="head", off=tuple(HA), tris=1.6)))
+MOVE.update({k: MOVE[b] for k, b in (("guard_pyrithite", "custodian_guard"), ("guard_vexilla", "custodian_warden"), ("warden_leader", "custodian_warden"), ("sentinel_leader", "custodian_sentinel"), ("sagittarum_leader", "sagittarum"), ("venatari_leader", "venatari"), ("allarus_leader", "allarus"),
+             ("prosecutor_leader", "prosecutor"), ("vigilator_leader", "vigilator"))})

@@ -60,6 +60,19 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | Sentinel Turret | `bdg_spm_turretsmall*` |
 | Auric Bunker | `bdg_spm_turretlarge*` |
 
+## Squad leaders
+
+Leaders stand out from their squads by white plumes, bare heads or other weapons.
+
+| Squad | Its leader |
+|---|---|
+| Custodian Guard | carries the Vexilla, the winged banner |
+| Custodian Guard (Sentinel Blades), Sagittarum Guard | bare-headed |
+| Custodian Wardens | Castellan Axe and Misericordia dagger |
+| Venatari Custodians | white skull helmet and white wing crests |
+| Allarus Custodians | bare-headed, white plume, Castellan Axe |
+| Prosecutors, Vigilators | plumed helmet |
+
 ## Install
 
 1. Install the **DoW4 BepInEx Pack** from Nexus Mods and start the game once.
@@ -113,7 +126,7 @@ is by KING Art Games.
 
 ## State on 2026-12-29
 
-- **Models:** all 30 photographed in the game; all units but the Coronus also filmed in battle.
+- **Models:** 39, all photographed in the game; every unit but the Coronus also filmed in battle, squad leaders included.
 - **Skirmish AI:** check match **won** in about 5 minutes (this faction on VeryHard with two stock allies against three VeryEasy opponents,
   one map). In even matches, all six armies on VeryHard, one was decided: a loss after 11 minutes. On Medium the Space Marine AI this one is built on
   builds very little: pick VeryHard for a Custodes opponent.

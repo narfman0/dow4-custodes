@@ -197,7 +197,24 @@
   "res_cus_walkers_health_2": "Blessed Sarcophagus II",
   "res_cus_weaponbuff_flamethrowers_1": "Blessed Promethium",
   "res_cus_production2_productionspeed_terminator": "Swift Terminator Muster",
-  "res_cus_productionspeed_prod1": "Rapid Muster"
+  "res_cus_productionspeed_prod1": "Rapid Muster",
+  "bdg_cus_droppod": "Orbital Drop Pod",
+  "upg_cus_powergenerator": "Plasma Generator",
+  "upg_cus_chflibruniq_attach_buff": "Centura's Vigil",
+  "upg_cus_chflibruniq_attach_buff_boost": "Vigil: Witch Hunt",
+  "upg_cus_chflibruniq_attach_buff_defensive": "Vigil: Null Ward",
+  "upg_cus_chaplainuniq_attach_buff": "Dawneagle Escort",
+  "upg_cus_chaplainuniq_attackers_debuff": "Blinding Speed",
+  "upg_cus_phoboscptuniq_attach_buff": "Captain's Shield Host",
+  "upg_cus_phoboscptuniq_attach_buff_stealth": "Shield Host: Unseen",
+  "upg_cus_phoboscptuniq_target_debuff": "Marked by the Emperor",
+  "upg_cus_termcptuniq_attach_buff": "Allarus Conclave",
+  "upg_cus_termcptuniq_attach_buff_toughness": "Conclave: Unyielding",
+  "upg_cus_termcptuniq_attach_bonus": "Conclave: Oathbound",
+  "upg_cus_termcptuniq_passive_defence": "Auramite Plate",
+  "upg_cus_termcptuniq_melee_passive": "Master of Ka'tah",
+  "res_cus_outrider_meleedamage_1": "Honed Interceptor Lances",
+  "res_cus_repulsor": "Coronus Grav-Carrier"
  },
  "words": [
   [

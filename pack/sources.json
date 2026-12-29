@@ -5,9 +5,7 @@
   "custodian_guard": {
    "source": "id_grey_knight",
    "donor": [
-    "intercessor",
-    "intercessorsgt",
-    "infernus"
+    "intercessor"
    ],
    "args": "--show grey_knight_head,grey_knight_torso,grey_knight_shoulder_pad_left,grey_knight_shoulder_pad_right,grey_knight_storm_bolter,grey_knight_hallebarde2,sceau_halberd,sceau_torso_r,sceau_leg_l --clips idle_1,idle_2,idle_3,run_stormbolter_1,run_stormbolter_2,melee_1_halberd,melee_2_halberd,melee_3_halberd,stormbolter_fire_idle,stormbolter_fire_idle_2,die_1,die_2,die_3",
    "mapping": {
@@ -36,9 +34,6 @@
      "die_3"
     ]
    },
-   "keys": [
-    "cus_infernus*"
-   ],
    "gild": true
   },
   "custodian_sentinel": {
@@ -914,6 +909,300 @@
      "idle"
     ]
    }
+  },
+  "guard_pyrithite": {
+   "source": "id_grey_knight",
+   "donor": [
+    "infernus"
+   ],
+   "args": "--show grey_knight_head,grey_knight_torso,grey_knight_shoulder_pad_left,grey_knight_shoulder_pad_right,grey_knight_storm_bolter,grey_knight_hallebarde2,sceau_halberd,sceau_torso_r,sceau_leg_l --clips idle_1,idle_2,idle_3,run_stormbolter_1,run_stormbolter_2,melee_1_halberd,melee_2_halberd,melee_3_halberd,stormbolter_fire_idle,stormbolter_fire_idle_2,die_1,die_2,die_3",
+   "mapping": {
+    "height": 3.1,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "run_stormbolter_1",
+     "run_stormbolter_2"
+    ],
+    "melee": [
+     "melee_1_halberd",
+     "melee_2_halberd",
+     "melee_3_halberd"
+    ],
+    "fire": [
+     "stormbolter_fire_idle",
+     "stormbolter_fire_idle_2"
+    ],
+    "die": [
+     "die_1",
+     "die_2",
+     "die_3"
+    ]
+   },
+   "gild": true,
+   "keys": [
+    "cus_infernus*",
+    "spm_intercessor_pyreblaster*",
+    "mod_spm_intercessor_pyreblaster*"
+   ]
+  },
+  "guard_vexilla": {
+   "source": "id_grey_knight",
+   "donor": [
+    "intercessorsgt"
+   ],
+   "args": "--show grey_knight_head,grey_knight_torso,grey_knight_shoulder_pad_left,grey_knight_shoulder_pad_right,grey_knight_storm_bolter,grey_knight_hallebarde2,sceau_halberd,sceau_torso_r,sceau_leg_l,grey_knights_pagne,grey_knights_encensoir --clips idle_1,idle_2,idle_3,run_stormbolter_1,run_stormbolter_2,melee_1_halberd,melee_2_halberd,melee_3_halberd,stormbolter_fire_idle,stormbolter_fire_idle_2,die_1,die_2,die_3",
+   "mapping": {
+    "height": 3.15,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "run_stormbolter_1",
+     "run_stormbolter_2"
+    ],
+    "melee": [
+     "melee_1_halberd",
+     "melee_2_halberd",
+     "melee_3_halberd"
+    ],
+    "fire": [
+     "stormbolter_fire_idle",
+     "stormbolter_fire_idle_2"
+    ],
+    "die": [
+     "die_1",
+     "die_2",
+     "die_3"
+    ]
+   },
+   "gild": true
+  },
+  "sentinel_leader": {
+   "source": "gknight_champion",
+   "donor": [
+    "bladeguardsgt"
+   ],
+   "args": "--show company_champion,champion_shield,icon,object02,power_sword --clips idle_1,idle_2,idle_3,move_run_1,melee_attack_1,melee_attack_2,melee_attack_3,idle_firing,die_1,die_2",
+   "mapping": {
+    "height": 3.15,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "move_run_1"
+    ],
+    "melee": [
+     "melee_attack_1",
+     "melee_attack_2",
+     "melee_attack_3"
+    ],
+    "fire": [
+     "idle_firing"
+    ],
+    "die": [
+     "die_1",
+     "die_2"
+    ]
+   },
+   "gild": true
+  },
+  "warden_leader": {
+   "source": "id_grey_knight",
+   "donor": [
+    "eradicsgt"
+   ],
+   "args": "--show grey_knight_head,grey_knight_torso,grey_knight_shoulder_pad_left,grey_knight_shoulder_pad_right,grey_knight_storm_bolter,grey_knight_hallebarde2,sceau_halberd,sceau_torso_r,sceau_leg_l,grey_knights_pagne,grey_knights_encensoir --clips idle_1,idle_2,idle_3,run_stormbolter_1,run_stormbolter_2,melee_1_halberd,melee_2_halberd,melee_3_halberd,stormbolter_fire_idle,stormbolter_fire_idle_2,die_1,die_2,die_3",
+   "mapping": {
+    "height": 3.15,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "run_stormbolter_1",
+     "run_stormbolter_2"
+    ],
+    "melee": [
+     "melee_1_halberd",
+     "melee_2_halberd",
+     "melee_3_halberd"
+    ],
+    "fire": [
+     "stormbolter_fire_idle",
+     "stormbolter_fire_idle_2"
+    ],
+    "die": [
+     "die_1",
+     "die_2",
+     "die_3"
+    ]
+   },
+   "gild": true
+  },
+  "sagittarum_leader": {
+   "source": "grey_knight_codex",
+   "donor": [
+    "eliminatorsgt"
+   ],
+   "args": "--show sm_grey_knight,helmet,left_shoulder_pad,right_shoulder_pad,right_calf_script,left_calf_plain,weapon_pyscannon,purity_seal_4,purity_seal_1 --clips idle_1_psycannon,idle_2_psycannon,run_1_psycannon,melee_attack_2,idle_firing_psycannon,die_1,die_2",
+   "mapping": {
+    "height": 2.75,
+    "idle": [
+     "idle_1_psycannon",
+     "idle_2_psycannon"
+    ],
+    "move": [
+     "run_1_psycannon"
+    ],
+    "melee": [
+     "melee_attack_2"
+    ],
+    "fire": [
+     "idle_firing_psycannon"
+    ],
+    "die": [
+     "die_1",
+     "die_2"
+    ]
+   },
+   "gild": true
+  },
+  "venatari_leader": {
+   "source": "grey_knight_codex",
+   "donor": [
+    "asintjumppacksgt"
+   ],
+   "args": "--show sm_grey_knight,helmet,left_shoulder_pad,right_shoulder_pad,right_calf_plain,left_calf_script,teleport_pack,nemesis_force_falchion,nemesis_force_falchion01,weapon_wrist_bolter,purity_seal_5,purity_seal_3 --clips idle_1_sword,idle_2_sword,idle_3_sword,move_run_sword,melee_attack_1_falchion,melee_attack_3_falchion,melee_attack_4_falchion,idle_firing_sword,die_1,die_2",
+   "mapping": {
+    "height": 3.1,
+    "idle": [
+     "idle_1_sword",
+     "idle_2_sword",
+     "idle_3_sword"
+    ],
+    "move": [
+     "move_run_sword"
+    ],
+    "melee": [
+     "melee_attack_1_falchion",
+     "melee_attack_3_falchion",
+     "melee_attack_4_falchion"
+    ],
+    "fire": [
+     "idle_firing_sword"
+    ],
+    "die": [
+     "die_1",
+     "die_2"
+    ]
+   },
+   "gild": true
+  },
+  "allarus_leader": {
+   "source": "grey_knight_terminator",
+   "donor": [
+    "terminatorsgt"
+   ],
+   "args": "--show gk_neck,gk_joints,gk_belt_random_01,gk_hip_r,gk_hip_l,gk_chain,gk_panty,gk_thigh_r,gk_knee_armor_r,gk_leg_r,gk_foot_r,gk_toe_r,gk_belt,gk_thigh_l,gk_leg_l,gk_knee_armor_l,gk_foot_l,gk_toe_l,gk_shoulder_l,gk_shoulder_innerarmor_l,gk_shoulder_innerarmor_r,gk_shoulder_r,gk_torso,gk_upperarm_r,gk_elbowarmor,gk_frontarm_r,gk_hand_r,gk_upperarm_l,gk_elbowarmor_l,gk_frontarm_l,gk_hand_l,gk_head,gk_random_shield_squared,gk_random_torso_icon_01,gk_random_book,gk_stormbolter,gk_hallebarde --clips idle_01,idle_02,idle_04,run_1,run_2,melee_006,melee_007,melee_008,fire_stormbolter,die_02,die_1",
+   "mapping": {
+    "height": 3.0,
+    "idle": [
+     "idle_01",
+     "idle_02",
+     "idle_04"
+    ],
+    "move": [
+     "run_1",
+     "run_2"
+    ],
+    "melee": [
+     "melee_006",
+     "melee_007",
+     "melee_008"
+    ],
+    "fire": [
+     "fire_stormbolter"
+    ],
+    "die": [
+     "die_02",
+     "die_1"
+    ]
+   },
+   "gild": true
+  },
+  "prosecutor_leader": {
+   "source": "battle_sister_rt2",
+   "donor": [
+    "infiltratsgt"
+   ],
+   "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_backpack,sb_obj_head_1,bolter --clips idle_1,idle_2,idle_3,move,melee_1,melee_2,melee_3,idle_aim_fire,die_1,die_2",
+   "mapping": {
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "move"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "idle_aim_fire"
+    ],
+    "die": [
+     "die_1",
+     "die_2"
+    ],
+    "height": 2.0
+   },
+   "race": "sisters",
+   "gild": true
+  },
+  "vigilator_leader": {
+   "source": "celestian_veteran_superior",
+   "donor": [
+    "asintercessorsgt"
+   ],
+   "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_pouches,sb_obj_rosarius,sb_obj_scrap,sb_obj_scrap_chest,sb_obj_scrap_lowerleg_l,sb_obj_scrap_lowerleg_r,sb_obj_backpack,sb_obj_cloth1,celestian_helmet,sb_obj_sword,bolter --clips idle_1,idle_2,idle_3,run,melee_1,melee_2,melee_3,idle_fire_boltpistol,die_1,die_2,die_3",
+   "mapping": {
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "run"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "idle_fire_boltpistol"
+    ],
+    "die": [
+     "die_1",
+     "die_2",
+     "die_3"
+    ],
+    "height": 2.7
+   },
+   "race": "sisters",
+   "gild": true
   }
  }
 }
