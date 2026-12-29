@@ -10,4 +10,5 @@ Sculpts, rigs, bakes and finished models are not in this repository (`CREDITS.md
    joints off `grid.py`, `slices.py`, `shells.py`; judge with `look.py -- out.png 600 out/<model>.glb <clip:moment[:view]>...`.
 4. Vehicles `vehicles/`, dreadnoughts `dreads/` (own README): own skeletons and clips.
 5. Into the pack: `install.py <model>` (copies the model, sets clips and height in `mapping.json`, writes the Army Painter areas).
-6. Buildings: `remake_colours.py`, then `hq.py` (statues) and `buildings.py` (gold). Badge: `badge.py`.
+6. Feet: `footspeed.py` measures the ground speed of the move clips; the values go into `MOVE` in `kits.py`.
+7. Buildings: `remake_colours.py`, then `hq.py` (statues) and `buildings.py` (gold). Badge: `badge.py`.

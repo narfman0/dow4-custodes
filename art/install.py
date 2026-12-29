@@ -23,7 +23,7 @@ def main():
     src = f"{HOST}:.cache/custodes/out/" if HOST else os.path.expanduser("~/.cache/custodes/out/")
     subprocess.run(["rsync", "-a", f"{src}{file}.glb", G], check=True); subprocess.run(["rsync", "-a", f"{src}{file}.share.npy", tmp], check=True)
     F, clips = base(G); mp = f"{REPO}/pack/mapping.json"; M = json.load(open(mp)); e = M["models"][name]; e["source"] = "kit_" + file
-    e.update(K.get("map", {})); e.update({k: json.loads(v) for k, v in (a.split("=", 1) for a in sys.argv[2:])})
+    e.update(K.get("map", {})); e.update(kits.MOVE.get(name, {})); e.update({k: json.loads(v) for k, v in (a.split("=", 1) for a in sys.argv[2:])})
     e = {k: v for k, v in e.items() if v is not None}; M["models"][name] = e
     miss = [c for k in ("idle", "move", "melee", "fire", "die") for c in e.get(k, []) if c not in clips]
     if miss: sys.exit(f"{name}: clips not in the model: {miss}; it has {clips}")

@@ -296,3 +296,10 @@ _d = dict(idle=["idle_1", "idle_2", "idle_3"], move=["walk_1", "walk_2"], melee=
 OTHER = {
     "praetor": dict(size=1.1, map=_t(melee=["melee_1", "melee_2"], aim=None)), "dawneagle_captain": dict(of="praetor", size=1.3, map=_t(melee=["melee_1", "melee_2"], aim=None)),
     "caladius": dict(size=1, map=_t()), "pallas": dict(size=1, map=_t()), "coronus": dict(size=1, map=_t()), "achillus": dict(size=1, map=_d), "telemon": dict(size=1, map=_d)}
+
+# ground speed of the move clips, measured by footspeed.py (feet do not slide at it); goes over "map" in install.py
+_g = lambda v: {"moveSpeed": v}
+_w = lambda a, b: {"move": ["walk_1"], "moveSpeed": a, "run": ["walk_2"], "runSpeed": b}
+MOVE = {"custodian_guard": _g(6.0), "custodian_warden": _g(6.0), "venatari": _g(6.0), "custodian_sentinel": _g(4.0), "sagittarum": _g(7.7), "prosecutor": _g(7.7), "vigilator": _g(4.0), "knight_centura": _g(4.5),
+        "shield_captain": _g(6.5), "trajann": _g(7.8), "allarus": {"move": ["run_2"], "moveSpeed": 4.8}, "allarus_captain": {"move": ["run_2"], "moveSpeed": 5.1}, "achillus": _w(2.2, 4.2), "telemon": _w(2.0, 3.7),
+        "pallas": {"aim": [{"yaw": "turret", "pitch": ["gun"], "arc": 8}]}}  # its cannons lie beside the keel

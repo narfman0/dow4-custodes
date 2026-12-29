@@ -24,7 +24,8 @@
         "die_2",
         "die_3"
       ],
-      "height": 3.07
+      "height": 3.07,
+      "moveSpeed": 6.0
     },
     "custodian_sentinel": {
       "source": "kit_custodian_sentinel",
@@ -49,7 +50,8 @@
         "die_2"
       ],
       "height": 3.02,
-      "_cardYaw": -25
+      "_cardYaw": -25,
+      "moveSpeed": 4.0
     },
     "custodian_warden": {
       "source": "kit_custodian_warden",
@@ -75,7 +77,8 @@
         "die_2",
         "die_3"
       ],
-      "height": 3.09
+      "height": 3.09,
+      "moveSpeed": 6.0
     },
     "sagittarum": {
       "source": "kit_sagittarum",
@@ -97,7 +100,8 @@
         "die_2"
       ],
       "height": 2.44,
-      "_cardYaw": -75
+      "_cardYaw": -75,
+      "moveSpeed": 7.7
     },
     "venatari": {
       "source": "kit_venatari",
@@ -123,7 +127,8 @@
         "die_2",
         "die_3"
       ],
-      "height": 3.22
+      "height": 3.22,
+      "moveSpeed": 6.0
     },
     "allarus": {
       "source": "kit_allarus",
@@ -133,7 +138,6 @@
         "idle_04"
       ],
       "move": [
-        "run_1",
         "run_2"
       ],
       "melee": [
@@ -149,7 +153,8 @@
         "die_1"
       ],
       "height": 3.81,
-      "_cardYaw": -60
+      "_cardYaw": -60,
+      "moveSpeed": 4.8
     },
     "praetor": {
       "source": "kit_praetor",
@@ -193,7 +198,8 @@
       "fire": [
         "idle_aim_fire"
       ],
-      "height": 2.29
+      "height": 2.29,
+      "moveSpeed": 7.7
     },
     "vigilator": {
       "source": "kit_vigilator",
@@ -218,7 +224,8 @@
         "die_2",
         "die_3"
       ],
-      "height": 2.28
+      "height": 2.28,
+      "moveSpeed": 4.0
     },
     "achillus": {
       "source": "kit_achillus",
@@ -228,8 +235,7 @@
         "idle_3"
       ],
       "move": [
-        "walk_1",
-        "walk_2"
+        "walk_1"
       ],
       "melee": [
         "melee_1",
@@ -244,7 +250,12 @@
         "die_1",
         "die_2"
       ],
-      "height": 4.59
+      "height": 4.59,
+      "moveSpeed": 2.2,
+      "run": [
+        "walk_2"
+      ],
+      "runSpeed": 4.2
     },
     "telemon": {
       "source": "kit_telemon",
@@ -254,8 +265,7 @@
         "idle_3"
       ],
       "move": [
-        "walk_1",
-        "walk_2"
+        "walk_1"
       ],
       "melee": [
         "melee_1",
@@ -270,7 +280,12 @@
         "die_1",
         "die_2"
       ],
-      "height": 6.01
+      "height": 6.01,
+      "moveSpeed": 2.0,
+      "run": [
+        "walk_2"
+      ],
+      "runSpeed": 3.7
     },
     "pallas": {
       "source": "kit_pallas",
@@ -293,7 +308,8 @@
           "yaw": "turret",
           "pitch": [
             "gun"
-          ]
+          ],
+          "arc": 8
         }
       ]
     },
@@ -370,7 +386,8 @@
         "die_2",
         "die_3"
       ],
-      "height": 3.86
+      "height": 3.86,
+      "moveSpeed": 7.8
     },
     "shield_captain": {
       "source": "kit_shield_captain",
@@ -395,7 +412,8 @@
         "die_2",
         "die_3"
       ],
-      "height": 3.29
+      "height": 3.29,
+      "moveSpeed": 6.5
     },
     "allarus_captain": {
       "source": "kit_allarus_captain",
@@ -405,7 +423,6 @@
         "idle_04"
       ],
       "move": [
-        "run_1",
         "run_2"
       ],
       "melee": [
@@ -421,7 +438,8 @@
         "die_1"
       ],
       "height": 3.82,
-      "_cardYaw": -60
+      "_cardYaw": -60,
+      "moveSpeed": 5.1
     },
     "dawneagle_captain": {
       "source": "kit_praetor",
@@ -465,7 +483,8 @@
         "die_1",
         "die_3"
       ],
-      "height": 2.56
+      "height": 2.56,
+      "moveSpeed": 4.5
     },
     "bld_hq": {
       "source": "bld_hq",
