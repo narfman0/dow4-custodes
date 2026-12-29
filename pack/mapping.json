@@ -560,7 +560,8 @@
           "yaw": "bone_aim_horiz",
           "pitch": [
             "bone_aim_vert"
-          ]
+          ],
+          "front": 180
         }
       ]
     },
