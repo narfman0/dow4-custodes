@@ -24,7 +24,7 @@ new = {}
 for n in ("bld_teleporter", "bld_turret", "bld_bunker"):
     p = f"{REPO}/out/remake/{n}/{n}.glb"; doc, blob = read_glb(p)
     if "gild" in doc["asset"].get("extras", {}): print(n, "already gold"); continue
-    k, a = pic(doc, blob); o = dict(gild.GOLD, below=.26, dark=[52, 32, 12], mid=[176, 124, 50], light=[250, 214, 130], amount=.92); g = gild.gild(a, o); ch = np.abs(g - a).max(-1) > .02; q = share(n, (a.shape[1], a.shape[0])); w = np.clip(np.minimum((g @ LUM) / (first[0] @ LUM), (g / np.maximum(first[0], .04)).min(-1)), 0, 1); q[ch] = 0; q[..., 0] = np.where(ch, w, q[..., 0]); new[n] = q
+    k, a = pic(doc, blob); o = dict(gild.GOLD, below=.26, dark=[30, 18, 7], mid=[104, 68, 24], light=[190, 142, 66], amount=.92); g = gild.gild(a, o); ch = np.abs(g - a).max(-1) > .02; q = share(n, (a.shape[1], a.shape[0])); w = np.clip(np.minimum((g @ LUM) / (first[0] @ LUM), (g / np.maximum(first[0], .04)).min(-1)), 0, 1); q[ch] = 0; q[..., 0] = np.where(ch, w, q[..., 0]); new[n] = q
     blob = put(doc, blob, k, g); doc["asset"].setdefault("extras", {})["gild"] = o; write_glb(p, doc, blob); print(n, "gilded", round(float(ch.mean()), 2))
 h = f"{REPO}/out/hq/bld_hq.glb"
 if os.path.exists(h):
