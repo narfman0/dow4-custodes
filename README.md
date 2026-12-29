@@ -113,13 +113,14 @@ is by KING Art Games.
 
 ## State on 2026-12-29
 
-- **Models:** all 30 photographed in the game; every infantry unit, walker and commander and the Caladius also filmed walking and fighting.
+- **Models:** all 30 photographed in the game; every infantry unit, walker and commander and the Caladius also filmed in battle.
 - **Skirmish AI:** check match **won** in about 5 minutes (this faction on VeryHard with two stock allies against three VeryEasy opponents,
-  one map). Against three VeryHard opponents no match has been played to an end. On Medium the Space Marine AI this one is built on
+  one map). In even matches, all six armies on VeryHard, one was decided: a loss after 11 minutes. On Medium the Space Marine AI this one is built on
   builds very little: pick VeryHard for a Custodes opponent.
 - **Numbers:** fewer, tougher and dearer warriors than the Space Marines, on paper 2 to 5 % more army for the same money.
 - **Resource:** **Vigilance**: the Ten Thousand are strongest where they stand watch: ground held is ground sworn to the Emperor.
 - **Colours:** seven schemes, and the game's Army Painter works on every model.
 - **Knight-Centura** shares the Vigilators' sculpt in other colours; the Coronus and Pallas were photographed, not filmed.
+- **Interface:** gold and red, seen on a stock map with the pack picked in the lobby.
 
-Not tested: playing it by hand, the HUD colour, voices by ear, stratagem and ability names on screen, saving and loading.
+Not tested: playing it by hand, voices by ear, stratagem and ability names on screen, saving and loading.
