@@ -48,7 +48,8 @@
         "die_1",
         "die_2"
       ],
-      "height": 3.02
+      "height": 3.02,
+      "_cardYaw": -25
     },
     "custodian_warden": {
       "source": "kit_custodian_warden",
@@ -95,7 +96,8 @@
         "die_1",
         "die_2"
       ],
-      "height": 2.44
+      "height": 2.44,
+      "_cardYaw": -75
     },
     "venatari": {
       "source": "kit_venatari",
@@ -146,7 +148,8 @@
         "die_02",
         "die_1"
       ],
-      "height": 3.81
+      "height": 3.81,
+      "_cardYaw": -60
     },
     "praetor": {
       "source": "kit_praetor",
@@ -417,7 +420,8 @@
         "die_02",
         "die_1"
       ],
-      "height": 3.82
+      "height": 3.82,
+      "_cardYaw": -60
     },
     "dawneagle_captain": {
       "source": "kit_praetor",

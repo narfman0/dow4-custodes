@@ -4,7 +4,8 @@
 
 **Units made from 3D-print sculpts.** This project coloured them, thinned them, rigged them to skeletons and animated them. The original
 print files are not included. Every converted sculpt is for non-commercial use only; where the sculpt's licence says "share alike", the
-converted model is under that same licence.
+converted model is under that same licence: [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/),
+[CC BY-NC](https://creativecommons.org/licenses/by-nc/4.0/).
 
 | Unit | Sculpt | By | Licence |
 |---|---|---|---|
