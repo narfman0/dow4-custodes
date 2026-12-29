@@ -15,8 +15,9 @@ W=[("02_Troops/Custodian Guard (Spear) [jimsbeanz].zip","g2",["cus2_body","cus2_
 ("other/Adeptus Custodes Caladius Grav-Tank.zip","cal",[".stl"]),
 ("other/Adeptus Custodes Pallas.zip","pal",["Pallas/P","Pallas/Body","Pallas/Pod","Pallas/Wing","Pallas/Arach"]),
 ("other/Adeptus Custodes Coronus Grav Carrier.zip","cor",[".stl"]),
-("05_Heavy Support/Land Raider_Ground+Plunderer+RESIN+ready.zip","lr",["files/"]),
 ("other/Sisters of Silence.zip","sis",["Sister of Silence variants/","Silence/silent"]),
+("01_HQ/Shield-Captain with Axe_Custodian Guard  [Davey_With_Gravey].zip","cap2",[".stl"]),
+("non-codex models/Troops/no-noise-vicky_Sisters of silence.zip","sos1",["vigilator5fixed"]),
 ("other/Adeptus Custodes Emperor Lion Guard.zip","lion",["Rider Torso","R Arm Lance"]),
 ]
 out=tarfile.open(fileobj=sys.stdout.buffer,mode="w|gz",compresslevel=1)
@@ -26,6 +27,6 @@ for f,d,keys in W:
     z=zipfile.ZipFile(R+f)
     for i in z.infolist():
         n=i.filename
-        if not n.lower().endswith(".stl") or not any(k.lower() in n.lower() for k in keys) or "Supported" in n: continue
+        if not n.lower().endswith((".stl",".obj")) or not any(k.lower() in n.lower() for k in keys) or "Supported" in n: continue
         b=z.read(i); t=tarfile.TarInfo(d+"/"+n.split("/")[-1].replace(" ","_")); t.size=len(b); out.addfile(t,io.BytesIO(b))
 out.close()

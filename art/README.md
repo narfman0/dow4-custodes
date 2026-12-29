@@ -1,0 +1,13 @@
+# From print kit to game model
+
+Sculpts, rigs, bakes and finished models are not in this repository (`CREDITS.md` names the makers). What is here rebuilds them.
+
+1. Kits: `ssh srv python3 - < pull.py [folder ...] | tar xz -C kits` unpacks only the parts used. `kits/sos1`: `obj2stl.py` joins the pieces of
+   `vigilator5fixed.obj`, `turn.py` stands it up and doubles it to `sister.stl`.
+2. Rigs: `rigs/` = `grey_knight`, `purifier`, `purgation`, `terminator` (from `dow4-inquisition/out/glb`), `prosecutor`, `vigilator`
+   (this pack's own base conversion, `pack/sources.json`), `bld_hq` (`out/remake`).
+3. Figures: `b.sh fit_human.py -- <model> [--fast]`, tables in `kits.py`. Build `custodian_guard` first: others borrow its firing clip. Read
+   joints off `grid.py`, `slices.py`, `shells.py`; judge with `look.py -- out.png 600 out/<model>.glb <clip:moment[:view]>...`.
+4. Vehicles `vehicles/`, dreadnoughts `dreads/` (own README): own skeletons and clips.
+5. Into the pack: `install.py <model>` (copies the model, sets clips and height in `mapping.json`, writes the Army Painter areas).
+6. Buildings: `remake_colours.py`, then `hq.py` (statues) and `buildings.py` (gold). Badge: `badge.py`.

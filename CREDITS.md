@@ -9,13 +9,13 @@ converted model is under that same licence: [CC BY-NC-SA](https://creativecommon
 
 | Unit | Sculpt | By | Licence |
 |---|---|---|---|
-| Custodian Guard (spears) | [Custard guardian pose 2](https://www.thingiverse.com/thing:3546505) | jimsbeanz | CC BY-NC-SA |
+| Custodian Guard (spears), statues of the headquarters | [Custard guardian pose 2](https://www.thingiverse.com/thing:3546505) | jimsbeanz | CC BY-NC-SA |
 | Custodian Guard (Sentinel Blades) | Custard guard sword board | jimsbeanz | not stated in the files |
 | Custodian Wardens | Custodian Warden (Spear) | jimsbeanz | not found |
 | Sagittarum Guard | Sagittarius Janitors | Landon Alumbaugh (leesedrenfort) | CC BY-NC-SA |
 | Venatari Custodians | Venatari Builder | not found | not found |
 | Allarus Custodians, Allarus Shield-Captain | Allarus Terminator Builder | not found; dagger hand by [Winterburn](https://www.thingiverse.com/thing:4460763) | not found; dagger hand CC BY-NC-SA |
-| Vertus Praetors, Shield-Captain on Dawneagle | High Speed Janitor Squad and Supervisors | Landon Alumbaugh (leesedrenfort) | CC BY-NC |
+| Vertus Praetors, Shield-Captain on Dawneagle | High Speed Janitor Squad and Supervisors; helmet: Custard guardian pose 2 (jimsbeanz); lance: Emperor Lion Guard (maker not found) | Landon Alumbaugh (leesedrenfort) | CC BY-NC; helmet CC BY-NC-SA; lance not found |
 | Prosecutors | Silent Sister | not found | not found |
 | Vigilators, Knight-Centura | [No noise Vicky](https://cults3d.com/en/3d-model/game/no-noise-vicky) | andrewmracette | CC BY-NC-SA |
 | Contemptor-Achillus | [Interstellar Janitorial Contemptor](https://www.thingiverse.com/thing:4064785) and its [2H pose](https://www.thingiverse.com/thing:4078658) | Winterburn, Davey_With_Gravey | CC BY-NC-SA |
