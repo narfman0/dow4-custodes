@@ -1,0 +1,41 @@
+{
+  "pack": "cus",
+  "run": "sf4-cus",
+  "base": {"run": "bs4-cus", "shot": "base_09", "crop": [330, 60, 1365, 780]},
+  "match": {"run": "cusf-b", "shot": "film_venatari", "staged": true},
+  "units": [
+    ["trajann", "Trajann Valoris"],
+    ["shield_captain", "Shield-Captain", "cusf-e"],
+    ["allarus_captain", "Allarus Shield-Captain", "rt4-cus"],
+    ["dawneagle_captain", "Shield-Captain on Dawneagle Jetbike"],
+    ["knight_centura", "Knight-Centura"],
+    ["custodian_guard", "Custodian Guard"],
+    ["custodian_sentinel", "Custodian Guard (Sentinel Blades)"],
+    ["custodian_warden", "Custodian Wardens", "cusf-a"],
+    ["sagittarum", "Sagittarum Guard"],
+    ["venatari", "Venatari Custodians"],
+    ["allarus", "Allarus Custodians"],
+    ["prosecutor", "Prosecutors"],
+    ["vigilator", "Vigilators"],
+    ["praetor", "Vertus Praetors"],
+    ["achillus", "Contemptor-Achillus Dreadnought"],
+    ["telemon", "Telemon Heavy Dreadnought"],
+    ["pallas", "Pallas Grav-Attack"],
+    ["caladius", "Caladius Grav-Tank"],
+    ["coronus", "Coronus Grav-Carrier"]
+  ],
+  "buildings": [
+    ["bld_hq", "Golden Bastion", "rt4-cus"],
+    ["bld_barracks", "Hall of Guardians"],
+    ["bld_machine_shrine", "Forge of the Ten Thousand"],
+    ["bld_hall", "Hall of Armouries"],
+    ["bld_librarium", "Archivum"],
+    ["bld_teleporter", "Teleportarium"],
+    ["bld_listening_post", "Listening Post", "rt4-cus"],
+    ["bld_generator", "Plasma Generator"],
+    ["bld_powernode", "Power Node"],
+    ["bld_turret", "Sentinel Turret", "rt4-cus"],
+    ["bld_bunker", "Auric Bunker", "rt4-cus"]
+  ],
+  "missing": []
+}

@@ -6,6 +6,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 **Status:** experimental. Its AI wins check matches; nobody has played it by hand yet.
 
 <!-- base -->
+![Adeptus Custodes: units and buildings in the game](docs/base.jpg)
 <!-- /base -->
 
 ## Commanders
@@ -84,4 +85,28 @@ is by KING Art Games.
 ## Screenshots
 
 <!-- shots -->
+![Adeptus Custodes fighting Orks in a test run](docs/match.jpg)
+
+*All pictures are from test runs that place the faction's units and buildings on the map at once; in the one above Orks were put next to them.*
+
+### Unit pictures
+
+| | | |
+|---|---|---|
+| ![Trajann Valoris](docs/units/trajann.jpg)<br>Trajann Valoris | ![Shield-Captain](docs/units/shield_captain.jpg)<br>Shield-Captain | ![Allarus Shield-Captain](docs/units/allarus_captain.jpg)<br>Allarus Shield-Captain |
+| ![Shield-Captain on Dawneagle Jetbike](docs/units/dawneagle_captain.jpg)<br>Shield-Captain on Dawneagle Jetbike | ![Knight-Centura](docs/units/knight_centura.jpg)<br>Knight-Centura | ![Custodian Guard](docs/units/custodian_guard.jpg)<br>Custodian Guard |
+| ![Custodian Guard (Sentinel Blades)](docs/units/custodian_sentinel.jpg)<br>Custodian Guard (Sentinel Blades) | ![Custodian Wardens](docs/units/custodian_warden.jpg)<br>Custodian Wardens | ![Sagittarum Guard](docs/units/sagittarum.jpg)<br>Sagittarum Guard |
+| ![Venatari Custodians](docs/units/venatari.jpg)<br>Venatari Custodians | ![Allarus Custodians](docs/units/allarus.jpg)<br>Allarus Custodians | ![Prosecutors](docs/units/prosecutor.jpg)<br>Prosecutors |
+| ![Vigilators](docs/units/vigilator.jpg)<br>Vigilators | ![Vertus Praetors](docs/units/praetor.jpg)<br>Vertus Praetors | ![Contemptor-Achillus Dreadnought](docs/units/achillus.jpg)<br>Contemptor-Achillus Dreadnought |
+| ![Telemon Heavy Dreadnought](docs/units/telemon.jpg)<br>Telemon Heavy Dreadnought | ![Pallas Grav-Attack](docs/units/pallas.jpg)<br>Pallas Grav-Attack | ![Caladius Grav-Tank](docs/units/caladius.jpg)<br>Caladius Grav-Tank |
+| ![Coronus Grav-Carrier](docs/units/coronus.jpg)<br>Coronus Grav-Carrier |  |  |
+
+### Building pictures
+
+| | | |
+|---|---|---|
+| ![Golden Bastion](docs/buildings/bld_hq.jpg)<br>Golden Bastion | ![Hall of Guardians](docs/buildings/bld_barracks.jpg)<br>Hall of Guardians | ![Forge of the Ten Thousand](docs/buildings/bld_machine_shrine.jpg)<br>Forge of the Ten Thousand |
+| ![Hall of Armouries](docs/buildings/bld_hall.jpg)<br>Hall of Armouries | ![Archivum](docs/buildings/bld_librarium.jpg)<br>Archivum | ![Teleportarium](docs/buildings/bld_teleporter.jpg)<br>Teleportarium |
+| ![Listening Post](docs/buildings/bld_listening_post.jpg)<br>Listening Post | ![Plasma Generator](docs/buildings/bld_generator.jpg)<br>Plasma Generator | ![Power Node](docs/buildings/bld_powernode.jpg)<br>Power Node |
+| ![Sentinel Turret](docs/buildings/bld_turret.jpg)<br>Sentinel Turret | ![Auric Bunker](docs/buildings/bld_bunker.jpg)<br>Auric Bunker |  |
 <!-- /shots -->
