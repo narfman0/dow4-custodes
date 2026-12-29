@@ -71,7 +71,8 @@ Leaders stand out from their squads by white plumes, bare heads or other weapons
 | Custodian Wardens | Castellan Axe and Misericordia dagger |
 | Venatari Custodians | white skull helmet and white wing crests |
 | Allarus Custodians | bare-headed, white plume, Castellan Axe |
-| Prosecutors, Vigilators | plumed helmet |
+| Prosecutors | face mask and tall white plume |
+| Vigilators | plumed helmet |
 
 ## Install
 
@@ -108,9 +109,12 @@ is by KING Art Games.
 |---|---|---|
 | ![Trajann Valoris](docs/units/trajann.jpg)<br>Trajann Valoris | ![Shield-Captain](docs/units/shield_captain.jpg)<br>Shield-Captain | ![Allarus Shield-Captain](docs/units/allarus_captain.jpg)<br>Allarus Shield-Captain |
 | ![Shield-Captain on Dawneagle Jetbike](docs/units/dawneagle_captain.jpg)<br>Shield-Captain on Dawneagle Jetbike | ![Knight-Centura](docs/units/knight_centura.jpg)<br>Knight-Centura | ![Custodian Guard](docs/units/custodian_guard.jpg)<br>Custodian Guard |
-| ![Custodian Guard (Sentinel Blades)](docs/units/custodian_sentinel.jpg)<br>Custodian Guard (Sentinel Blades) | ![Custodian Wardens](docs/units/custodian_warden.jpg)<br>Custodian Wardens | ![Sagittarum Guard](docs/units/sagittarum.jpg)<br>Sagittarum Guard |
-| ![Venatari Custodians](docs/units/venatari.jpg)<br>Venatari Custodians | ![Allarus Custodians](docs/units/allarus.jpg)<br>Allarus Custodians | ![Prosecutors](docs/units/prosecutor.jpg)<br>Prosecutors |
-| ![Vigilators](docs/units/vigilator.jpg)<br>Vigilators | ![Vertus Praetors](docs/units/praetor.jpg)<br>Vertus Praetors | ![Contemptor-Achillus Dreadnought](docs/units/achillus.jpg)<br>Contemptor-Achillus Dreadnought |
+| ![Custodian Guard leader with the Vexilla](docs/units/guard_vexilla.jpg)<br>Custodian Guard leader with the Vexilla | ![Custodian Guard (Pyrithite Spears)](docs/units/guard_pyrithite.jpg)<br>Custodian Guard (Pyrithite Spears) | ![Custodian Guard (Sentinel Blades)](docs/units/custodian_sentinel.jpg)<br>Custodian Guard (Sentinel Blades) |
+| ![Leader of the Sentinel Blades](docs/units/sentinel_leader.jpg)<br>Leader of the Sentinel Blades | ![Custodian Wardens](docs/units/custodian_warden.jpg)<br>Custodian Wardens | ![Leader of the Custodian Wardens](docs/units/warden_leader.jpg)<br>Leader of the Custodian Wardens |
+| ![Sagittarum Guard](docs/units/sagittarum.jpg)<br>Sagittarum Guard | ![Leader of the Sagittarum Guard](docs/units/sagittarum_leader.jpg)<br>Leader of the Sagittarum Guard | ![Venatari Custodians](docs/units/venatari.jpg)<br>Venatari Custodians |
+| ![Leader of the Venatari](docs/units/venatari_leader.jpg)<br>Leader of the Venatari | ![Allarus Custodians](docs/units/allarus.jpg)<br>Allarus Custodians | ![Leader of the Allarus](docs/units/allarus_leader.jpg)<br>Leader of the Allarus |
+| ![Prosecutors](docs/units/prosecutor.jpg)<br>Prosecutors | ![Leader of the Prosecutors](docs/units/prosecutor_leader.jpg)<br>Leader of the Prosecutors | ![Vigilators](docs/units/vigilator.jpg)<br>Vigilators |
+| ![Leader of the Vigilators](docs/units/vigilator_leader.jpg)<br>Leader of the Vigilators | ![Vertus Praetors](docs/units/praetor.jpg)<br>Vertus Praetors | ![Contemptor-Achillus Dreadnought](docs/units/achillus.jpg)<br>Contemptor-Achillus Dreadnought |
 | ![Telemon Heavy Dreadnought](docs/units/telemon.jpg)<br>Telemon Heavy Dreadnought | ![Pallas Grav-Attack](docs/units/pallas.jpg)<br>Pallas Grav-Attack | ![Caladius Grav-Tank](docs/units/caladius.jpg)<br>Caladius Grav-Tank |
 | ![Coronus Grav-Carrier](docs/units/coronus.jpg)<br>Coronus Grav-Carrier |  |  |
 
