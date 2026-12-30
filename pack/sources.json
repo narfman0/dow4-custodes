@@ -205,6 +205,7 @@
      "idle_2",
      "idle_3"
     ],
+    "moveSpeed": 3,
     "move": [
      "move"
     ],
@@ -367,6 +368,7 @@
      "idle_1",
      "turret_idle_1"
     ],
+    "moveSpeed": 3,
     "move": [],
     "melee": [],
     "fire": [
@@ -406,6 +408,7 @@
      "idle_1",
      "turret_idle_1"
     ],
+    "moveSpeed": 3,
     "move": [],
     "melee": [],
     "fire": [
@@ -451,6 +454,7 @@
     "idle": [
      "idle_main_1"
     ],
+    "moveSpeed": 3,
     "move": [],
     "melee": [],
     "fire": [
@@ -595,6 +599,7 @@
      "idle_2_sword",
      "idle_4_sword"
     ],
+    "moveSpeed": 3,
     "move": [
      "daemonhammer_run_1"
     ],

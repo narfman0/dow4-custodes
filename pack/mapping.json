@@ -161,6 +161,7 @@
       "idle": [
         "idle_1"
       ],
+      "moveSpeed": 3,
       "move": [
         "move_1"
       ],
@@ -299,6 +300,7 @@
         "die_1"
       ],
       "height": 2.63,
+      "moveSpeed": 3,
       "move": [
         "move_1"
       ],
@@ -325,6 +327,7 @@
         "die_1"
       ],
       "height": 3.42,
+      "moveSpeed": 3,
       "move": [
         "move_1"
       ],
@@ -350,6 +353,7 @@
         "die_1"
       ],
       "height": 4.04,
+      "moveSpeed": 3,
       "move": [
         "move_1"
       ],
@@ -446,6 +450,7 @@
       "idle": [
         "idle_1"
       ],
+      "moveSpeed": 3,
       "move": [
         "move_1"
       ],
