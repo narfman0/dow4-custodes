@@ -44,6 +44,35 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | Knight-Centura | `unit_spm_chflibruniq*` |
 | Shield-Captain on Dawneagle Jetbike | `unit_spm_chaplainuniq*` |
 
+## Abilities
+
+*Built, not tested in a match yet and not in a release; it needs a shared plugin newer than 0.4.7.* The Custodes hold their ground in plain sight, the
+Silent Sisters smother the enemy. The new abilities are built from abilities of the stock game (all factions) with own numbers, names and texts; their
+effects and sounds are stock. **New** ones are in bold.
+
+| Who | Ability |
+|---|---|
+| Prosecutors | Shrouding (unseen from a distance); **Null Grenades**; equipment: Thoughtmark Signals (more Vigilance) or Vigil Medicae (lost members come back) |
+| Custodian Guard | **Golden Vigil**: Custodes within 20 m deal 15 % more damage for 8 s; Searing Shot with one of the leader's weapons |
+| Vigilators | They fight with their greatblades and no longer shoot; **Silent Advance**: +40 % speed and +15 % damage for 8 s |
+| Venatari Custodians | Venatari Harness (jump) |
+| Custodian Guard (Sentinel Blades) | **Praesidium Shields** (always on): Custodes within 20 m take 10 % less damage |
+| Sagittarum Guard | **Adrastus Salvo**: 35 % faster attacks for 8 s. They are no longer hidden |
+| Custodian Wardens | **Warden's Oath**: 35 % less damage taken for 8 s |
+| Allarus Custodians | **Teleport Strike**: gone, and there again within 45 m |
+| Vertus Praetors | **Run Them Down** (always on): +50 % damage to retreating enemies |
+| Contemptor-Achillus | **Dreadspear Charge** (up to 35 m, knocks down) or Las-Pulser: Overcharge, by weapon |
+| Telemon | Spiculus Launcher |
+| Pallas | **Hit and Run**: +40 % speed and 25 % less damage taken for 6 s |
+| Caladius, Coronus | **Flare Shield**: 35 % less damage taken for 8 s; the Coronus also Plasma Overcharge |
+| Trajann Valoris | Captain-General's Command, Golden Onslaught (charge); **Moment Shackle**: enemies within 20 m nearly stand still for 5 s |
+| Shield-Captain | Executioner Shot; equipment: **Kaptaris Stance** (units within 30 m take 25 % less damage for 10 s), Null Charge, Pyrithite Blast. He is no longer hidden and has double health |
+| Allarus Shield-Captain | Wrath of the Ten Thousand; equipment: Emperor's Judgement, Emergency Teleport Reserve, Fire Overwatch |
+| Shield-Captain on Dawneagle | Golden Example (always on); equipment: Interceptor Charge, Dacatarai Stance, Unwavering Sentinel |
+| Knight-Centura | **Culling Stroke** (kills one member of a squad) or, bought, **Culling Stroke: Sweep** (area damage, knocks down); equipment: **Null Aegis** (enemies within 30 m deal 35 % less damage for 10 s), **Creeping Dread** (they take 20 % more). No psychic attacks any more |
+
+Upgrades, research, stratagems and abilities have pictures of the pack's own, buildings their own cards; none of the Space Marines' is left.
+
 ## Buildings
 
 | Adeptus Custodes | Space Marines building it is a twin of |

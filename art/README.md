@@ -14,3 +14,4 @@ Sculpts, rigs, bakes and finished models are not in this repository (`CREDITS.md
 5. Into the pack: `install.py <model>` (copies the model, sets clips and height in `mapping.json`, writes the Army Painter areas).
 6. Feet: `footspeed.py` measures the ground speed of the move clips; the values go into `MOVE` in `kits.py`.
 7. Buildings: `remake_colours.py`, then `hq.py` (statues) and `buildings.py` (gold). Badge: `badge.py`.
+8. Another weapon without the kits: `swap_arm.py <body.glb> <arm.glb> <out.glb>` puts the right arm and weapon of one finished figure on another.
