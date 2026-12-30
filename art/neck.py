@@ -1,14 +1,17 @@
 #!/usr/bin/python3
-"""neck.py <glb> <joint of the head> <x,z of its foot:x,z of its top> <radius> [bottom,top height]: gives a finished figure a neck.
+"""neck.py <glb> <joint of the head> <x,z of its foot:x,z of its top> <radius> [bottom,top height] [joint:r,g,b]: gives a finished figure a neck.
 
 Two squad leaders wear a helmet of another kit where the sister's own head was cut off (kits.py, "prosecutor_leader" and
-"vigilator_leader"): the cut took the neck along, and the helmet floated above the collar. This adds a short closed column from
-inside the collar to inside the helmet, bottom held by the chest, top by the head, and colours it like the helmet's plain steel
-(the UVs point at one even spot of the picture, so picture, Army Painter areas and maps stay as they are). Changes the GLB in
-place; run it after fit_human.py and before install.py, once ("neck" in asset.extras stops a second go).
+"vigilator_leader"): the cut took the neck along, and the helmet floated above the collar. The Sagittarum Guard's print kit has a
+helmet and a hollow collar with nothing between them. This adds a short closed column from inside the collar to inside the helmet,
+bottom held by the chest, top by the head. Its colour is one even spot of the picture (the UVs of the column all point there, so
+picture, Army Painter areas and maps stay as they are): the helmet's plain steel, or the spot of a joint's surface nearest to the
+colour named last. Steel looks black in the Sagittarum's deep collar, so his neck is gold like the armour. Changes the GLB in place;
+run it after fit_human.py and before install.py, once ("neck" in asset.extras stops a second go).
 
     neck.py out/glb/kit_vigilator_leader.glb "bip01 head" " -.065,.015:-.09,.055" .058
     neck.py out/glb/kit_prosecutor_leader.glb "bip01 head" " -.08,.02:-.095,.05" .058
+    neck.py out/glb/kit_sagittarum.glb "bip01 head" "0,.12:.01,.15" .085 1.53,1.78 "bip01 spine2:180,135,60"
 """
 import io, json, struct, sys
 import numpy as np
@@ -26,15 +29,16 @@ prim = j["meshes"][0]["primitives"][0]; A = prim["attributes"]
 P, N, UV, J, W, I = [acc(A[k]) for k in ("POSITION", "NORMAL", "TEXCOORD_0", "JOINTS_0", "WEIGHTS_0")] + [acc(prim["indices"])]
 names = [j["nodes"][k]["name"] for k in j["skins"][0]["joints"]]; H, C = names.index(head), names.index("bip01 spine2")
 
-# the even steel spot: a point of the head whose surroundings in the picture are grey, all alike and neither bright nor black
+# the even steel spot: a point of the head (or of the joint named last) whose surroundings in the picture are grey, all alike and neither bright nor black
 m = j["materials"][0]["pbrMetallicRoughness"]["baseColorTexture"]["index"]; v = j["bufferViews"][j["images"][j["textures"][m]["source"]]["bufferView"]]; o = v.get("byteOffset", 0)
 im = np.asarray(Image.open(io.BytesIO(bytes(b[o:o + v["byteLength"]]))).convert("RGB"), np.float32); S = im.shape[0]
 best = None
-for k in np.where(J[np.arange(len(J)), W.argmax(1)] == H)[0]:
+dom = J[np.arange(len(J)), W.argmax(1)]; src, _, lum = (sys.argv[6] if len(sys.argv) > 6 else head).partition(":"); lum = np.array([float(v) for v in lum.split(",")]) if lum else None
+for k in np.where(dom == names.index(src))[0]:
     x, y = int(UV[k, 0] * S), int(UV[k, 1] * S)
     if not (12 < x < S - 12 and 12 < y < S - 12): continue
     q = im[y - 8:y + 9, x - 8:x + 9].reshape(-1, 3); c = q.mean(0); s = c.max() - c.min()
-    score = q.std(0).max() + s + abs(c.mean() - 75) * .5
+    score = q.std(0).max() + (s + abs(c.mean() - 75) * .5 if lum is None else np.abs(c - lum).mean())
     if best is None or score < best[0]: best = (score, UV[k].copy(), c)
 print("colour", best[2].round(), "score", round(float(best[0]), 1))
 
