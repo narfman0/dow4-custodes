@@ -138,6 +138,7 @@ is by KING Art Games.
 - **Resource:** **Vigilance**: the Ten Thousand are strongest where they stand watch: ground held is ground sworn to the Emperor.
 - **Colours:** seven schemes, and the game's Army Painter works on every model.
 - **Knight-Centura** shares the Vigilators' sculpt in other colours; the Coronus was photographed, not filmed.
+- **Since 0.5.0, in no release yet:** the leaders of the Vigilators and the Prosecutors have a neck; their helmets floated above the collar.
 - **Interface:** gold and red, seen on a stock map with the pack picked in the lobby.
 
 Not tested: playing it by hand, voices by ear, stratagem and ability names on screen, saving and loading.

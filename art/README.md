@@ -8,6 +8,8 @@ Sculpts, rigs, bakes and finished models are not in this repository (`CREDITS.md
    (this pack's own base conversion, `pack/sources.json`), `bld_hq` (`out/remake`).
 3. Figures: `b.sh fit_human.py -- <model> [--fast]`, tables in `kits.py`. Build `custodian_guard` first: others borrow its firing clip. Read
    joints off `grid.py`, `slices.py`, `shells.py`; judge with `look.py -- out.png 600 out/<model>.glb <clip:moment[:view]>...`.
+   `vigilator_leader` and `prosecutor_leader` wear another kit's helmet without a neck: after every build of theirs run `neck.py` on the GLB
+   (command lines in its header), else the helmet floats.
 4. Vehicles `vehicles/`, dreadnoughts `dreads/` (own README): own skeletons and clips.
 5. Into the pack: `install.py <model>` (copies the model, sets clips and height in `mapping.json`, writes the Army Painter areas).
 6. Feet: `footspeed.py` measures the ground speed of the move clips; the values go into `MOVE` in `kits.py`.
