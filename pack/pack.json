@@ -30,35 +30,35 @@
    "donor": "unit_spm_primarch_lion",
    "name": "Trajann Valoris",
    "card": "trajann",
-   "blurb": "Captain-General of the Ten Thousand, bearer of the Watcher's Axe (Primarch rules)."
+   "blurb": "Captain-General of the Ten Thousand, bearer of the Watcher's Axe."
   },
   {
    "id": "unit_cus_shield_captain",
    "donor": "unit_spm_phoboscptuniq_default",
    "name": "Shield-Captain",
    "card": "shield_captain",
-   "blurb": "Master of the stances, sent ahead of the host (Phobos Captain rules)."
+   "blurb": "Master of the stances, sent ahead of the host."
   },
   {
    "id": "unit_cus_allarus_captain",
    "donor": "unit_spm_termcptuniq_default",
    "name": "Allarus Shield-Captain",
    "card": "allarus_captain",
-   "blurb": "Strikes from golden light in Allarus plate (Terminator Captain rules)."
+   "blurb": "Strikes from golden light in Allarus plate."
   },
   {
    "id": "unit_cus_dawneagle_captain",
    "donor": "unit_spm_chaplainuniq_default",
    "name": "Shield-Captain on Dawneagle Jetbike",
    "card": "dawneagle_captain",
-   "blurb": "Leads the charge from the saddle (Chaplain rules)."
+   "blurb": "Leads the charge from the saddle."
   },
   {
    "id": "unit_cus_knight_centura",
    "donor": "unit_spm_chflibruniq_default",
    "name": "Knight-Centura",
    "card": "knight_centura",
-   "blurb": "Sister of Silence whose presence smothers the warp (Chief Librarian rules)."
+   "blurb": "Sister of Silence whose presence smothers the warp."
   }
  ],
  "resource": {

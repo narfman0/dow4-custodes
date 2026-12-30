@@ -4,7 +4,14 @@
   "unit_cus_shield_captain_name": "Shield-Captain",
   "unit_cus_allarus_captain_name": "Allarus Shield-Captain",
   "unit_cus_dawneagle_captain_name": "Shield-Captain on Dawneagle Jetbike",
-  "unit_cus_knight_centura_name": "Knight-Centura"
+  "unit_cus_knight_centura_name": "Knight-Centura",
+  "upg_cus_intercessor_grenade_ability_title": "Null Grenades",
+  "context_menu_tooltip_buff_cus_phoboscptuniq_ranged_damage_taken_title": "Marked by the Emperor",
+  "context_menu_tooltip_buff_spm_phoboscptuniq_ranged_damage_taken_title": "Marked by the Emperor",
+  "context_menu_tooltip_reservepreparationtimebuffcomponentdata_label": "Redeployment Time",
+  "unit_cus_droppod_stormbolter_name": "Storm Bolter Drop Pod",
+  "unit_cus_primarch_lion_role": "Captain-General",
+  "unit_cus_trajann_role": "Captain-General"
  },
  "prefixes": {
   "unit_cus_infiltrat": "Prosecutors",
@@ -214,132 +221,142 @@
   "upg_cus_termcptuniq_passive_defence": "Auramite Plate",
   "upg_cus_termcptuniq_melee_passive": "Master of Ka'tah",
   "res_cus_outrider_meleedamage_1": "Honed Interceptor Lances",
-  "res_cus_repulsor": "Coronus Grav-Carrier"
+  "res_cus_repulsor": "Coronus Grav-Carrier",
+  "abi_cus_asintercessor_rocketjump": "Venatari Harness",
+  "abi_cus_general_grenade_throw": "Null Grenades",
+  "abi_cus_dreadnought_fragstorm_attack": "Frag Launchers",
+  "unit_cus_chflibribase_default": "Knight-Centura",
+  "abi_cus_dreadnought_rocketlauncher_attack": "Skyfire Missile Pod",
+  "abi_cus_phoboscptuniq_solo_sniper_buff": "Improved Executioner Shot",
+  "abi_cus_phoboscptuniq_global_offense_cp_buff": "Master Strategist",
+  "abi_cus_invictor_fragstorm_attack": "Frag Launchers",
+  "abi_cus_repulsorexec_fragstorm_attack": "Frag Launchers",
+  "abi_cus_repulsorexec_rocketlauncher_attack": "Skyfire Missile Pod",
+  "abi_cus_termcptuniq_attach_buff": "Allarus Conclave",
+  "abi_cus_termcptuniq_attach_character_buff": "Allarus Conclave",
+  "abi_cus_phoboscptuniq_attach_character_buff": "Captain's Shield Host",
+  "abi_cus_phoboscptuniq_attach_character": "Captain's Shield Host",
+  "abi_cus_termcptuniq_attach_character": "Allarus Conclave",
+  "abi_cus_chflibruniq_attach_buff": "Centura's Vigil",
+  "abi_cus_phoboscptuniq_attach_buff": "Captain's Shield Host",
+  "upg_cus_phoboscptuniq_weapon_debuff": "Adrathic Castellan Axe",
+  "abi_cus_chflibruniq_attach_character": "Centura's Vigil",
+  "abi_cus_phoboscptuniq_attach_buff_stealth": "Shield Host: Unseen",
+  "abi_cus_phoboscptuniq_shot_plasma": "Combi-plasma: Overcharge",
+  "abi_cus_termcptuniq_offense_debuff": "Emperor's Judgement",
+  "abi_cus_termcptuniq_emergencyreserve": "Emergency Teleport Reserve",
+  "abi_cus_dreadnoughtrdm_macroplasma_overcharge": "Plasma Overcharge",
+  "abi_cus_repulsorexec_plasmainci_overcharge": "Plasma Overcharge",
+  "abi_cus_phoboscptuniq_shot_plasma_test": "Combi-plasma: Overcharge",
+  "abi_cus_infiltrat_restore_model_buff": "Vigil Medicae",
+  "abi_cus_infiltrator_restore_model": "Vigil Medicae",
+  "abi_cus_chflibruniq_attach_buff_boost": "Vigil: Witch Hunt",
+  "abi_cus_chaplainuniq_attach_character": "Dawneagle Escort",
+  "upg_cus_termcptuniq_debuff_damage": "Emperor's Judgement",
+  "upg_cus_termcptuniq_aoc": "Golden Bulwark",
+  "abi_cus_termcptuniq_attach_buff_toughness": "Conclave: Unyielding",
+  "res_cus_aoc_boost_1": "Unbending Will",
+  "abi_cus_gladiator_rocketlauncher_attack": "Skyfire Missile Pod",
+  "abi_cus_chaplainuniq_attach_buff": "Dawneagle Escort",
+  "abi_cus_chaplainuniq_attackers_debuff": "Blinding Speed",
+  "abi_cus_chaplainuniq_aura_aoc": "Golden Example",
+  "abi_cus_chaplainuniq_boost_charge": "Swift Charge",
+  "abi_cus_chaplainuniq_boost_delaydeath": "Refuse to Fall",
+  "abi_cus_chaplainuniq_lowhpbonus": "Wrath of the Wounded",
+  "abi_cus_termcptuniq_aoc_onhit_new": "Golden Bulwark",
+  "upg_cus_chaplainuniq_aura_aoc": "Golden Example",
+  "upg_cus_infiltrat_restore_model": "Vigil Medicae",
+  "abi_cus_termcptuniq_boost_defense": "Rites of Warding",
+  "abi_cus_termcptuniq_boost_offense": "Rites of Wrath",
+  "abi_cus_lion_passive": "Captain-General's Presence",
+  "abi_cus_asintercessorsgt_plasma_supercharge": "Overcharged Plasma",
+  "abi_cus_asintercessorsgt_plasma_overcharge": "Overcharged Plasma",
+  "abi_cus_intercessorsgt_plasma_overcharge": "Overcharged Plasma"
+ },
+ "keep": [
+  "Fire Overwatch",
+  "Lightning Deployment",
+  "Reinforced Bulwarks",
+  "Storm Bolter Drop Pod",
+  "War-Tempered Artifice",
+  "Storm Bolter"
+ ],
+ "weapons": {
+  "listeningpost2": "Twin Lastrum Bolt Cannon",
+  "listeningpost3": "Twin Lascannon"
  },
  "words": [
-  [
-   "Invictor Tactical Warsuit Squad",
-   "Telemon"
-  ],
-  [
-   "Redemptor Dreadnought Squad",
-   "Contemptor-Achillus"
-  ],
-  [
-   "Assault Intercessor Squad",
-   "Vigilators"
-  ],
-  [
-   "Invictor Tactical Warsuit",
-   "Telemon"
-  ],
-  [
-   "Bladeguard Veteran Squad",
-   "Custodian Guard (Sentinel Blades)"
-  ],
-  [
-   "Redemptor Dreadnought",
-   "Contemptor-Achillus"
-  ],
-  [
-   "Assault Intercessor",
-   "Vigilators"
-  ],
-  [
-   "Bladeguard Veteran",
-   "Custodian Guard (Sentinel Blades)"
-  ],
-  [
-   "Infiltrator Squad",
-   "Prosecutors"
-  ],
-  [
-   "Intercessor Squad",
-   "Custodian Guard"
-  ],
-  [
-   "Thunderhawk Relay",
-   "Teleportarium"
-  ],
-  [
-   "Hammerfall Bunker",
-   "Auric Bunker"
-  ],
-  [
-   "Eliminator Squad",
-   "Sagittarum Guard"
-  ],
-  [
-   "Eradicator Squad",
-   "Custodian Wardens"
-  ],
-  [
-   "Terminator Squad",
-   "Allarus Custodians"
-  ],
-  [
-   "Tarantula Turret",
-   "Sentinel Turret"
-  ],
-  [
-   "Chapel Barracks",
-   "Hall of Guardians"
-  ],
-  [
-   "Outrider Squad",
-   "Vertus Praetors"
-  ],
-  [
-   "Space Marines",
-   "Adeptus Custodes"
-  ],
-  [
-   "Auspex Shrine",
-   "Listening Post"
-  ],
-  [
-   "Space Marine",
-   "Custodian"
-  ],
-  [
-   "Chapter Keep",
-   "Golden Bastion"
-  ],
-  [
-   "Infiltrator",
-   "Prosecutors"
-  ],
-  [
-   "Intercessor",
-   "Custodian Guard"
-  ],
-  [
-   "Eliminator",
-   "Sagittarum Guard"
-  ],
-  [
-   "Eradicator",
-   "Custodian Wardens"
-  ],
-  [
-   "Terminator",
-   "Allarus Custodians"
-  ],
-  [
-   "Strategium",
-   "Archivum"
-  ],
-  [
-   "Outrider",
-   "Vertus Praetors"
-  ],
-  [
-   "Armoury",
-   "Forge of the Ten Thousand"
-  ],
-  [
-   "Sanctum",
-   "Hall of Armouries"
-  ]
+  ["Supercharge Macro Plasma Incinerator", "Plasma Overcharge"],
+  ["Twin Heavy Onslaught Gatling Cannon", "Twin Lastrum Bolt Cannon"],
+  ["Invictor Tactical Warsuit Squad", "Telemon"],
+  ["Redemptor Dreadnought Squad", "Contemptor-Achillus"],
+  ["Repulsor Executioner Squad", "Coronus Grav-Carrier"],
+  ["Assault Intercessor Squad", "Vigilators"],
+  ["Invictor Tactical Warsuit", "Telemon Heavy Dreadnought"],
+  ["Supercharge Plasma Pistol", "Overcharged Plasma"],
+  ["Fragstorm Grenade Barrage", "Frag Launchers"],
+  ["Bladeguard Veteran Squad", "Custodian Guard (Sentinel Blades)"],
+  ["Special Issue Ammunition", "Executioner Shot"],
+  ["Supercharge Combi-Plasma", "Combi-plasma: Overcharge"],
+  ["Gladiator Valiant Squad", "Caladius Grav-Tank"],
+  ["a Storm Bolter Drop Pod", "an Orbital Drop Pod"],
+  ["Gladiator Reaper Squad", "Pallas Grav-Attack"],
+  ["Redemptor Dreadnought", "Contemptor-Achillus Dreadnought"],
+  ["Chief Librarian Squad", "Knight-Centura"],
+  ["Storm Bolter Drop Pod", "Orbital Drop Pod"],
+  ["Repulsor Executioner", "Coronus Grav-Carrier"],
+  ["Company Master Squad", "Allarus Shield-Captain"],
+  ["Assault Intercessor", "Vigilators"],
+  ["a Hammerfall Bunker", "an Auric Bunker"],
+  ["Bladeguard Veteran", "Custodian Guard (Sentinel Blades)"],
+  ["a Terminator Squad", "Allarus Custodians"],
+  ["Intercessor Squads", "Custodian Guard"],
+  ["Infiltrator Squad", "Prosecutors"],
+  ["Intercessor Squad", "Custodian Guard"],
+  ["Thunderhawk Relay", "Teleportarium"],
+  ["Hammerfall Bunker", "Auric Bunker"],
+  ["Jump Pack Assault", "Venatari Harness"],
+  ["the Chapter elite", "the host's elite"],
+  ["Eliminator Squads", "Sagittarum Guard"],
+  ["Gladiator Valiant", "Caladius Grav-Tank"],
+  ["Eliminator Squad", "Sagittarum Guard"],
+  ["Eradicator Squad", "Custodian Wardens"],
+  ["Terminator Squad", "Allarus Custodians"],
+  ["Tarantula Turret", "Sentinel Turret"],
+  ["Gladiator Reaper", "Pallas Grav-Attack"],
+  ["an Auspex Shrine", "a Listening Post"],
+  ["Chapel Barracks", "Hall of Guardians"],
+  ["Emperor's Wrath", "Culling Stroke: Piercing"],
+  ["Chief Librarian", "Knight-Centura"],
+  ["Power Generator", "Plasma Generator"],
+  ["Outrider Squad", "Vertus Praetors"],
+  ["Company Master", "Allarus Shield-Captain"],
+  ["Chaplain Squad", "Shield-Captain on Dawneagle Jetbike"],
+  ["Twin Las-Talon", "Twin Lascannon"],
+  ["Space Marines", "Adeptus Custodes"],
+  ["Auspex Shrine", "Listening Post"],
+  ["A Thunderhawk", "An Orion Gunship"],
+  ["Captain Squad", "Shield-Captain"],
+  ["Space Marine", "Custodian"],
+  ["Chapter Keep", "Golden Bastion"],
+  ["Intercessors", "Custodian Guard"],
+  ["a Strategium", "an Archivum"],
+  ["Infiltrator", "Prosecutors"],
+  ["Intercessor", "Custodian Guard"],
+  ["Eliminators", "Sagittarum Guard"],
+  ["Eliminator", "Sagittarum Guard"],
+  ["Eradicator", "Custodian Wardens"],
+  ["Terminator", "Allarus Custodians"],
+  ["Strategium", "Archivum"],
+  ["an Armoury", "a Forge of the Ten Thousand"],
+  ["Gladiator", "Pallas and Caladius"],
+  ["Armouries", "Forges of the Ten Thousand"],
+  ["Outrider", "Vertus Praetors"],
+  ["Chaplain", "Shield-Captain on Dawneagle Jetbike"],
+  ["Sanctums", "Halls of Armouries"],
+  ["Armoury", "Forge of the Ten Thousand"],
+  ["Sanctum", "Hall of Armouries"],
+  ["Captain", "Shield-Captain"],
+  ["Smite", "Culling Stroke"]
  ]
 }
