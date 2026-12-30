@@ -12,7 +12,7 @@ other (spear axis onto spear axis, blade down), and made --scale times as large.
 import argparse, gzip, io, json, os, struct, sys
 import numpy as np
 from PIL import Image
-sys.path.insert(0, os.environ.get("TOOLS", os.path.expanduser("~/workspace/dow4-factions-pass-cus/tools")))
+sys.path.insert(0, os.environ.get("TOOLS", os.path.expanduser("~/workspace/dow4-factions/tools")))
 CT = {5121: np.uint8, 5123: np.uint16, 5125: np.uint32, 5126: np.float32}
 NC = {"SCALAR": 1, "VEC2": 2, "VEC3": 3, "VEC4": 4, "MAT4": 16}
 WEAPON = ("gk_hallebarde", "grey_knight_hallebarde")
