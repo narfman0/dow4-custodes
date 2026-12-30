@@ -32,7 +32,8 @@
      "die_1",
      "die_2",
      "die_3"
-    ]
+    ],
+    "moveSpeed": 6.0
    },
    "gild": true
   },
@@ -63,7 +64,8 @@
     "die": [
      "die_1",
      "die_2"
-    ]
+    ],
+    "moveSpeed": 4.0
    },
    "gild": true
   },
@@ -97,7 +99,8 @@
      "die_1",
      "die_2",
      "die_3"
-    ]
+    ],
+    "moveSpeed": 6.0
    },
    "gild": true
   },
@@ -125,7 +128,8 @@
     "die": [
      "die_1",
      "die_2"
-    ]
+    ],
+    "moveSpeed": 7.7
    },
    "gild": true
   },
@@ -156,7 +160,8 @@
     "die": [
      "die_1",
      "die_2"
-    ]
+    ],
+    "moveSpeed": 6.0
    },
    "gild": true
   },
@@ -188,7 +193,8 @@
     "die": [
      "die_02",
      "die_1"
-    ]
+    ],
+    "moveSpeed": 4.8
    },
    "gild": true
   },
@@ -244,7 +250,8 @@
      "die_1",
      "die_2"
     ],
-    "height": 2.0
+    "height": 2.0,
+    "moveSpeed": 7.7
    },
    "race": "sisters",
    "gild": true
@@ -277,7 +284,8 @@
      "die_2",
      "die_3"
     ],
-    "height": 2.7
+    "height": 2.7,
+    "moveSpeed": 4.0
    },
    "race": "sisters",
    "gild": true
@@ -306,7 +314,8 @@
     ],
     "die": [
      "die_1"
-    ]
+    ],
+    "moveSpeed": 2.2
    },
    "gild": true
   },
@@ -352,7 +361,8 @@
        "aim_vertical_left01"
       ]
      }
-    ]
+    ],
+    "moveSpeed": 2.0
    },
    "gild": true
   },
@@ -519,7 +529,8 @@
     ],
     "die": [
      "die_1"
-    ]
+    ],
+    "moveSpeed": 7.8
    },
    "gild": true
   },
@@ -552,7 +563,8 @@
      "die_1",
      "die_2",
      "die_4"
-    ]
+    ],
+    "moveSpeed": 6.5
    },
    "gild": true
   },
@@ -582,7 +594,8 @@
     ],
     "die": [
      "die_02"
-    ]
+    ],
+    "moveSpeed": 5.1
    },
    "gild": true
   },
@@ -646,7 +659,8 @@
     "height": 2.8,
     "fire": [
      "idle_fire_boltpistol"
-    ]
+    ],
+    "moveSpeed": 4.5
    },
    "race": "sisters",
    "gild": true
@@ -945,7 +959,8 @@
      "die_1",
      "die_2",
      "die_3"
-    ]
+    ],
+    "moveSpeed": 6.0
    },
    "gild": true,
    "keys": [
@@ -984,7 +999,8 @@
      "die_1",
      "die_2",
      "die_3"
-    ]
+    ],
+    "moveSpeed": 6.0
    },
    "gild": true
   },
@@ -1015,7 +1031,8 @@
     "die": [
      "die_1",
      "die_2"
-    ]
+    ],
+    "moveSpeed": 4.0
    },
    "gild": true
   },
@@ -1049,7 +1066,8 @@
      "die_1",
      "die_2",
      "die_3"
-    ]
+    ],
+    "moveSpeed": 6.0
    },
    "gild": true
   },
@@ -1077,7 +1095,8 @@
     "die": [
      "die_1",
      "die_2"
-    ]
+    ],
+    "moveSpeed": 7.7
    },
    "gild": true
   },
@@ -1108,7 +1127,8 @@
     "die": [
      "die_1",
      "die_2"
-    ]
+    ],
+    "moveSpeed": 6.0
    },
    "gild": true
   },
@@ -1140,7 +1160,8 @@
     "die": [
      "die_02",
      "die_1"
-    ]
+    ],
+    "moveSpeed": 4.8
    },
    "gild": true
   },
@@ -1171,7 +1192,8 @@
      "die_1",
      "die_2"
     ],
-    "height": 2.0
+    "height": 2.0,
+    "moveSpeed": 7.7
    },
    "race": "sisters",
    "gild": true
@@ -1204,7 +1226,8 @@
      "die_2",
      "die_3"
     ],
-    "height": 2.7
+    "height": 2.7,
+    "moveSpeed": 4.0
    },
    "race": "sisters",
    "gild": true
