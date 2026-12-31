@@ -46,7 +46,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 ## Abilities
 
-*Built, not tested in a match yet and not in a release; it needs a shared plugin newer than 0.4.7.* The Custodes hold their ground in plain sight, the
+*Tested in matches on 2026-12-30, not in a release yet; it needs a shared plugin newer than 0.4.7.* The Custodes hold their ground in plain sight, the
 Silent Sisters smother the enemy. The new abilities are built from abilities of the stock game (all factions) with own numbers, names and texts; their
 effects and sounds are stock. **New** ones are in bold.
 
@@ -70,6 +70,8 @@ effects and sounds are stock. **New** ones are in bold.
 | Allarus Shield-Captain | Wrath of the Ten Thousand; equipment: Emperor's Judgement, Emergency Teleport Reserve, Fire Overwatch |
 | Shield-Captain on Dawneagle | Golden Example (always on); equipment: Interceptor Charge, Dacatarai Stance, Unwavering Sentinel |
 | Knight-Centura | **Culling Stroke** (kills one member of a squad) or, bought, **Culling Stroke: Sweep** (area damage, knocks down); equipment: **Null Aegis** (enemies within 30 m deal 35 % less damage for 10 s), **Creeping Dread** (they take 20 % more). No psychic attacks any more |
+
+![Wargear of Knight-Centura, Allarus Shield-Captain and Shield-Captain; Hall of Guardians; Trajann, Shield-Captain on Dawneagle, Sentinel Blades, Wardens](docs/panels.jpg)
 
 Upgrades, research, stratagems and abilities have pictures of the pack's own, buildings their own cards; none of the Space Marines' is left.
 
@@ -171,4 +173,4 @@ is by KING Art Games.
   floated above the collar. The pictures of these three above still show the old models.
 - **Interface:** gold and red, seen on a stock map with the pack picked in the lobby.
 
-Not tested: playing it by hand, voices by ear, stratagem and ability names on screen, saving and loading.
+Not tested: playing it by hand, voices by ear, saving and loading.
