@@ -45,7 +45,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | Shield-Captain on Dawneagle Jetbike | `unit_spm_chaplainuniq*` |
 
 **New in 0.7.0:** the Custodian Guard (Pyrithite Spears) are on sale, in the Hall of Guardians beside the Custodian Guard: 320 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
-them. Computer players do not buy them yet. It needs the shared plugin 0.7.0.
+them. Computer players buy them too. It needs the shared plugin 0.7.0.
 
 ## Transports
 
