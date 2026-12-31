@@ -73,6 +73,8 @@ effects and sounds are stock. **New** ones are in bold.
 
 ![Wargear of Knight-Centura, Allarus Shield-Captain and Shield-Captain; Hall of Guardians; Trajann, Shield-Captain on Dawneagle, Sentinel Blades, Wardens](docs/panels.jpg)
 
+The Custodian Guard's leader, the Allarus Custodians and the Allarus Shield-Captain carry the weapon you buy for them; with it the Guard's leader puts the Vexilla away.
+
 Upgrades, research, stratagems and abilities have pictures of the pack's own, buildings their own cards; none of the Space Marines' is left.
 
 ## Buildings
@@ -138,7 +140,7 @@ is by KING Art Games.
 
 | | | |
 |---|---|---|
-| ![Trajann Valoris](docs/units/trajann.jpg)<br>Trajann Valoris | ![Shield-Captain](docs/units/shield_captain.jpg)<br>Shield-Captain | ![Allarus Shield-Captain](docs/units/allarus_captain.jpg)<br>Allarus Shield-Captain |
+| ![Trajann Valoris](docs/units/trajann.jpg)<br>Trajann Valoris | ![Shield-Captain](docs/units/shield_captain.jpg)<br>Shield-Captain | ![Allarus Shield-Captain](docs/units/allarus_captain_spear.jpg)<br>Allarus Shield-Captain |
 | ![Shield-Captain on Dawneagle Jetbike](docs/units/dawneagle_captain.jpg)<br>Shield-Captain on Dawneagle Jetbike | ![Knight-Centura](docs/units/knight_centura.jpg)<br>Knight-Centura | ![Custodian Guard](docs/units/custodian_guard.jpg)<br>Custodian Guard |
 | ![Custodian Guard leader with the Vexilla](docs/units/guard_vexilla.jpg)<br>Custodian Guard leader with the Vexilla | ![Custodian Guard (Pyrithite Spears)](docs/units/guard_pyrithite.jpg)<br>Custodian Guard (Pyrithite Spears) | ![Custodian Guard (Sentinel Blades)](docs/units/custodian_sentinel.jpg)<br>Custodian Guard (Sentinel Blades) |
 | ![Leader of the Sentinel Blades](docs/units/sentinel_leader.jpg)<br>Leader of the Sentinel Blades | ![Custodian Wardens](docs/units/custodian_warden.jpg)<br>Custodian Wardens | ![Leader of the Custodian Wardens](docs/units/warden_leader.jpg)<br>Leader of the Custodian Wardens |

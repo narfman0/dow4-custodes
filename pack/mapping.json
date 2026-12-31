@@ -809,6 +809,119 @@
       "moveSpeed": 4.0,
       "source": "kit_vigilator_leader",
       "height": 2.28
+    },
+    "guard_leader_pyrithite": {
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "run_stormbolter_1",
+        "run_stormbolter_2"
+      ],
+      "melee": [
+        "melee_1_halberd",
+        "melee_2_halberd",
+        "melee_3_halberd"
+      ],
+      "fire": [
+        "fire_spear"
+      ],
+      "die": [
+        "die_1",
+        "die_2",
+        "die_3"
+      ],
+      "moveSpeed": 6.0,
+      "source": "kit_guard_leader_pyrithite",
+      "height": 3.08,
+      "_note": "the Guard's leader with the pyrithite spear he bought (art/swap_arm.py)"
+    },
+    "allarus_pyrithite": {
+      "source": "kit_allarus_pyrithite",
+      "idle": [
+        "idle_01",
+        "idle_02",
+        "idle_04"
+      ],
+      "move": [
+        "run_2"
+      ],
+      "melee": [
+        "melee_006",
+        "melee_007",
+        "melee_008"
+      ],
+      "fire": [
+        "fire_stormbolter"
+      ],
+      "die": [
+        "die_02",
+        "die_1"
+      ],
+      "height": 3.81,
+      "_cardYaw": -60,
+      "moveSpeed": 4.8,
+      "_note": "the Allarus with the pyrithite spear they bought (art/swap_arm.py)"
+    },
+    "allarus_captain_spear": {
+      "source": "kit_allarus_captain_spear",
+      "idle": [
+        "idle_01",
+        "idle_02",
+        "idle_04"
+      ],
+      "move": [
+        "run_2"
+      ],
+      "melee": [
+        "melee_006",
+        "melee_007",
+        "melee_008"
+      ],
+      "fire": [
+        "fire_stormbolter"
+      ],
+      "die": [
+        "die_02",
+        "die_1"
+      ],
+      "height": 3.82,
+      "_cardYaw": -60,
+      "moveSpeed": 5.1,
+      "_note": "the Allarus Shield-Captain as he starts, with a guardian spear (art/swap_arm.py)"
+    },
+    "telemon_fist": {
+      "source": "kit_telemon",
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "move": [
+        "walk_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3",
+        "melee_4"
+      ],
+      "fire": [
+        "fire_2"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ],
+      "height": 6.01,
+      "moveSpeed": 2.0,
+      "run": [
+        "walk_2"
+      ],
+      "runSpeed": 3.7,
+      "_note": "with the plasma projector it also fires from its fist"
     }
   },
   "units": {
@@ -866,9 +979,9 @@
     "spm_phoboscptuniq*": "shield_captain",
     "mod_spm_phoboscptuniq*": "shield_captain",
     "cus_phoboscptuniq*": "shield_captain",
-    "spm_termcptuniq*": "allarus_captain",
-    "mod_spm_termcptuniq*": "allarus_captain",
-    "cus_termcptuniq*": "allarus_captain",
+    "spm_termcptuniq*": "allarus_captain_spear",
+    "mod_spm_termcptuniq*": "allarus_captain_spear",
+    "cus_termcptuniq*": "allarus_captain_spear",
     "spm_chaplainuniq*": "dawneagle_captain",
     "mod_spm_chaplainuniq*": "dawneagle_captain",
     "cus_chaplainuniq*": "dawneagle_captain",
@@ -901,6 +1014,16 @@
     "spm_infiltratsgt*": "prosecutor_leader",
     "mod_spm_infiltratsgt*": "prosecutor_leader",
     "spm_asintercessorsgt*": "vigilator_leader",
-    "mod_spm_asintercessorsgt*": "vigilator_leader"
+    "mod_spm_asintercessorsgt*": "vigilator_leader",
+    "spm_intercessorsgt_hmrplasma*": "warden_leader",
+    "mod_spm_intercessorsgt_hmrplasma*": "warden_leader",
+    "spm_intercessorsgt_pwrflame*": "guard_leader_pyrithite",
+    "mod_spm_intercessorsgt_pwrflame*": "guard_leader_pyrithite",
+    "spm_terminator_hvyflamer*": "allarus_pyrithite",
+    "mod_spm_terminator_hvyflamer*": "allarus_pyrithite",
+    "spm_termcptuniq_hammer*": "allarus_captain",
+    "mod_spm_termcptuniq_hammer*": "allarus_captain",
+    "spm_invictor_incendium*": "telemon_fist",
+    "mod_spm_invictor_incendium*": "telemon_fist"
   }
 }
