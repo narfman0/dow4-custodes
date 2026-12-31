@@ -1,5 +1,11 @@
 {
  "names": {
+  "tooltip_abi_cus_purging_heat_title": "Purging Heat",
+  "tooltip_abi_cus_purging_heat_content": "Deals more damage and pierces armour better for a duration.",
+  "upg_cus_purging_heat_name": "Purging Heat",
+  "upg_cus_purging_heat_description": "Deals more damage and pierces armour better for a duration.",
+  "unit_cus_infernus_pyreblaster_role": "Short-Range Infantry",
+  "unit_cus_infernus_pyreblaster_description": "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>",
   "unit_cus_trajann_name": "Trajann Valoris",
   "unit_cus_shield_captain_name": "Shield-Captain",
   "unit_cus_allarus_captain_name": "Allarus Shield-Captain",

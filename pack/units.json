@@ -7,7 +7,14 @@
     { "id": "unit_cus_knight_centura", "donor": "unit_spm_chflibruniq_default", "style": "melee", "silent": true }
   ],
   "teleporters": ["bdg_cus_redeployment_s1"],
+  "offers": [
+    {"at": "bdg_spm_production1", "like": "unit_spm_intercessor_boltrifle_default", "unit": "unit_spm_infernus_pyreblaster", "price": [320, 0], "time": 15, "marks": true, "rating": 5}
+  ],
+  "drop": {
+    "unit_spm_infernus": ["upg_spm_intercessor_stalkerboltrifle", "upg_spm_intercessor_autoboltrifle", "upg_spm_intercessor_auxgrenade", "upg_spm_intercessorsgt_pwrflame", "upg_spm_intercessorsgt_hmrplasma", "upg_spm_intercessor_grenade_ability"]
+  },
   "abilities": {
+    "abi_cus_purging_heat": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_infernus"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.25], ["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 4]] },
     "abi_cus_null_grenades": { "like": "abi_spm_general_grenade_throw", "give": ["unit_spm_infiltrat"], "cooldown": 30 },
     "abi_cus_silent_advance": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_asintercessor"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", 0.4], ["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.15]] },
     "abi_cus_praesidium_shields": { "like": "abi_adm_skimarshaluniq_aurabuff", "give": ["unit_spm_bladeguard"], "radius": 20, "stack": false, "buff": {"AllDamage": 0, "IncomingDamageMultiplier": -0.1} },
@@ -32,7 +39,7 @@
   "upgrades": { "upg_spm_asintjumppack_chainswd": { "cost": 4.0 } },
   "stats": {
     "unit_spm_intercessor": { "squad": 0.5, "hp": 2.1, "damage": 2.0, "cost": 1.2 },
-    "unit_spm_infernus": { "squad": 0.5, "hp": 2.1, "damage": 2.0, "cost": 1.2 },
+    "unit_spm_infernus": { "squad": 0.5, "hp": 2.62, "damage": 4.0, "upkeep": 25.6 },
     "unit_spm_terminator": { "squad": 0.5, "hp": 2.1, "damage": 2.0, "cost": 1.2 },
     "unit_spm_bladeguard": { "hp": 1.4, "damage": 1.25, "cost": 1.28 },
     "unit_spm_eradic": { "hp": 1.4, "damage": 1.25, "cost": 1.28 },

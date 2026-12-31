@@ -1,4 +1,5 @@
 {
+  "cards": {"infernus": "guard_pyrithite"},
   "models": {
     "custodian_guard": {
       "source": "kit_custodian_guard",
