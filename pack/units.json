@@ -1,6 +1,16 @@
 {
   "units": [
-    { "id": "unit_cus_trajann", "donor": "unit_spm_primarch_lion", "cost": 2.0, "time": 1.4 },
+    { "id": "unit_cus_trajann", "donor": "unit_spm_primarch_lion", "upkeep": 80, "own": {
+      "hp": 17500, "contempt": 250, "speed": 5.5, "turn": 1000,
+      "armor": 8, "invuln": 0.2, "vision": 70, "shootRange": 12, "meleeRange": 11, "attackRange": -5, "retreatTime": 14, "retreatSpeed": 5.5, "downedAt": 30, "rating": 20,
+      "weapons": {
+        "wpn_spm_primarch_melee": {"damage": 2700, "ap": 10, "invulnAp": 0, "minRange": 0, "maxRange": -1, "optimalRange": 14, "cooldown": 0},
+        "wpn_spm_primarch_charge": {"damage": 240, "ap": 1, "invulnAp": 0, "minRange": 5, "maxRange": 30, "optimalRange": 14, "cooldown": 0}
+      },
+      "orders": ["abi_com_retreat", "abi_com_general_hero_reinforcement"],
+      "abilities": ["abi_spm_primarch_aggroreduction"],
+      "slots": ["upg_spm_lion_battlecry", "upg_spm_lion_charge"]
+    }},
     { "id": "unit_cus_shield_captain", "donor": "unit_spm_phoboscptuniq_default", "hp": 2.0, "cost": 1.143, "stealth": false },
     { "id": "unit_cus_allarus_captain", "donor": "unit_spm_termcptuniq_default" },
     { "id": "unit_cus_dawneagle_captain", "boards": false, "donor": "unit_spm_chaplainuniq_default" },
@@ -8,12 +18,16 @@
   ],
   "teleporters": ["bdg_cus_redeployment_s1"],
   "offers": [
+    {"at": "bdg_spm_hq", "like": "unit_spm_phoboscptuniq_default", "unit": "unit_cus_trajann", "price": [700, 60], "time": 42},
     {"at": "bdg_spm_production1", "like": "unit_spm_intercessor_boltrifle_default", "unit": "unit_spm_infernus_pyreblaster", "price": [320, 0], "time": 15, "marks": true, "rating": 5}
   ],
   "drop": {
     "unit_spm_infernus": ["upg_spm_intercessor_stalkerboltrifle", "upg_spm_intercessor_autoboltrifle", "upg_spm_intercessor_auxgrenade", "upg_spm_intercessorsgt_pwrflame", "upg_spm_intercessorsgt_hmrplasma", "upg_spm_intercessor_grenade_ability"]
   },
   "abilities": {
+    "abi_spm_lion_battlecry": {"cooldown": 45, "duration": 15, "radius": 30, "buff": {"AllDamage": 0.75, "IncomingDamageMultiplier": -0.8}},
+    "abi_spm_primarch_aggroreduction": {"buff": {"AggroWeight": -0.75}},
+    "abi_spm_lion_charge": {"cooldown": 2, "charges": 3, "refill": 20, "range": 52, "hit": {"damage": 80, "ap": 10, "radius": 18}},
     "abi_cus_purging_heat": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_infernus"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.25], ["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 4]] },
     "abi_cus_null_grenades": { "like": "abi_spm_general_grenade_throw", "give": ["unit_spm_infiltrat"], "cooldown": 30 },
     "abi_cus_silent_advance": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_asintercessor"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", 0.4], ["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.15]] },
