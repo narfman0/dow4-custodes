@@ -37,7 +37,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | Telemon Heavy Dreadnought | `unit_spm_invictor*` |
 | Pallas Grav-Attack | `unit_spm_gladiator_reaper*` |
 | Caladius Grav-Tank | `unit_spm_gladiator_valiant*` |
-| Coronus Grav-Carrier | `unit_spm_repulsorexec*` |
+| Coronus Grav-Carrier (carries two squads) | `unit_spm_repulsorexec*` |
 | Trajann Valoris | `unit_spm_primarch*` |
 | Allarus Shield-Captain | `unit_spm_termcptuniq*` |
 | Shield-Captain | `unit_spm_phoboscptuniq*` |
@@ -46,6 +46,13 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 **Not in 0.6.0:** the Custodian Guard (Pyrithite Spears) are on sale, in the Hall of Guardians beside the Custodian Guard: 320 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
 them. Computer players do not buy them yet. It needs a shared plugin newer than 0.6.0.
+
+## Transports
+
+Not in 0.6.0. The Coronus Grav-Carrier carries two squads, commanders on foot included. Select infantry and right-click on the transport to board; its button
+"Unload" lets everybody out. A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When the transport is destroyed,
+its passengers are thrown out with 40 % less health. Vehicles, walkers, Vertus Praetors and the Shield-Captain on Dawneagle Jetbike stay outside. The computer player
+does not load its transports.
 
 ## Abilities
 
