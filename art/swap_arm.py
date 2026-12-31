@@ -66,7 +66,7 @@ def beside(a, b):
 def share(path):
     d = gzip.open(path).read()
     if d[:4] != b"PNT2": sys.exit(path + ": not a PNT2 file")
-    return Image.open(io.BytesIO(d[8:])).convert("RGB")
+    return Image.open(io.BytesIO(d[8:])).convert("RGB").transpose(Image.Transpose.FLIP_TOP_BOTTOM)   # stored upside down, write() turns it again
 
 
 def main():

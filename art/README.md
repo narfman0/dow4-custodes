@@ -22,6 +22,9 @@ Sculpts, rigs, bakes and finished models are not in this repository (`CREDITS.md
    - A changed clip table (`dreads/*_clips.py`) comes into a finished figure with `figure.py clip`.
 4. Vehicles `vehicles/`, dreadnoughts `dreads/` (own README): own skeletons and clips.
 5. Into the pack: `install.py <model>` (copies the model, sets clips and height in `mapping.json`, writes the Army Painter areas).
+   A figure built anew needs its Army Painter areas anew as well, they lie elsewhere in the picture then: `install.py --paint <model> <share.npy>`
+   makes only that file. With the old one the figure is blotchy in every scheme but the first (the Sagittarum of 2026-12-31).
 6. Feet: `footspeed.py` measures the ground speed of the move clips; the values go into `MOVE` in `kits.py`.
 7. Buildings: `remake_colours.py`, then `hq.py` (statues) and `buildings.py` (gold). Badge: `badge.py`.
 8. Another weapon without the kits: `swap_arm.py <body.glb> <arm.glb> <out.glb>` puts the right arm and weapon of one finished figure on another.
+   `--paint <body.paint> <arm.paint> <out.paint>` does the same with the Army Painter areas; do it again when either figure's areas change.
