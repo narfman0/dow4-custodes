@@ -175,7 +175,12 @@
       ],
       "die": [
         "die_1"
-      ]
+      ],
+      "muzzle": {
+        "eff_R_bolterpistol": ["lance", 1.203, 1.379, 2.588],
+        "eff_R_gun": ["hull", -0.01083, 1.288, 1.874],
+        "eff_L_gun": ["hull", -0.01083, 1.288, 1.874]
+      }
     },
     "prosecutor": {
       "source": "kit_prosecutor",
@@ -256,7 +261,25 @@
       "run": [
         "walk_2"
       ],
-      "runSpeed": 4.2
+      "runSpeed": 4.2,
+      "muzzle": {
+        "eff_fraglauncher_L1": ["dn_weapon", 1.098, 1.943, 4.031],
+        "eff_fraglauncher_L": ["dn_weapon", 1.098, 1.943, 4.031],
+        "eff_fraglauncher_L3": ["dn_weapon", 1.098, 1.943, 4.031],
+        "eff_fraglauncher_L2": ["dn_weapon", 1.098, 1.943, 4.031],
+        "eff_fraglauncher_R1": ["dn_weapon", 1.098, 1.943, 4.031],
+        "eff_fraglauncher_R": ["dn_weapon", 1.098, 1.943, 4.031],
+        "eff_fraglauncher_R3": ["dn_weapon", 1.098, 1.943, 4.031],
+        "eff_fraglauncher_R2": ["dn_weapon", 1.098, 1.943, 4.031],
+        "eff_R_heavyonslaughtgatlingcannon": ["dn_weapon", 1.098, 1.943, 4.031],
+        "eff_heavyflamer": ["dn_farm_l", -1.668, 2, -0.1371],
+        "eff_macroplasmaincinerator": ["dn_weapon", 1.098, 1.943, 4.031],
+        "eff_stormbolter_L1": ["dn_weapon", 1.098, 1.943, 4.031],
+        "eff_stormbolter_L2": ["dn_weapon", 1.098, 1.943, 4.031],
+        "eff_stormbolter_R1": ["dn_weapon", 1.098, 1.943, 4.031],
+        "eff_stormbolter_R2": ["dn_weapon", 1.098, 1.943, 4.031],
+        "eff_onslaughtgatlingcannon": ["dn_farm_l", -1.668, 2, -0.1371]
+      }
     },
     "telemon": {
       "source": "kit_telemon",
@@ -286,7 +309,17 @@
       "run": [
         "walk_2"
       ],
-      "runSpeed": 3.7
+      "runSpeed": 3.7,
+      "muzzle": {
+        "eff_twinautocannon_01": ["dn_farm_l", -1.739, 3.301, 3.861],
+        "eff_twinautocannon_02": ["dn_farm_l", -1.739, 3.301, 3.861],
+        "eff_heavybolter": ["dn_farm_l", -1.739, 3.301, 3.861],
+        "eff_fragstormgrenadelauncher_01": ["dn_farm_l", -1.739, 3.301, 3.861],
+        "eff_fragstormgrenadelauncher_02": ["dn_farm_l", -1.739, 3.301, 3.861],
+        "eff_fragstormgrenadelauncher_03": ["dn_farm_l", -1.739, 3.301, 3.861],
+        "eff_ironhailheavystubber_R": ["dn_farm_l", -1.739, 3.301, 3.861],
+        "eff_ironhailheavystubber_L": ["dn_farm_l", -1.739, 3.301, 3.861]
+      }
     },
     "pallas": {
       "source": "kit_pallas",
@@ -313,7 +346,19 @@
           ],
           "arc": 8
         }
-      ]
+      ],
+      "muzzle": {
+        "eff_L_heavy_onslaught_gatling_cannon": ["gun", -0.5686, 1.361, 2.52],
+        "eff_R_heavy_onslaught_gatling_cannon": ["gun", 0.5686, 1.361, 2.516],
+        "eff_L_tempest_bolter_reaper_01": ["gun", -0.5686, 1.361, 2.52],
+        "eff_L_tempest_bolter_reaper_02": ["gun", -0.5686, 1.361, 2.52],
+        "eff_L_tempest_bolter_reaper_03": ["gun", -0.5686, 1.361, 2.52],
+        "eff_L_tempest_bolter_reaper_04": ["gun", -0.5686, 1.361, 2.52],
+        "eff_R_tempest_bolter_reaper_01": ["gun", 0.5686, 1.361, 2.516],
+        "eff_R_tempest_bolter_reaper_02": ["gun", 0.5686, 1.361, 2.516],
+        "eff_R_tempest_bolter_reaper_03": ["gun", 0.5686, 1.361, 2.516],
+        "eff_R_tempest_bolter_reaper_04": ["gun", 0.5686, 1.361, 2.516]
+      }
     },
     "caladius": {
       "source": "kit_caladius",
@@ -339,7 +384,15 @@
             "gun"
           ]
         }
-      ]
+      ],
+      "muzzle": {
+        "eff_L_twin_las_talon": ["gun", -1.11, 3.468, 2.193],
+        "eff_R_twin_las_talon": ["gun", 1.114, 3.467, 2.196],
+        "eff_L_multi_melta_valiant_01": ["gun", -1.11, 3.468, 2.193],
+        "eff_L_multi_melta_valiant_02": ["gun", -1.11, 3.468, 2.193],
+        "eff_R_multi_melta_valiant_01": ["gun", 1.114, 3.467, 2.196],
+        "eff_R_multi_melta_valiant_02": ["gun", 1.114, 3.467, 2.196]
+      }
     },
     "coronus": {
       "source": "kit_coronus",
@@ -365,7 +418,26 @@
             "gun"
           ]
         }
-      ]
+      ],
+      "muzzle": {
+        "eff_weapon_twinIcarusIronhailHeavyStubber_L": ["gun", -0.5647, 4.525, 2.223],
+        "eff_weapon_twinIcarusIronhailHeavyStubber_R": ["gun", -0.5647, 4.525, 2.223],
+        "eff_weapon_heavyOnslaughtGatlingCannon": ["gun", -0.5647, 4.525, 2.223],
+        "eff_L_frag_grenade_4": ["gun", -0.5647, 4.525, 2.223],
+        "eff_L_frag_grenade_5": ["gun", -0.5647, 4.525, 2.223],
+        "eff_L_frag_grenade_6": ["gun", -0.5647, 4.525, 2.223],
+        "eff_R_frag_grenade_4": ["gun", -0.5647, 4.525, 2.223],
+        "eff_R_frag_grenade_5": ["gun", -0.5647, 4.525, 2.223],
+        "eff_R_frag_grenade_6": ["gun", -0.5647, 4.525, 2.223],
+        "eff_weapon_heavyLaserDestroyer": ["gun", 0.5678, 4.516, 2.22],
+        "eff_weapon_twinHeavyBolter_R": ["gun", 0.5678, 4.516, 2.22],
+        "eff_weapon_twinHeavyBolter_L": ["gun", -0.5647, 4.525, 2.223],
+        "eff_weapon_stormbolters_L1": ["gun", -0.5647, 4.525, 2.223],
+        "eff_weapon_stormbolters_L2": ["gun", -0.5647, 4.525, 2.223],
+        "eff_weapon_stormbolters_R1": ["gun", 0.5678, 4.516, 2.22],
+        "eff_weapon_stormbolters_R2": ["gun", 0.5678, 4.516, 2.22],
+        "eff_weapon_macroplasmaincinerator": ["gun", 0.5678, 4.516, 2.22]
+      }
     },
     "trajann": {
       "source": "kit_trajann",
@@ -464,7 +536,13 @@
       "die": [
         "die_1"
       ],
-      "height": 3.83
+      "height": 3.83,
+      "muzzle": {
+        "rider_eff_staff": ["lance", 1.203, 1.379, 2.588],
+        "rider_eff_R_hand": ["lance", 1.203, 1.379, 2.588],
+        "eff_R_gun": ["hull", -0.008914, 1.219, 1.832],
+        "eff_L_gun": ["hull", -0.008914, 1.219, 1.832]
+      }
     },
     "knight_centura": {
       "source": "kit_knight_centura",
@@ -921,7 +999,16 @@
         "walk_2"
       ],
       "runSpeed": 3.7,
-      "_note": "with the plasma projector it also fires from its fist"
+      "_note": "with the plasma projector it also fires from its fist",
+      "muzzle": {
+        "eff_incendium_01": ["dn_hand_r", 1.921, 2.001, -0.006278],
+        "eff_heavybolter": ["dn_farm_l", -1.739, 3.301, 3.861],
+        "eff_fragstormgrenadelauncher_01": ["dn_farm_l", -1.739, 3.301, 3.861],
+        "eff_fragstormgrenadelauncher_02": ["dn_farm_l", -1.739, 3.301, 3.861],
+        "eff_fragstormgrenadelauncher_03": ["dn_farm_l", -1.739, 3.301, 3.861],
+        "eff_ironhailheavystubber_R": ["dn_farm_l", -1.739, 3.301, 3.861],
+        "eff_ironhailheavystubber_L": ["dn_farm_l", -1.739, 3.301, 3.861]
+      }
     }
   },
   "units": {
