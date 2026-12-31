@@ -231,6 +231,7 @@
     },
     "vigilator": {
       "source": "kit_vigilator",
+      "rightHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -927,6 +928,7 @@
       }
     },
     "vigilator_leader": {
+      "rightHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
