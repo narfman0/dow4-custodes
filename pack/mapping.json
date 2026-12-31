@@ -112,7 +112,7 @@
       "_cardYaw": -75,
       "moveSpeed": 7.0,
       "muzzle": {
-        "eff_*": ["bip01 r hand", 0.6496, 0.1845, 1.803]
+        "eff_*": ["bip01 r hand", 0.6492, 0.205, 1.697]
       }
     },
     "venatari": {
@@ -832,7 +832,7 @@
       "height": 2.85,
       "_cardYaw": -75,
       "muzzle": {
-        "eff_*": ["bip01 r hand", 0.6427, 0.1882, 1.789]
+        "eff_*": ["bip01 r hand", 0.6423, 0.2087, 1.683]
       }
     },
     "venatari_leader": {

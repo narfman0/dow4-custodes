@@ -17,6 +17,8 @@ Sculpts, rigs, bakes and finished models are not in this repository (`CREDITS.md
      (Vigilators, Knight-Centura): the longer run of another figure, trunk and weapon as before. 2.4 to 2.6 steps a second instead of 4.4 to 4.6.
    - `figure.py grip` for everything on the Grey Knight's skeleton (Guard, Wardens, Venatari, Shield-Captain, Trajann and their leaders): the spear stays
      in the fist in the strikes; the forearm was drawn out to it.
+   - `figure.py seat <sagittarum> .08 <out>`, then `figure.py wrist <out> melee_attack_2 idle_firing_psycannon <out>`, soldier and leader: fist and gun sit on the
+     cuff, and the long gun no longer goes into the ground in the strike. `tools/muzzles.py --write` of dow4-factions afterwards.
    - A changed clip table (`dreads/*_clips.py`) comes into a finished figure with `figure.py clip`.
 4. Vehicles `vehicles/`, dreadnoughts `dreads/` (own README): own skeletons and clips.
 5. Into the pack: `install.py <model>` (copies the model, sets clips and height in `mapping.json`, writes the Army Painter areas).

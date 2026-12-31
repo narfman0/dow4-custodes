@@ -18,6 +18,13 @@
         Figures on the Grey Knight's skeleton: in his strikes the hand takes the halberd 0.77 m further along the shaft. Fist and spear of
         the kits are one piece and go with the halberd's bone, so the forearm was drawn out into a band. The spear is put back into the
         hand it was modelled in, in every clip; its turning and the arms stay as they are.
+
+    figure.py wrist <in.glb> <clip> <other clip> <out.glb>
+        For the Sagittarum, whose strike was made for a small weapon: the long gun hung from a bent wrist and went 0.6 m into the ground.
+        In this clip the right hand keeps the bend of the other clip's first frame, and the barrel is raised where it would touch the ground.
+
+    figure.py seat <in.glb> <distance> <out.glb>
+        What hangs on the right hand (fist and gun) that much nearer to the elbow, in model units: the kit's fist stood off the cuff.
 """
 import json, re, struct, sys
 import numpy as np
@@ -200,10 +207,39 @@ def grip(src, dst, weapon="grey_knight_hallebarde", hand="bip01 r hand"):
     g.save(dst)
 
 
+def held(g, h):
+    """Vertices that hang on one joint, in its own space."""
+    out = []
+    for m in g.j["meshes"]:
+        for p in m["primitives"]: A = p["attributes"]; w = g.acc(A["WEIGHTS_0"]).astype(float); own = np.array(g.joints)[g.acc(A["JOINTS_0"])[np.arange(len(w)), w.argmax(1)]] == h; out.append((A, own))
+    return out
+
+
+def wrist(src, name, other_, dst, hand="bip01 r hand"):
+    g = Glb(src); h = g.ix[hand]; R, P, S = g.clip(name); R[:, h] = g.clip(other_)[0][0, h]; G, H = g.world(R, P); M = np.linalg.inv(g.bind[h])
+    v = np.concatenate([g.acc(A["POSITION"])[own] for A, own in held(g, h)]).astype(float) @ M[:3, :3].T + M[:3, 3]; v = v[::7]; far = v[np.linalg.norm(v, axis=1).argmax()]; up = np.zeros(len(R))
+    turn = lambda f, x: np.r_[ax[f] * np.sin(x / 2), np.cos(x / 2)]; d = rot(G[:, h], far); d[:, 1] = 0; ax = np.cross(d, (0, 1, 0)); ax /= np.linalg.norm(ax, axis=1, keepdims=True)
+    for f in range(len(R)):
+        while up[f] < 1.6 and (rot(np.tile(mul(turn(f, up[f]), G[f, h]), (len(v), 1)), v)[:, 1] + H[f, h, 1]).min() < .03: up[f] += .02
+    k = np.exp(-(np.arange(-6, 7) / 3.) ** 2); most = np.max([np.roll(np.pad(up, 4, mode="edge"), i) for i in range(-3, 4)], 0)[4:-4]; up = np.convolve(np.pad(most, 6, mode="edge"), k / k.sum(), "valid")
+    for f in range(len(R)): R[f, h] = mul(inv(G[f, g.par[h]]), mul(turn(f, up[f]), G[f, h]))
+    for f in range(1, len(R)):
+        if R[f, h] @ R[f - 1, h] < 0: R[f, h] *= -1
+    print(f"{name}: barrel raised by up to {np.degrees(up.max()):.0f} degrees"); g.setclip(name, R, P); g.save(dst)
+
+
+def seat(src, by, dst, hand="bip01 r hand"):
+    g = Glb(src); h = g.ix[hand]; d = g.bind[g.par[h]][:3, 3] - g.bind[h][:3, 3]; n = 0
+    for A, own in held(g, h): q = g.acc(A["POSITION"]).copy(); q[own] += d / np.linalg.norm(d) * by; A["POSITION"] = g.put(q, "VEC3", target=34962); n += own.sum()
+    print(f"{n} vertices moved by {by} towards the elbow"); g.save(dst)
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["mirror"] and len(a) == 3: mirror(*a[1:])
     elif a[:1] == ["legs"] and len(a) in (6, 7, 8): legs(*a[1:6], *(float(v) for v in a[6:]))
     elif a[:1] == ["clip"] and len(a) == 5: clips(*a[1:])
     elif a[:1] == ["grip"] and len(a) == 3: grip(*a[1:])
+    elif a[:1] == ["wrist"] and len(a) == 5: wrist(*a[1:])
+    elif a[:1] == ["seat"] and len(a) == 4: seat(a[1], float(a[2]), a[3])
     else: sys.exit(__doc__)
