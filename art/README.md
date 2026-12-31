@@ -10,6 +10,12 @@ Sculpts, rigs, bakes and finished models are not in this repository (`CREDITS.md
    joints off `grid.py`, `slices.py`, `shells.py`; judge with `look.py -- out.png 600 out/<model>.glb <clip:moment[:view]>...`.
    `vigilator_leader` and `prosecutor_leader` wear another kit's helmet without a neck, and the kit of `sagittarum` has a hollow collar: after
    every build of theirs run `neck.py` on the GLB (command lines in its header), else the helmet floats.
+   Then `figure.py`, no Blender needed, on every build of these:
+   - `figure.py mirror` for `custodian_sentinel`, `sentinel_leader`, `vigilator`, `vigilator_leader`, `knight_centura` (`mirror=True`): weapon in the right
+     hand, as the game's units hold it. In paired moves the plugin turns their limbs like the donor's, and the shield did the cutting.
+   - `figure.py legs <sentinel> move_run_1 kit_custodian_guard.glb run_stormbolter_1 <out> .07` and `figure.py legs <sister> run kit_prosecutor.glb move <out>`
+     (Vigilators, Knight-Centura): the longer run of another figure, trunk and weapon as before. 2.4 to 2.6 steps a second instead of 4.4 to 4.6.
+   - A changed clip table (`dreads/*_clips.py`) comes into a finished figure with `figure.py clip`.
 4. Vehicles `vehicles/`, dreadnoughts `dreads/` (own README): own skeletons and clips.
 5. Into the pack: `install.py <model>` (copies the model, sets clips and height in `mapping.json`, writes the Army Painter areas).
 6. Feet: `footspeed.py` measures the ground speed of the move clips; the values go into `MOVE` in `kits.py`.

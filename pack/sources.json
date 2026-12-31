@@ -9,7 +9,7 @@
    ],
    "args": "--show grey_knight_head,grey_knight_torso,grey_knight_shoulder_pad_left,grey_knight_shoulder_pad_right,grey_knight_storm_bolter,grey_knight_hallebarde2,sceau_halberd,sceau_torso_r,sceau_leg_l --clips idle_1,idle_2,idle_3,run_stormbolter_1,run_stormbolter_2,melee_1_halberd,melee_2_halberd,melee_3_halberd,stormbolter_fire_idle,stormbolter_fire_idle_2,die_1,die_2,die_3",
    "mapping": {
-    "height": 3.1,
+    "height": 3.59,
     "idle": [
      "idle_1",
      "idle_2",
@@ -33,7 +33,7 @@
      "die_2",
      "die_3"
     ],
-    "moveSpeed": 6.0
+    "moveSpeed": 7.02
    },
    "gild": true
   },
@@ -44,7 +44,7 @@
    ],
    "args": "--show company_champion,champion_shield,icon,object02,power_sword --clips idle_1,idle_2,idle_3,move_run_1,melee_attack_1,melee_attack_2,melee_attack_3,idle_firing,die_1,die_2",
    "mapping": {
-    "height": 3.15,
+    "height": 3.53,
     "idle": [
      "idle_1",
      "idle_2",
@@ -65,7 +65,7 @@
      "die_1",
      "die_2"
     ],
-    "moveSpeed": 4.0
+    "moveSpeed": 7.02
    },
    "gild": true
   },
@@ -76,7 +76,7 @@
    ],
    "args": "--show grey_knight_head,grey_knight_torso,grey_knight_shoulder_pad_left,grey_knight_shoulder_pad_right,grey_knight_storm_bolter,grey_knight_hallebarde2,sceau_halberd,sceau_torso_r,sceau_leg_l,grey_knights_pagne,grey_knights_encensoir --clips idle_1,idle_2,idle_3,run_stormbolter_1,run_stormbolter_2,melee_1_halberd,melee_2_halberd,melee_3_halberd,stormbolter_fire_idle,stormbolter_fire_idle_2,die_1,die_2,die_3",
    "mapping": {
-    "height": 3.15,
+    "height": 3.62,
     "idle": [
      "idle_1",
      "idle_2",
@@ -100,7 +100,7 @@
      "die_2",
      "die_3"
     ],
-    "moveSpeed": 6.0
+    "moveSpeed": 7.02
    },
    "gild": true
   },
@@ -111,7 +111,7 @@
    ],
    "args": "--show sm_grey_knight,helmet,left_shoulder_pad,right_shoulder_pad,right_calf_script,left_calf_plain,weapon_pyscannon,purity_seal_4,purity_seal_1 --clips idle_1_psycannon,idle_2_psycannon,run_1_psycannon,melee_attack_2,idle_firing_psycannon,die_1,die_2",
    "mapping": {
-    "height": 2.75,
+    "height": 2.85,
     "idle": [
      "idle_1_psycannon",
      "idle_2_psycannon"
@@ -129,7 +129,7 @@
      "die_1",
      "die_2"
     ],
-    "moveSpeed": 7.7
+    "moveSpeed": 7.0
    },
    "gild": true
   },
@@ -140,7 +140,7 @@
    ],
    "args": "--show sm_grey_knight,helmet,left_shoulder_pad,right_shoulder_pad,right_calf_plain,left_calf_script,teleport_pack,nemesis_force_falchion,nemesis_force_falchion01,weapon_wrist_bolter,purity_seal_5,purity_seal_3 --clips idle_1_sword,idle_2_sword,idle_3_sword,move_run_sword,melee_attack_1_falchion,melee_attack_3_falchion,melee_attack_4_falchion,idle_firing_sword,die_1,die_2",
    "mapping": {
-    "height": 3.1,
+    "height": 3.77,
     "idle": [
      "idle_1_sword",
      "idle_2_sword",
@@ -161,7 +161,7 @@
      "die_1",
      "die_2"
     ],
-    "moveSpeed": 6.0
+    "moveSpeed": 7.02
    },
    "gild": true
   },
@@ -172,7 +172,7 @@
    ],
    "args": "--show gk_neck,gk_joints,gk_belt_random_01,gk_hip_r,gk_hip_l,gk_chain,gk_panty,gk_thigh_r,gk_knee_armor_r,gk_leg_r,gk_foot_r,gk_toe_r,gk_belt,gk_thigh_l,gk_leg_l,gk_knee_armor_l,gk_foot_l,gk_toe_l,gk_shoulder_l,gk_shoulder_innerarmor_l,gk_shoulder_innerarmor_r,gk_shoulder_r,gk_torso,gk_upperarm_r,gk_elbowarmor,gk_frontarm_r,gk_hand_r,gk_upperarm_l,gk_elbowarmor_l,gk_frontarm_l,gk_hand_l,gk_head,gk_random_shield_squared,gk_random_torso_icon_01,gk_random_book,gk_stormbolter,gk_hallebarde --clips idle_01,idle_02,idle_04,run_1,run_2,melee_006,melee_007,melee_008,fire_stormbolter,die_02,die_1",
    "mapping": {
-    "height": 3.0,
+    "height": 4.19,
     "idle": [
      "idle_01",
      "idle_02",
@@ -194,7 +194,7 @@
      "die_02",
      "die_1"
     ],
-    "moveSpeed": 4.8
+    "moveSpeed": 5.28
    },
    "gild": true
   },
@@ -205,7 +205,7 @@
    ],
    "args": "--show tempest_obj_hull,tempest_obj_autocannon,tempest_obj_rockets_1_l,tempest_obj_rockets_2_l,tempest_obj_rockets_3_l,tempest_obj_rockets_4_l,tempest_obj_rockets_1_r,tempest_obj_rockets_2_r,tempest_obj_rockets_3_r,tempest_obj_rockets_4_r --clips idle_1,idle_2,idle_3,move,aim_fire_autocannon",
    "mapping": {
-    "height": 2.25,
+    "height": 3.79,
     "idle": [
      "idle_1",
      "idle_2",
@@ -285,7 +285,7 @@
      "die_3"
     ],
     "height": 2.7,
-    "moveSpeed": 4.0
+    "moveSpeed": 7.2
    },
    "race": "sisters",
    "gild": true
@@ -297,7 +297,7 @@
    ],
    "args": "--show dreadnought_torso,sarcophigus_1,decoration_set_1,dreadnaught_melee_shoulder_l,dreadnaught_melee_bicep_l,dreadnaught_melee_forearm_l,dreadnaught_melee_wrist_l,dreadnaught_melee_glove_l,dreadnaught_melee_palm_l,dreadnaught_fingerfront_l,dreadnaught_fingerinner_l,dreadnaught_fingeroutter_l,dreadnaught_fingerback_l,dreadnaught_melee_l_panel,decoration_ccw_seal_1,incinerator,assault_cannon_r,assault_cannon_chamber_r,decoration_spotlight_1,smoke_launcher --clips idle_1,run_1,melee_1,melee_2,melee_3,assault_cannon_fire_overlay,die_1",
    "mapping": {
-    "height": 5.9,
+    "height": 5.51,
     "idle": [
      "idle_1"
     ],
@@ -315,7 +315,8 @@
     "die": [
      "die_1"
     ],
-    "moveSpeed": 2.2
+    "moveSpeed": 2.64,
+    "runSpeed": 5.04
    },
    "gild": true
   },
@@ -326,7 +327,7 @@
    ],
    "args": "--hide objflamer --clips idle_body,idle_body02,idle_body03,move,melee_attack01,melee_attack02,melee_attack03,fire_gatling_psi_cannon,die",
    "mapping": {
-    "height": 8.6,
+    "height": 7.81,
     "idle": [
      "idle_body",
      "idle_body02",
@@ -362,7 +363,8 @@
       ]
      }
     ],
-    "moveSpeed": 2.0
+    "moveSpeed": 3.08,
+    "runSpeed": 7.22
    },
    "gild": true
   },
@@ -511,7 +513,7 @@
    ],
    "args": "--show terminator_upperarm_l,gk_shoulder_pad_l,terminator_joints,terminator_hand_r,terminator_arm_pipe_l,terminator_arm_pipe_r,terminator_elbowarmor_l,terminator_elbowarmor,terminator_hand_l,terminator_joints01,terminator_leg_bracing,terminator_torso,terminator_legs,terminator_legs_2,gk_kneearmor_r,gk_kneearmor_l,terminator_forearm_l,terminator_upperarm_r,gk_shoulder_pad_r,terminator_forearm_r,gk_elbowarmor,head_sergeant_2,terminator_neck,weapon_thunder_hammer,weapon_storm_shield_01,terminator_chest_piece_01,loin_cloth_gk_2,terminator_shins_02,gk_shoulder_shield_2,shoulder_r_decoration_01,visual_seal_08,visual_seal_12,visual_skull_left_leg_03,visual_book_right_leg,gk_chain_rattle --clips th_idle_1,th_idle_2,th_idle_3,th_run_1,th_melee_1,th_melee_2,fire_1,die_1",
    "mapping": {
-    "height": 3.55,
+    "height": 4.25,
     "idle": [
      "th_idle_1",
      "th_idle_2",
@@ -530,7 +532,7 @@
     "die": [
      "die_1"
     ],
-    "moveSpeed": 7.8
+    "moveSpeed": 8.58
    },
    "gild": true
   },
@@ -541,7 +543,7 @@
    ],
    "args": "--show grey_knight_head,grey_knight_torso,grey_knight_shoulder_pad_left,grey_knight_shoulder_pad_right,grey_knight_storm_bolter,grey_knight_power_sword2,sceau_sword_hilt,grey_knights_encensoir,grey_knights_pagne,grey_knight_armories --clips idle_justicar_1,idle_justicar_2,idle_justicar_3,run_justicar_1,run_justicar_2,melee_1,melee_2,melee_3,stormbolter_fire_idle,die_1,die_2,die_4",
    "mapping": {
-    "height": 3.0,
+    "height": 3.85,
     "idle": [
      "idle_justicar_1",
      "idle_justicar_2",
@@ -564,7 +566,7 @@
      "die_2",
      "die_4"
     ],
-    "moveSpeed": 6.5
+    "moveSpeed": 7.61
    },
    "gild": true
   },
@@ -575,7 +577,7 @@
    ],
    "args": "--hide inquisition_id_banner,inquisition_id_banner_l,inquisition_id_banner_r,inquisition_id_banner_pole,gk_random_shield_rounded,gk_gm_shield,gk_random_magazine,gk_random_book2 --clips idle_01,idle_02,idle_03,run_1,melee_01,melee_02,melee_03,fire,die_02",
    "mapping": {
-    "height": 3.35,
+    "height": 4.2,
     "idle": [
      "idle_01",
      "idle_02",
@@ -595,7 +597,7 @@
     "die": [
      "die_02"
     ],
-    "moveSpeed": 5.1
+    "moveSpeed": 5.61
    },
    "gild": true
   },
@@ -606,7 +608,7 @@
    ],
    "args": "--show grey_knight_justicar_artificer,loin_cloth,right_calf_mastercrafted,left_calf_mastercrafted,right_shoulder_pad_justicar,left_shoulder_pad_justicar,helmet_mastercrafted,weapon_daemon_hammer,weapon_wrist_bolter_mastercrafted,refractor,purity_seal_5,purity_seal_2,purity_seal_1 --clips idle_1_sword,idle_2_sword,idle_4_sword,daemonhammer_run_1,daemonhammer_melee_1,daemonhammer_melee_2,daemonhammer_melee_3,idle_firing_sword,die_1,die_2",
    "mapping": {
-    "height": 3.55,
+    "height": 4.48,
     "idle": [
      "idle_1_sword",
      "idle_2_sword",
@@ -660,7 +662,7 @@
     "fire": [
      "idle_fire_boltpistol"
     ],
-    "moveSpeed": 4.5
+    "moveSpeed": 8.1
    },
    "race": "sisters",
    "gild": true
@@ -936,7 +938,7 @@
    ],
    "args": "--show grey_knight_head,grey_knight_torso,grey_knight_shoulder_pad_left,grey_knight_shoulder_pad_right,grey_knight_storm_bolter,grey_knight_hallebarde2,sceau_halberd,sceau_torso_r,sceau_leg_l --clips idle_1,idle_2,idle_3,run_stormbolter_1,run_stormbolter_2,melee_1_halberd,melee_2_halberd,melee_3_halberd,stormbolter_fire_idle,stormbolter_fire_idle_2,die_1,die_2,die_3",
    "mapping": {
-    "height": 3.1,
+    "height": 3.59,
     "idle": [
      "idle_1",
      "idle_2",
@@ -960,7 +962,7 @@
      "die_2",
      "die_3"
     ],
-    "moveSpeed": 6.0
+    "moveSpeed": 7.02
    },
    "gild": true,
    "keys": [
@@ -976,7 +978,7 @@
    ],
    "args": "--show grey_knight_head,grey_knight_torso,grey_knight_shoulder_pad_left,grey_knight_shoulder_pad_right,grey_knight_storm_bolter,grey_knight_hallebarde2,sceau_halberd,sceau_torso_r,sceau_leg_l,grey_knights_pagne,grey_knights_encensoir --clips idle_1,idle_2,idle_3,run_stormbolter_1,run_stormbolter_2,melee_1_halberd,melee_2_halberd,melee_3_halberd,stormbolter_fire_idle,stormbolter_fire_idle_2,die_1,die_2,die_3",
    "mapping": {
-    "height": 3.15,
+    "height": 3.7,
     "idle": [
      "idle_1",
      "idle_2",
@@ -1000,7 +1002,7 @@
      "die_2",
      "die_3"
     ],
-    "moveSpeed": 6.0
+    "moveSpeed": 7.02
    },
    "gild": true
   },
@@ -1011,7 +1013,7 @@
    ],
    "args": "--show company_champion,champion_shield,icon,object02,power_sword --clips idle_1,idle_2,idle_3,move_run_1,melee_attack_1,melee_attack_2,melee_attack_3,idle_firing,die_1,die_2",
    "mapping": {
-    "height": 3.15,
+    "height": 3.36,
     "idle": [
      "idle_1",
      "idle_2",
@@ -1032,7 +1034,7 @@
      "die_1",
      "die_2"
     ],
-    "moveSpeed": 4.0
+    "moveSpeed": 7.02
    },
    "gild": true
   },
@@ -1043,7 +1045,7 @@
    ],
    "args": "--show grey_knight_head,grey_knight_torso,grey_knight_shoulder_pad_left,grey_knight_shoulder_pad_right,grey_knight_storm_bolter,grey_knight_hallebarde2,sceau_halberd,sceau_torso_r,sceau_leg_l,grey_knights_pagne,grey_knights_encensoir --clips idle_1,idle_2,idle_3,run_stormbolter_1,run_stormbolter_2,melee_1_halberd,melee_2_halberd,melee_3_halberd,stormbolter_fire_idle,stormbolter_fire_idle_2,die_1,die_2,die_3",
    "mapping": {
-    "height": 3.15,
+    "height": 3.6,
     "idle": [
      "idle_1",
      "idle_2",
@@ -1067,7 +1069,7 @@
      "die_2",
      "die_3"
     ],
-    "moveSpeed": 6.0
+    "moveSpeed": 7.02
    },
    "gild": true
   },
@@ -1078,7 +1080,7 @@
    ],
    "args": "--show sm_grey_knight,helmet,left_shoulder_pad,right_shoulder_pad,right_calf_script,left_calf_plain,weapon_pyscannon,purity_seal_4,purity_seal_1 --clips idle_1_psycannon,idle_2_psycannon,run_1_psycannon,melee_attack_2,idle_firing_psycannon,die_1,die_2",
    "mapping": {
-    "height": 2.75,
+    "height": 2.85,
     "idle": [
      "idle_1_psycannon",
      "idle_2_psycannon"
@@ -1096,7 +1098,7 @@
      "die_1",
      "die_2"
     ],
-    "moveSpeed": 7.7
+    "moveSpeed": 7.0
    },
    "gild": true
   },
@@ -1107,7 +1109,7 @@
    ],
    "args": "--show sm_grey_knight,helmet,left_shoulder_pad,right_shoulder_pad,right_calf_plain,left_calf_script,teleport_pack,nemesis_force_falchion,nemesis_force_falchion01,weapon_wrist_bolter,purity_seal_5,purity_seal_3 --clips idle_1_sword,idle_2_sword,idle_3_sword,move_run_sword,melee_attack_1_falchion,melee_attack_3_falchion,melee_attack_4_falchion,idle_firing_sword,die_1,die_2",
    "mapping": {
-    "height": 3.1,
+    "height": 3.77,
     "idle": [
      "idle_1_sword",
      "idle_2_sword",
@@ -1128,7 +1130,7 @@
      "die_1",
      "die_2"
     ],
-    "moveSpeed": 6.0
+    "moveSpeed": 7.02
    },
    "gild": true
   },
@@ -1139,7 +1141,7 @@
    ],
    "args": "--show gk_neck,gk_joints,gk_belt_random_01,gk_hip_r,gk_hip_l,gk_chain,gk_panty,gk_thigh_r,gk_knee_armor_r,gk_leg_r,gk_foot_r,gk_toe_r,gk_belt,gk_thigh_l,gk_leg_l,gk_knee_armor_l,gk_foot_l,gk_toe_l,gk_shoulder_l,gk_shoulder_innerarmor_l,gk_shoulder_innerarmor_r,gk_shoulder_r,gk_torso,gk_upperarm_r,gk_elbowarmor,gk_frontarm_r,gk_hand_r,gk_upperarm_l,gk_elbowarmor_l,gk_frontarm_l,gk_hand_l,gk_head,gk_random_shield_squared,gk_random_torso_icon_01,gk_random_book,gk_stormbolter,gk_hallebarde --clips idle_01,idle_02,idle_04,run_1,run_2,melee_006,melee_007,melee_008,fire_stormbolter,die_02,die_1",
    "mapping": {
-    "height": 3.0,
+    "height": 4.19,
     "idle": [
      "idle_01",
      "idle_02",
@@ -1161,7 +1163,7 @@
      "die_02",
      "die_1"
     ],
-    "moveSpeed": 4.8
+    "moveSpeed": 5.28
    },
    "gild": true
   },
@@ -1227,7 +1229,7 @@
      "die_3"
     ],
     "height": 2.7,
-    "moveSpeed": 4.0
+    "moveSpeed": 7.2
    },
    "race": "sisters",
    "gild": true

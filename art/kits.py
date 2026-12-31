@@ -164,7 +164,7 @@ def axe_free(p):                                   # the axe's back spike leans 
 AXT, AXE = np.array((.02, .46, .885)), np.array((0., -.885, .46))
 KITS = {
     "custodian_guard": dict(
-        size=1.17,
+        size=1.369,
         rig="grey_knight", sc=.0545, budget=19000,
         parts={"body": dict(file="g2/cus2_body.STL", role="body"), "head": dict(file="g2/cus2_head.STL", role="head", tris=1.3), "armR": dict(file="g2/cus2_R_arm.STL", role="armR"), "armL": dict(file="g2/cus2_L_arm.STL", role="armL")},
         J=dict(pelvis=(1.4, -2.4, 20.5), spine=(1.4, -2.2, 22.5), spine1=(1.3, -2, 25), chest=(1.3, -1.8, 28), neck=(1.4, -2, 32.5), head=(1.8, -3, 34),
@@ -174,7 +174,7 @@ KITS = {
         padbone=GK_PAD, padr=3.2, legr=(4.6, 6.4, 6.0), footr=6, cloth=lambda q, s, J: (np.abs(q[:, 0] - 1.3) < 3.1) & (q[:, 2] > 6.4) & (q[:, 2] < 20) & (q[:, 1] < -3.6), zones=spear_guard, clips=GK_CLIPS + ["fire_spear"], aimclip=("fire_spear", "idle_1", 1.0, 8, True),
         butt={"R": ((-15.1, -5, 21), (-6.1, 53, -7), 6, .8)}, map={"fire": ["fire_spear"], "height": None}),
     "custodian_sentinel": dict(
-        size=1.17,
+        size=1.369,
         rig="purifier", mirror=True, sc=.0545, budget=20000,
         parts={"body": dict(file="g3/cus03_body.STL", role="body"), "head": dict(file="g3/cus03_head.STL", role="head", tris=1.3), "armR": dict(file="g3/cus03_sword.STL", role="armR", voxel=.006), "armL": dict(file="g3/cus03_shield.STL", role="armL", tris=1.2)},
         J=dict(pelvis=(3.7, -.8, 20.5), spine=(3.7, -.9, 22.5), spine1=(3.7, -1, 25), chest=(3.7, -1, 28), neck=(3.8, -1.6, 32.5), head=(3.8, -2.6, 34),
@@ -185,7 +185,7 @@ KITS = {
         padbone={"L": "force_commander_shoulder_pad_l", "R": "force_commander_shoulder_pad_r"}, padr=3.2, legr=(4.6, 6.2, 5.8), footr=6, cloth=lambda q, s, J: (np.abs(q[:, 0] - 3.9) < 3.9) & (q[:, 2] > 5.4) & (q[:, 2] < 20) & (q[:, 1] < -3.4),
         zones=sentinel, clips=["idle_1", "idle_2", "idle_3", "move_run_1", "melee_attack_1", "melee_attack_2", "melee_attack_3", "idle_firing", "die_1", "die_2"], map={"height": None}),
     "custodian_warden": dict(
-        size=1.17,
+        size=1.369,
         rig="grey_knight", sc=.0515, budget=22000, swing=.3,
         parts={"body": dict(file="g1/cus_body.STL", role="body", tris=1.2, voxel=.006), "head": dict(file="g1/cus_head.STL", role="head", tris=1.2), "armR": dict(file="g1/cus_r_arm.STL", role="armR", voxel=.006, lowcut=lambda p: ~((p[:, 2] > 32.5) & (p[:, 2] < 43) & (p[:, 1] > -9.4) & (p[:, 1] < -6))), "armL": dict(file="g1/cus_left_arm.STL", role="armL", voxel=.006)},
         J=dict(pelvis=(.6, -.5, 23.6), spine=(.6, -.6, 25.5), spine1=(.6, -.6, 28.5), chest=(.6, -.6, 31), neck=(.6, -1.2, 35.6), head=(.6, -2, 37),
@@ -196,7 +196,7 @@ KITS = {
         zones=warden, clips=GK_CLIPS + ["fire_spear"], clipfrom=[("custodian_guard", "fire_spear")], butt={"R": ((-9.4, -10, 27), (-3.5, 3, -44), 6, .75)}, map={"fire": ["fire_spear"], "height": None}),
     # the kit figure stands at x 78.6, y -20; the helmet lies over the second body, 28.8 to the side; the gun with its fist lies apart
     "sagittarum": dict(
-        size=1.17,
+        size=1.369,
         rig="purgation", sc=.0545, budget=20000,
         parts={"body": dict(file="sag/Sagitarius_Body_fixed.stl", role="body", off=(-78.6, 20, 0)), "head": dict(file="sag/Sagittarum_Helm.stl", role="head", off=(-49.8, 20, 0), tris=1.3), "armR": dict(file="sag/Sagitarius_R_Arm1_fixed.stl", role="armR", off=(-78.6, 20, 0)),
                "armL": dict(file="sag/Sagitarius_L_Arm3_with_hand_fixed.stl", role="armL", off=(-78.6, 20, 0)), "gun": dict(file="sag/Sagitarius_Bolter_1_fixed.stl", role="handR", off=(-1.7, 18.2, -2.2), tris=1.3)},
@@ -207,7 +207,7 @@ KITS = {
         padbone={"L": "force_commander_shoulder_pad_l", "R": "force_commander_shoulder_pad_r"}, padr=3.2, legr=(4.6, 6.2, 5.8), footr=6, cloth=lambda q, s, J: (np.abs(q[:, 0]) < 3.6) & (q[:, 2] > 6) & (q[:, 2] < 20) & (q[:, 1] < -3),
         zones=sagit, clips=["idle_1_psycannon", "idle_2_psycannon", "run_1_psycannon", "melee_attack_2", "idle_firing_psycannon", "die_1", "die_2"], map={"height": None}),
     "venatari": dict(
-        size=1.17,
+        size=1.369,
         rig="grey_knight", sc=.0545, budget=24000, swing=.4,
         parts={"body": dict(file="ven/Venatari_Legs_1A.stl", role="body", tris=1.5, voxel=.006), "torso": dict(file="ven/Venatari_Torso.stl", role="chest"), "head": dict(file="ven/Venatari_Helmet.stl", role="head", voxel=.005), "wingL": dict(file="ven/Venatari_Wing_L.stl", role="chest"), "wingR": dict(file="ven/Venatari_Wing_R.stl", role="chest"),
                "padL": dict(file="ven/Venatari_Pauldron_L_V1.stl", role="padL"), "padR": dict(file="ven/Venatari_Pauldron_L_V1.stl", role="padR", mir=True, off=(.6, 0, 0)), "armL": dict(file="ven/Lance_Arm_V1_L.stl", role="armL"), "armR": dict(file="ven/Lance_Arm_V1_R.stl", role="armR"),
@@ -220,7 +220,7 @@ KITS = {
         zones=venat, clips=GK_CLIPS + ["fire_spear"], clipfrom=[("custodian_guard", "fire_spear")], butt={"R": ((-8.8, 11, 38.5), (.71, -.02, -.70), 5, .5)}, map={"idle": ["idle_1", "idle_2", "idle_3"], "move": ["run_stormbolter_1", "run_stormbolter_2"], "melee": ["melee_1_halberd", "melee_2_halberd", "melee_3_halberd"], "fire": ["fire_spear"], "die": ["die_1", "die_2", "die_3"], "height": None}),
     # legs, torso and helmet stand in place (ground at z 4.6); arms and shoulder plates are moved onto the sockets
     "allarus": dict(
-        size=1.4,
+        size=1.54,
         rig="terminator", sc=.047, budget=25000, swing=.35, waist=(27.6, 29), bones={"chest": "bip01 spine1", "spine1": "-"},
         parts={"body": dict(file="al1/Legs1.stl", role="body", tris=1.2), "torso": dict(file="al1/AllarusTorso.stl", role="chest", tris=.8, voxel=.006), "head": dict(file="al1/AllarusHelmet.stl", role="head", off=(0, 2.4, 0)),
                "padR": dict(file="al1/RightShoulder.stl", role="padR", off=(0, 3.6, 0)), "padL": dict(file="al1/RightShoulder.stl", role="padL", mir=True, off=(24.6, 3.6, 0)),
@@ -256,7 +256,7 @@ KITS = {
         waist=(25, 29), neckz=(38, 39.6), headzone=lambda p: ((np.abs(p[:, 0] + 1.6) < 5) & ((p[:, 2] > 40) | (np.abs(p[:, 0]) < 3.4))) * 1., armr=(2.6, 2.2), padr=2.3, legr=(3.2, 2.9, 2.6), footr=2.8, cloth=lambda q, s, J: (q[:, 1] > -6) & (q[:, 2] > 4) | (q[:, 1] < -12.2) & (np.abs(q[:, 0] + 1.4) < 5) & (q[:, 2] > 3),
         zones=vigilator, clips=["idle_1", "idle_2", "idle_3", "run", "melee_1", "melee_2", "melee_3", "idle_fire_boltpistol", "die_1", "die_2", "die_3"], map={"height": None}),
     "shield_captain": dict(
-        size=1.25, rig="grey_knight", sc=.0515, budget=26000, swing=.3, voxel=.006,
+        size=1.463, rig="grey_knight", sc=.0515, budget=26000, swing=.3, voxel=.006,
         parts={"body": dict(file="cap2/Custodes_Captain_CastellanAxe_Misericordia.stl", role="fused", lowcut=axe_free)},
         J=dict(pelvis=(.6, -.5, 23.6), spine=(.6, -.6, 25.5), spine1=(.6, -.6, 28.5), chest=(.6, -.6, 31), neck=(.6, -1.2, 36.6), head=(.6, -2, 38.6),
                thighL=(3.8, -.4, 23.6), calfL=(4.4, .8, 15), footL=(4.4, 4.4, 4.6), heelL=(4.4, 6.9, 0), toeL=(5.9, -1.4, 0), thighR=(-2.8, -.6, 23.6), calfR=(-5, -2.8, 15), footR=(-7, -.4, 4.6), heelR=(-6.9, 2.6, 0), toeR=(-8, -7.3, 0),
@@ -269,7 +269,7 @@ KITS = {
         zones=captain, clips=GK_CLIPS + ["fire_spear"], clipfrom=[("custodian_guard", "fire_spear")], butt={"R": ((-7.6, -13.6, 32.6), (0, -.068, -1), 6, .72)},
         map={"idle": ["idle_1", "idle_2", "idle_3"], "move": ["run_stormbolter_1", "run_stormbolter_2"], "melee": ["melee_1_halberd", "melee_2_halberd", "melee_3_halberd"], "fire": ["fire_spear"], "die": ["die_2", "die_3"], "height": None}),
     "trajann": dict(
-        size=1.5, rig="grey_knight", sc=.047, budget=30000, swing=.2, voxel=.006, cap=700000,
+        size=1.651, rig="grey_knight", sc=.047, budget=30000, swing=.2, voxel=.006, cap=700000,
         parts={"body": dict(file="traj/body_fix3.stl", role="fused"), "head": dict(file="traj/head_v3_fix.stl", role="head"), "axe": dict(file="traj/axe_fix.stl", role="handR")},
         J=dict(pelvis=(0, 1.4, 22), spine=(0, 1.2, 24.5), spine1=(0, 1, 27), chest=(0, 1, 30), neck=(.1, .6, 35), head=(.2, -.4, 38),
                thighL=(3.6, 1.2, 22), calfL=(8, -2.2, 13.4), footL=(8.8, -.4, 4.4), heelL=(8.8, 2.6, 0), toeL=(9.3, -6.2, 0), thighR=(-3.6, 1.6, 22), calfR=(-6, 1.4, 13.6), footR=(-7.2, 5, 4.4), heelR=(-7, 8, 0), toeR=(-8, -1, 0),
@@ -281,7 +281,7 @@ KITS = {
         map={"idle": ["idle_1", "idle_2", "idle_3"], "move": ["run_stormbolter_1", "run_stormbolter_2"], "melee": ["melee_1_halberd", "melee_2_halberd", "melee_3_halberd"], "fire": ["fire_spear"], "die": ["die_2", "die_3"], "height": None}),
 }
 a = KITS["allarus"]
-KITS["allarus_captain"] = dict(a, size=1.5, budget=27000, zones=allarus_captain, waist=(27.6, 29),
+KITS["allarus_captain"] = dict(a, size=1.651, budget=27000, zones=allarus_captain, waist=(27.6, 29),
     parts={"body": dict(file="alcap/allarus_captain.stl", role="body", off=(12.4, -17.8, 4.6), tris=1.5, voxel=.007), "head": dict(file="al1/Head_NoHelmet.stl", role="head", off=(0, 1.4, 0), tris=1.5), "plume": dict(file="alcap/plume.stl", role="chest", rot=("Z", 90), about=(5.5, -4, 46), off=(6.7, -11.8, .8), voxel=.007),
            "padR": a["parts"]["padR"], "padL": a["parts"]["padL"], "armR": dict(file="al1/CastellanAxeArm.stl", role="armR", off=(14, -39, 20.3), tris=1.4), "armL": a["parts"]["armL"]})
 KITS["allarus_captain"]["J"] = dict(a["J"], farmR=(1, -23, 36.3), handR=(-3, -30.5, 44.3), tipR=(-3.8, -32, 46))
@@ -294,14 +294,17 @@ KITS["knight_centura"] = dict(KITS["vigilator"], size=1.12, zones=centura, map={
 _t = lambda **a: dict({"idle": ["idle_1"], "move": ["move_1"], "fire": ["fire_1"], "die": ["die_1"], "melee": [], "aim": [{"yaw": "turret", "pitch": ["gun"]}], "lift": None, "_note": None}, **a)
 _d = dict(idle=["idle_1", "idle_2", "idle_3"], move=["walk_1", "walk_2"], melee=["melee_1", "melee_2", "melee_3", "melee_4"], fire=["fire_1"], die=["die_1", "die_2"], aim=None)
 OTHER = {
-    "praetor": dict(size=1.1, map=_t(melee=["melee_1", "melee_2"], aim=None)), "dawneagle_captain": dict(of="praetor", size=1.3, map=_t(melee=["melee_1", "melee_2"], aim=None)),
-    "caladius": dict(size=1, map=_t()), "pallas": dict(size=1, map=_t()), "coronus": dict(size=1, map=_t()), "achillus": dict(size=1, map=_d), "telemon": dict(size=1, map=_d)}
+    "praetor": dict(size=1.287, map=_t(melee=["melee_1", "melee_2"], aim=None)), "dawneagle_captain": dict(of="praetor", size=1.521, map=_t(melee=["melee_1", "melee_2"], aim=None)),
+    "caladius": dict(size=1, map=_t()), "pallas": dict(size=1, map=_t()), "coronus": dict(size=1, map=_t()), "achillus": dict(size=1.2, map=_d), "telemon": dict(size=1.3, map=_d)}
 
+# "size": metres in the game = the kit's own rest height times it. Since 2026-12-31 1.17 times larger (Allarus and Trajann 1.1, Achillus 1.2, Telemon 1.3):
+# they stood no taller than a Space Marine. After fit_human.py a figure with mirror=True goes through "figure.py mirror", and Sentinels, Vigilators and the
+# Knight-Centura get the legs of a longer run ("figure.py legs"); README.md, step 3
 # ground speed of the move clips, measured by footspeed.py (feet do not slide at it); goes over "map" in install.py
 _g = lambda v: {"moveSpeed": v}
 _w = lambda a, b: {"move": ["walk_1"], "moveSpeed": a, "run": ["walk_2"], "runSpeed": b}
-MOVE = {"custodian_guard": _g(6.0), "custodian_warden": _g(6.0), "venatari": _g(6.0), "custodian_sentinel": _g(4.0), "sagittarum": _g(7.7), "prosecutor": _g(7.7), "vigilator": _g(4.0), "knight_centura": _g(4.5),
-        "shield_captain": _g(6.5), "trajann": _g(7.8), "allarus": {"move": ["run_2"], "moveSpeed": 4.8}, "allarus_captain": {"move": ["run_2"], "moveSpeed": 5.1}, "achillus": _w(2.2, 4.2), "telemon": _w(2.0, 3.7),
+MOVE = {"custodian_guard": _g(7.02), "custodian_warden": _g(7.02), "venatari": _g(7.02), "custodian_sentinel": _g(7.02), "sagittarum": _g(7.0), "prosecutor": _g(7.7), "vigilator": _g(7.2), "knight_centura": _g(8.1),
+        "shield_captain": _g(7.61), "trajann": _g(8.58), "allarus": {"move": ["run_2"], "moveSpeed": 5.28}, "allarus_captain": {"move": ["run_2"], "moveSpeed": 5.61}, "achillus": _w(2.64, 5.04), "telemon": _w(3.08, 7.22),
         "pallas": {"aim": [{"yaw": "turret", "pitch": ["gun"], "arc": 8}]}}  # its cannons lie beside the keel
 
 # squad leaders and the flame spear: the troopers' kits with other parts. Leaders wear white where the squad wears crimson
@@ -325,7 +328,7 @@ KITS["guard_pyrithite"] = _v("custodian_guard", clips=GK_CLIPS + ["fire_spear"],
 KITS["guard_pyrithite"].pop("aimclip")
 KITS["guard_vexilla"] = _v("custodian_warden", zones=pale(vexilla), parts=_p("custodian_warden", armR=dict(file="vex/Banner_thingy_fixed.stl", role="armR", voxel=.006, tris=1.3)), J=_j("custodian_warden", farmR=(-10.6, -3.6, 28.4), handR=(-9.4, -9, 28.8), tipR=(-8.8, -12.6, 28.8)),
     hold={"R": dict(HALBERD, tip=(0, 0, 1), edge=(0, -1, 0), line=((-8.6, -12.9, 0), (-8.6, -12.9, 69)), grip=(-8.6, -12.9, 28.6), loose=1, r=20, fist=2.4, core=1.6, keep=lambda p: p[:, 1] < -10.4)}, butt={"R": ((-8.6, -12.9, 28.6), (0, 0, -1), 6, .72)})
-KITS["warden_leader"] = _v("shield_captain", size=1.17, budget=22000, zones=pale(captain))
+KITS["warden_leader"] = _v("shield_captain", size=1.369, budget=22000, zones=pale(captain))
 KITS["sentinel_leader"] = _v("custodian_sentinel", zones=pale(sentinel, dict(head=bare)), parts=_p("custodian_sentinel", head=dict(file="al1/Head_NoHelmet.stl", role="head", off=(-8.5, 16, -5.4), tris=1.5)))
 KITS["sagittarum_leader"] = _v("sagittarum", zones=pale(sagit, dict(head=bare)), parts=_p("sagittarum", head=dict(file="ven/Venatari_Head_Hair.stl", role="head", off=(-.5, -21.3, -3.4), tris=1.5)))
 KITS["venatari_leader"] = _v("venatari", zones=pale(venat, dict(head=lambda n, p, r, W, I: Zo(p, "white").out())), parts=_p("venatari", head=dict(file="ven/Venatari_Helmet_Skull.stl", role="head", voxel=.005, tris=1.3), padL=dict(file="ven/Venatari_Pauldron_L_V3.stl", role="padL"), padR=dict(file="ven/Venatari_Pauldron_L_V3.stl", role="padR", mir=True, off=(.6, 0, 0))))

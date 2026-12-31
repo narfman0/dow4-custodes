@@ -24,8 +24,8 @@
         "die_2",
         "die_3"
       ],
-      "height": 3.07,
-      "moveSpeed": 6.0
+      "height": 3.59,
+      "moveSpeed": 7.02
     },
     "custodian_sentinel": {
       "source": "kit_custodian_sentinel",
@@ -49,9 +49,9 @@
         "die_1",
         "die_2"
       ],
-      "height": 3.02,
+      "height": 3.53,
       "_cardYaw": -25,
-      "moveSpeed": 4.0
+      "moveSpeed": 7.02
     },
     "custodian_warden": {
       "source": "kit_custodian_warden",
@@ -77,8 +77,8 @@
         "die_2",
         "die_3"
       ],
-      "height": 3.09,
-      "moveSpeed": 6.0
+      "height": 3.62,
+      "moveSpeed": 7.02
     },
     "sagittarum": {
       "source": "kit_sagittarum",
@@ -99,9 +99,9 @@
         "die_1",
         "die_2"
       ],
-      "height": 2.44,
+      "height": 2.85,
       "_cardYaw": -75,
-      "moveSpeed": 7.7
+      "moveSpeed": 7.0
     },
     "venatari": {
       "source": "kit_venatari",
@@ -127,8 +127,8 @@
         "die_2",
         "die_3"
       ],
-      "height": 3.22,
-      "moveSpeed": 6.0
+      "height": 3.77,
+      "moveSpeed": 7.02
     },
     "allarus": {
       "source": "kit_allarus",
@@ -152,9 +152,9 @@
         "die_02",
         "die_1"
       ],
-      "height": 3.81,
+      "height": 4.19,
       "_cardYaw": -60,
-      "moveSpeed": 4.8
+      "moveSpeed": 5.28
     },
     "praetor": {
       "source": "kit_praetor",
@@ -165,7 +165,7 @@
       "move": [
         "move_1"
       ],
-      "height": 3.24,
+      "height": 3.79,
       "melee": [
         "melee_1",
         "melee_2"
@@ -178,8 +178,8 @@
       ],
       "muzzle": {
         "eff_R_bolterpistol": ["lance", 1.203, 1.379, 2.588],
-        "eff_R_gun": ["hull", -0.01083, 1.288, 1.874],
-        "eff_L_gun": ["hull", -0.01083, 1.288, 1.874]
+        "eff_R_gun": ["hull", -0.01083, 1.211, 1.846],
+        "eff_L_gun": ["hull", -0.01083, 1.211, 1.846]
       }
     },
     "prosecutor": {
@@ -231,7 +231,7 @@
         "die_3"
       ],
       "height": 2.28,
-      "moveSpeed": 4.0
+      "moveSpeed": 7.2
     },
     "achillus": {
       "source": "kit_achillus",
@@ -256,29 +256,29 @@
         "die_1",
         "die_2"
       ],
-      "height": 4.59,
-      "moveSpeed": 2.2,
+      "height": 5.51,
+      "moveSpeed": 2.64,
       "run": [
         "walk_2"
       ],
-      "runSpeed": 4.2,
+      "runSpeed": 5.04,
       "muzzle": {
-        "eff_fraglauncher_L1": ["dn_weapon", 1.098, 1.943, 4.031],
-        "eff_fraglauncher_L": ["dn_weapon", 1.098, 1.943, 4.031],
-        "eff_fraglauncher_L3": ["dn_weapon", 1.098, 1.943, 4.031],
-        "eff_fraglauncher_L2": ["dn_weapon", 1.098, 1.943, 4.031],
-        "eff_fraglauncher_R1": ["dn_weapon", 1.098, 1.943, 4.031],
-        "eff_fraglauncher_R": ["dn_weapon", 1.098, 1.943, 4.031],
-        "eff_fraglauncher_R3": ["dn_weapon", 1.098, 1.943, 4.031],
-        "eff_fraglauncher_R2": ["dn_weapon", 1.098, 1.943, 4.031],
-        "eff_R_heavyonslaughtgatlingcannon": ["dn_weapon", 1.098, 1.943, 4.031],
-        "eff_heavyflamer": ["dn_farm_l", -1.668, 2, -0.1371],
-        "eff_macroplasmaincinerator": ["dn_weapon", 1.098, 1.943, 4.031],
-        "eff_stormbolter_L1": ["dn_weapon", 1.098, 1.943, 4.031],
-        "eff_stormbolter_L2": ["dn_weapon", 1.098, 1.943, 4.031],
-        "eff_stormbolter_R1": ["dn_weapon", 1.098, 1.943, 4.031],
-        "eff_stormbolter_R2": ["dn_weapon", 1.098, 1.943, 4.031],
-        "eff_onslaughtgatlingcannon": ["dn_farm_l", -1.668, 2, -0.1371]
+        "eff_fraglauncher_L1": ["dn_weapon", 1.109, 1.943, 4.056],
+        "eff_fraglauncher_L": ["dn_weapon", 1.109, 1.943, 4.056],
+        "eff_fraglauncher_L3": ["dn_weapon", 1.109, 1.943, 4.056],
+        "eff_fraglauncher_L2": ["dn_weapon", 1.109, 1.943, 4.056],
+        "eff_fraglauncher_R1": ["dn_weapon", 1.109, 1.943, 4.056],
+        "eff_fraglauncher_R": ["dn_weapon", 1.109, 1.943, 4.056],
+        "eff_fraglauncher_R3": ["dn_weapon", 1.109, 1.943, 4.056],
+        "eff_fraglauncher_R2": ["dn_weapon", 1.109, 1.943, 4.056],
+        "eff_R_heavyonslaughtgatlingcannon": ["dn_weapon", 1.109, 1.943, 4.056],
+        "eff_heavyflamer": ["dn_farm_l", -1.668, 1.958, -0.1159],
+        "eff_macroplasmaincinerator": ["dn_weapon", 1.109, 1.943, 4.056],
+        "eff_stormbolter_L1": ["dn_weapon", 1.109, 1.943, 4.056],
+        "eff_stormbolter_L2": ["dn_weapon", 1.109, 1.943, 4.056],
+        "eff_stormbolter_R1": ["dn_weapon", 1.109, 1.943, 4.056],
+        "eff_stormbolter_R2": ["dn_weapon", 1.109, 1.943, 4.056],
+        "eff_onslaughtgatlingcannon": ["dn_farm_l", -1.668, 1.958, -0.1159]
       }
     },
     "telemon": {
@@ -304,21 +304,21 @@
         "die_1",
         "die_2"
       ],
-      "height": 6.01,
-      "moveSpeed": 2.0,
+      "height": 7.81,
+      "moveSpeed": 3.08,
       "run": [
         "walk_2"
       ],
-      "runSpeed": 3.7,
+      "runSpeed": 7.22,
       "muzzle": {
-        "eff_twinautocannon_01": ["dn_farm_l", -1.739, 3.301, 3.861],
-        "eff_twinautocannon_02": ["dn_farm_l", -1.739, 3.301, 3.861],
-        "eff_heavybolter": ["dn_farm_l", -1.739, 3.301, 3.861],
-        "eff_fragstormgrenadelauncher_01": ["dn_farm_l", -1.739, 3.301, 3.861],
-        "eff_fragstormgrenadelauncher_02": ["dn_farm_l", -1.739, 3.301, 3.861],
-        "eff_fragstormgrenadelauncher_03": ["dn_farm_l", -1.739, 3.301, 3.861],
-        "eff_ironhailheavystubber_R": ["dn_farm_l", -1.739, 3.301, 3.861],
-        "eff_ironhailheavystubber_L": ["dn_farm_l", -1.739, 3.301, 3.861]
+        "eff_twinautocannon_01": ["dn_farm_l", -1.645, 3.301, 3.887],
+        "eff_twinautocannon_02": ["dn_farm_l", -1.645, 3.301, 3.887],
+        "eff_heavybolter": ["dn_farm_l", -1.645, 3.301, 3.887],
+        "eff_fragstormgrenadelauncher_01": ["dn_farm_l", -1.645, 3.301, 3.887],
+        "eff_fragstormgrenadelauncher_02": ["dn_farm_l", -1.645, 3.301, 3.887],
+        "eff_fragstormgrenadelauncher_03": ["dn_farm_l", -1.645, 3.301, 3.887],
+        "eff_ironhailheavystubber_R": ["dn_farm_l", -1.645, 3.301, 3.887],
+        "eff_ironhailheavystubber_L": ["dn_farm_l", -1.645, 3.301, 3.887]
       }
     },
     "pallas": {
@@ -462,8 +462,8 @@
         "die_2",
         "die_3"
       ],
-      "height": 3.86,
-      "moveSpeed": 7.8
+      "height": 4.25,
+      "moveSpeed": 8.58
     },
     "shield_captain": {
       "source": "kit_shield_captain",
@@ -488,8 +488,8 @@
         "die_2",
         "die_3"
       ],
-      "height": 3.29,
-      "moveSpeed": 6.5
+      "height": 3.85,
+      "moveSpeed": 7.61
     },
     "allarus_captain": {
       "source": "kit_allarus_captain",
@@ -513,9 +513,9 @@
         "die_02",
         "die_1"
       ],
-      "height": 3.82,
+      "height": 4.2,
       "_cardYaw": -60,
-      "moveSpeed": 5.1
+      "moveSpeed": 5.61
     },
     "dawneagle_captain": {
       "source": "kit_praetor",
@@ -536,12 +536,12 @@
       "die": [
         "die_1"
       ],
-      "height": 3.83,
+      "height": 4.48,
       "muzzle": {
         "rider_eff_staff": ["lance", 1.203, 1.379, 2.588],
         "rider_eff_R_hand": ["lance", 1.203, 1.379, 2.588],
-        "eff_R_gun": ["hull", -0.008914, 1.219, 1.832],
-        "eff_L_gun": ["hull", -0.008914, 1.219, 1.832]
+        "eff_R_gun": ["hull", 0.04747, 1.161, 1.796],
+        "eff_L_gun": ["hull", 0.04747, 1.161, 1.796]
       }
     },
     "knight_centura": {
@@ -567,7 +567,7 @@
         "die_3"
       ],
       "height": 2.56,
-      "moveSpeed": 4.5
+      "moveSpeed": 8.1
     },
     "bld_hq": {
       "source": "bld_hq",
@@ -678,9 +678,9 @@
         "die_2",
         "die_3"
       ],
-      "moveSpeed": 6.0,
+      "moveSpeed": 7.02,
       "source": "kit_guard_pyrithite",
-      "height": 3.07
+      "height": 3.59
     },
     "guard_vexilla": {
       "idle": [
@@ -705,9 +705,9 @@
         "die_2",
         "die_3"
       ],
-      "moveSpeed": 6.0,
+      "moveSpeed": 7.02,
       "source": "kit_guard_vexilla",
-      "height": 3.16
+      "height": 3.7
     },
     "sentinel_leader": {
       "idle": [
@@ -730,9 +730,9 @@
         "die_1",
         "die_2"
       ],
-      "moveSpeed": 4.0,
+      "moveSpeed": 7.02,
       "source": "kit_sentinel_leader",
-      "height": 2.87,
+      "height": 3.36,
       "_cardYaw": -25
     },
     "warden_leader": {
@@ -757,9 +757,9 @@
         "die_2",
         "die_3"
       ],
-      "moveSpeed": 6.0,
+      "moveSpeed": 7.02,
       "source": "kit_warden_leader",
-      "height": 3.08
+      "height": 3.6
     },
     "sagittarum_leader": {
       "idle": [
@@ -779,9 +779,9 @@
         "die_1",
         "die_2"
       ],
-      "moveSpeed": 7.7,
+      "moveSpeed": 7.0,
       "source": "kit_sagittarum_leader",
-      "height": 2.44,
+      "height": 2.85,
       "_cardYaw": -75
     },
     "venatari_leader": {
@@ -807,9 +807,9 @@
         "die_2",
         "die_3"
       ],
-      "moveSpeed": 6.0,
+      "moveSpeed": 7.02,
       "source": "kit_venatari_leader",
-      "height": 3.22
+      "height": 3.77
     },
     "allarus_leader": {
       "idle": [
@@ -832,9 +832,9 @@
         "die_02",
         "die_1"
       ],
-      "moveSpeed": 4.8,
+      "moveSpeed": 5.28,
       "source": "kit_allarus_leader",
-      "height": 3.81,
+      "height": 4.19,
       "_cardYaw": -60
     },
     "prosecutor_leader": {
@@ -884,7 +884,7 @@
         "die_2",
         "die_3"
       ],
-      "moveSpeed": 4.0,
+      "moveSpeed": 7.2,
       "source": "kit_vigilator_leader",
       "height": 2.28
     },
@@ -911,9 +911,9 @@
         "die_2",
         "die_3"
       ],
-      "moveSpeed": 6.0,
+      "moveSpeed": 7.02,
       "source": "kit_guard_leader_pyrithite",
-      "height": 3.08,
+      "height": 3.6,
       "_note": "the Guard's leader with the pyrithite spear he bought (art/swap_arm.py)"
     },
     "allarus_pyrithite": {
@@ -938,9 +938,9 @@
         "die_02",
         "die_1"
       ],
-      "height": 3.81,
+      "height": 4.19,
       "_cardYaw": -60,
-      "moveSpeed": 4.8,
+      "moveSpeed": 5.28,
       "_note": "the Allarus with the pyrithite spear they bought (art/swap_arm.py)"
     },
     "allarus_captain_spear": {
@@ -965,9 +965,9 @@
         "die_02",
         "die_1"
       ],
-      "height": 3.82,
+      "height": 4.2,
       "_cardYaw": -60,
-      "moveSpeed": 5.1,
+      "moveSpeed": 5.61,
       "_note": "the Allarus Shield-Captain as he starts, with a guardian spear (art/swap_arm.py)"
     },
     "telemon_fist": {
@@ -993,21 +993,21 @@
         "die_1",
         "die_2"
       ],
-      "height": 6.01,
-      "moveSpeed": 2.0,
+      "height": 7.81,
+      "moveSpeed": 3.08,
       "run": [
         "walk_2"
       ],
-      "runSpeed": 3.7,
+      "runSpeed": 7.22,
       "_note": "with the plasma projector it also fires from its fist",
       "muzzle": {
-        "eff_incendium_01": ["dn_hand_r", 1.921, 2.001, -0.006278],
-        "eff_heavybolter": ["dn_farm_l", -1.739, 3.301, 3.861],
-        "eff_fragstormgrenadelauncher_01": ["dn_farm_l", -1.739, 3.301, 3.861],
-        "eff_fragstormgrenadelauncher_02": ["dn_farm_l", -1.739, 3.301, 3.861],
-        "eff_fragstormgrenadelauncher_03": ["dn_farm_l", -1.739, 3.301, 3.861],
-        "eff_ironhailheavystubber_R": ["dn_farm_l", -1.739, 3.301, 3.861],
-        "eff_ironhailheavystubber_L": ["dn_farm_l", -1.739, 3.301, 3.861]
+        "eff_incendium_01": ["dn_hand_r", 1.909, 1.981, -0.006278],
+        "eff_heavybolter": ["dn_farm_l", -1.688, 3.301, 3.887],
+        "eff_fragstormgrenadelauncher_01": ["dn_farm_l", -1.688, 3.301, 3.887],
+        "eff_fragstormgrenadelauncher_02": ["dn_farm_l", -1.688, 3.301, 3.887],
+        "eff_fragstormgrenadelauncher_03": ["dn_farm_l", -1.688, 3.301, 3.887],
+        "eff_ironhailheavystubber_R": ["dn_farm_l", -1.688, 3.301, 3.887],
+        "eff_ironhailheavystubber_L": ["dn_farm_l", -1.688, 3.301, 3.887]
       }
     }
   },
