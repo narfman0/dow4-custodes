@@ -466,6 +466,7 @@
     },
     "trajann": {
       "source": "kit_trajann",
+      "leftHanded": false,
       "idle": [
         "idle_1",
         "idle_2",
@@ -495,6 +496,7 @@
     },
     "shield_captain": {
       "source": "kit_shield_captain",
+      "leftHanded": false,
       "idle": [
         "idle_1",
         "idle_2",
@@ -782,6 +784,7 @@
       }
     },
     "warden_leader": {
+      "leftHanded": false,
       "idle": [
         "idle_1",
         "idle_2",

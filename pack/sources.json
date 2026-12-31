@@ -513,6 +513,7 @@
    ],
    "args": "--show terminator_upperarm_l,gk_shoulder_pad_l,terminator_joints,terminator_hand_r,terminator_arm_pipe_l,terminator_arm_pipe_r,terminator_elbowarmor_l,terminator_elbowarmor,terminator_hand_l,terminator_joints01,terminator_leg_bracing,terminator_torso,terminator_legs,terminator_legs_2,gk_kneearmor_r,gk_kneearmor_l,terminator_forearm_l,terminator_upperarm_r,gk_shoulder_pad_r,terminator_forearm_r,gk_elbowarmor,head_sergeant_2,terminator_neck,weapon_thunder_hammer,weapon_storm_shield_01,terminator_chest_piece_01,loin_cloth_gk_2,terminator_shins_02,gk_shoulder_shield_2,shoulder_r_decoration_01,visual_seal_08,visual_seal_12,visual_skull_left_leg_03,visual_book_right_leg,gk_chain_rattle --clips th_idle_1,th_idle_2,th_idle_3,th_run_1,th_melee_1,th_melee_2,fire_1,die_1",
    "mapping": {
+    "leftHanded": false,
     "height": 4.25,
     "idle": [
      "th_idle_1",
@@ -543,6 +544,7 @@
    ],
    "args": "--show grey_knight_head,grey_knight_torso,grey_knight_shoulder_pad_left,grey_knight_shoulder_pad_right,grey_knight_storm_bolter,grey_knight_power_sword2,sceau_sword_hilt,grey_knights_encensoir,grey_knights_pagne,grey_knight_armories --clips idle_justicar_1,idle_justicar_2,idle_justicar_3,run_justicar_1,run_justicar_2,melee_1,melee_2,melee_3,stormbolter_fire_idle,die_1,die_2,die_4",
    "mapping": {
+    "leftHanded": false,
     "height": 3.85,
     "idle": [
      "idle_justicar_1",
@@ -1045,6 +1047,7 @@
    ],
    "args": "--show grey_knight_head,grey_knight_torso,grey_knight_shoulder_pad_left,grey_knight_shoulder_pad_right,grey_knight_storm_bolter,grey_knight_hallebarde2,sceau_halberd,sceau_torso_r,sceau_leg_l,grey_knights_pagne,grey_knights_encensoir --clips idle_1,idle_2,idle_3,run_stormbolter_1,run_stormbolter_2,melee_1_halberd,melee_2_halberd,melee_3_halberd,stormbolter_fire_idle,stormbolter_fire_idle_2,die_1,die_2,die_3",
    "mapping": {
+    "leftHanded": false,
     "height": 3.6,
     "idle": [
      "idle_1",
