@@ -25,7 +25,10 @@
         "die_3"
       ],
       "height": 3.59,
-      "moveSpeed": 7.02
+      "moveSpeed": 7.02,
+      "muzzle": {
+        "eff_*": ["grey_knight_hallebarde", 0.6339, 1.954, 0.947]
+      }
     },
     "custodian_sentinel": {
       "source": "kit_custodian_sentinel",
@@ -51,7 +54,10 @@
       ],
       "height": 3.53,
       "_cardYaw": -25,
-      "moveSpeed": 7.02
+      "moveSpeed": 7.02,
+      "muzzle": {
+        "eff_*": ["bip01 r hand", 0.5817, 1.288, 0.99]
+      }
     },
     "custodian_warden": {
       "source": "kit_custodian_warden",
@@ -78,7 +84,10 @@
         "die_3"
       ],
       "height": 3.62,
-      "moveSpeed": 7.02
+      "moveSpeed": 7.02,
+      "muzzle": {
+        "eff_*": ["grey_knight_hallebarde", 0.5288, 1.787, 1.046]
+      }
     },
     "sagittarum": {
       "source": "kit_sagittarum",
@@ -99,9 +108,12 @@
         "die_1",
         "die_2"
       ],
-      "height": 2.85,
+      "height": 3.06,
       "_cardYaw": -75,
-      "moveSpeed": 7.0
+      "moveSpeed": 7.0,
+      "muzzle": {
+        "eff_*": ["bip01 r hand", 0.6496, 0.1845, 1.803]
+      }
     },
     "venatari": {
       "source": "kit_venatari",
@@ -128,7 +140,10 @@
         "die_3"
       ],
       "height": 3.77,
-      "moveSpeed": 7.02
+      "moveSpeed": 7.02,
+      "muzzle": {
+        "eff_*": ["grey_knight_hallebarde", 0.4288, 2.103, 1.285]
+      }
     },
     "allarus": {
       "source": "kit_allarus",
@@ -154,7 +169,10 @@
       ],
       "height": 4.19,
       "_cardYaw": -60,
-      "moveSpeed": 5.28
+      "moveSpeed": 5.28,
+      "muzzle": {
+        "eff_*": ["gk_hallebarde", 0.6003, 0.6292, 0.7878]
+      }
     },
     "praetor": {
       "source": "kit_praetor",
@@ -205,7 +223,10 @@
         "idle_aim_fire"
       ],
       "height": 2.29,
-      "moveSpeed": 7.7
+      "moveSpeed": 7.7,
+      "muzzle": {
+        "eff_*": ["bip01 r hand", 0.3644, 1.162, 0.6844]
+      }
     },
     "vigilator": {
       "source": "kit_vigilator",
@@ -231,7 +252,10 @@
         "die_3"
       ],
       "height": 2.28,
-      "moveSpeed": 7.2
+      "moveSpeed": 7.2,
+      "muzzle": {
+        "eff_*": ["bip01 l hand", -0.474, 1.143, 0.5086]
+      }
     },
     "achillus": {
       "source": "kit_achillus",
@@ -463,7 +487,10 @@
         "die_3"
       ],
       "height": 4.25,
-      "moveSpeed": 8.58
+      "moveSpeed": 8.58,
+      "muzzle": {
+        "eff_*": ["grey_knight_hallebarde", 0.3574, 2.144, 0.9892]
+      }
     },
     "shield_captain": {
       "source": "kit_shield_captain",
@@ -489,7 +516,10 @@
         "die_3"
       ],
       "height": 3.85,
-      "moveSpeed": 7.61
+      "moveSpeed": 7.61,
+      "muzzle": {
+        "eff_*": ["grey_knight_hallebarde", 0.4883, 1.828, 1.125]
+      }
     },
     "allarus_captain": {
       "source": "kit_allarus_captain",
@@ -515,7 +545,10 @@
       ],
       "height": 4.2,
       "_cardYaw": -60,
-      "moveSpeed": 5.61
+      "moveSpeed": 5.61,
+      "muzzle": {
+        "eff_*": ["gk_hallebarde", 0.5978, 0.7073, 0.771]
+      }
     },
     "dawneagle_captain": {
       "source": "kit_praetor",
@@ -567,7 +600,10 @@
         "die_3"
       ],
       "height": 2.56,
-      "moveSpeed": 8.1
+      "moveSpeed": 8.1,
+      "muzzle": {
+        "eff_*": ["bip01 l hand", -0.474, 1.141, 0.5086]
+      }
     },
     "bld_hq": {
       "source": "bld_hq",
@@ -680,7 +716,10 @@
       ],
       "moveSpeed": 7.02,
       "source": "kit_guard_pyrithite",
-      "height": 3.59
+      "height": 3.59,
+      "muzzle": {
+        "eff_*": ["grey_knight_hallebarde", 0.5576, 2.266, 1.309]
+      }
     },
     "guard_vexilla": {
       "idle": [
@@ -707,7 +746,10 @@
       ],
       "moveSpeed": 7.02,
       "source": "kit_guard_vexilla",
-      "height": 3.7
+      "height": 3.7,
+      "muzzle": {
+        "eff_*": ["grey_knight_hallebarde", 0.4139, 2.475, 1.852]
+      }
     },
     "sentinel_leader": {
       "idle": [
@@ -733,7 +775,10 @@
       "moveSpeed": 7.02,
       "source": "kit_sentinel_leader",
       "height": 3.36,
-      "_cardYaw": -25
+      "_cardYaw": -25,
+      "muzzle": {
+        "eff_*": ["bip01 r hand", 0.58, 1.285, 0.99]
+      }
     },
     "warden_leader": {
       "idle": [
@@ -759,7 +804,10 @@
       ],
       "moveSpeed": 7.02,
       "source": "kit_warden_leader",
-      "height": 3.6
+      "height": 3.6,
+      "muzzle": {
+        "eff_*": ["grey_knight_hallebarde", 0.4971, 1.838, 1.093]
+      }
     },
     "sagittarum_leader": {
       "idle": [
@@ -782,7 +830,10 @@
       "moveSpeed": 7.0,
       "source": "kit_sagittarum_leader",
       "height": 2.85,
-      "_cardYaw": -75
+      "_cardYaw": -75,
+      "muzzle": {
+        "eff_*": ["bip01 r hand", 0.6427, 0.1882, 1.789]
+      }
     },
     "venatari_leader": {
       "idle": [
@@ -809,7 +860,10 @@
       ],
       "moveSpeed": 7.02,
       "source": "kit_venatari_leader",
-      "height": 3.77
+      "height": 3.77,
+      "muzzle": {
+        "eff_*": ["grey_knight_hallebarde", 0.4274, 2.09, 1.276]
+      }
     },
     "allarus_leader": {
       "idle": [
@@ -835,7 +889,10 @@
       "moveSpeed": 5.28,
       "source": "kit_allarus_leader",
       "height": 4.19,
-      "_cardYaw": -60
+      "_cardYaw": -60,
+      "muzzle": {
+        "eff_*": ["gk_hallebarde", 0.6176, 0.7202, 0.7618]
+      }
     },
     "prosecutor_leader": {
       "idle": [
@@ -860,7 +917,10 @@
       ],
       "moveSpeed": 7.7,
       "source": "kit_prosecutor_leader",
-      "height": 2.45
+      "height": 2.45,
+      "muzzle": {
+        "eff_*": ["bip01 r hand", 0.3644, 1.162, 0.6844]
+      }
     },
     "vigilator_leader": {
       "idle": [
@@ -886,7 +946,10 @@
       ],
       "moveSpeed": 7.2,
       "source": "kit_vigilator_leader",
-      "height": 2.28
+      "height": 2.28,
+      "muzzle": {
+        "eff_*": ["bip01 l hand", -0.4761, 1.142, 0.4981]
+      }
     },
     "guard_leader_pyrithite": {
       "idle": [
@@ -914,7 +977,10 @@
       "moveSpeed": 7.02,
       "source": "kit_guard_leader_pyrithite",
       "height": 3.6,
-      "_note": "the Guard's leader with the pyrithite spear he bought (art/swap_arm.py)"
+      "_note": "the Guard's leader with the pyrithite spear he bought (art/swap_arm.py)",
+      "muzzle": {
+        "eff_*": ["grey_knight_hallebarde", 0.5204, 2.059, 1.351]
+      }
     },
     "allarus_pyrithite": {
       "source": "kit_allarus_pyrithite",
@@ -941,7 +1007,10 @@
       "height": 4.19,
       "_cardYaw": -60,
       "moveSpeed": 5.28,
-      "_note": "the Allarus with the pyrithite spear they bought (art/swap_arm.py)"
+      "_note": "the Allarus with the pyrithite spear they bought (art/swap_arm.py)",
+      "muzzle": {
+        "eff_*": ["gk_hallebarde", 0.5324, 0.5337, 1.176]
+      }
     },
     "allarus_captain_spear": {
       "source": "kit_allarus_captain_spear",
@@ -968,7 +1037,10 @@
       "height": 4.2,
       "_cardYaw": -60,
       "moveSpeed": 5.61,
-      "_note": "the Allarus Shield-Captain as he starts, with a guardian spear (art/swap_arm.py)"
+      "_note": "the Allarus Shield-Captain as he starts, with a guardian spear (art/swap_arm.py)",
+      "muzzle": {
+        "eff_*": ["gk_hallebarde", 0.5922, 0.6406, 0.7919]
+      }
     },
     "telemon_fist": {
       "source": "kit_telemon",

@@ -111,7 +111,7 @@
    ],
    "args": "--show sm_grey_knight,helmet,left_shoulder_pad,right_shoulder_pad,right_calf_script,left_calf_plain,weapon_pyscannon,purity_seal_4,purity_seal_1 --clips idle_1_psycannon,idle_2_psycannon,run_1_psycannon,melee_attack_2,idle_firing_psycannon,die_1,die_2",
    "mapping": {
-    "height": 2.85,
+    "height": 3.06,
     "idle": [
      "idle_1_psycannon",
      "idle_2_psycannon"

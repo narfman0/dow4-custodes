@@ -15,6 +15,8 @@ Sculpts, rigs, bakes and finished models are not in this repository (`CREDITS.md
      hand, as the game's units hold it. In paired moves the plugin turns their limbs like the donor's, and the shield did the cutting.
    - `figure.py legs <sentinel> move_run_1 kit_custodian_guard.glb run_stormbolter_1 <out> .07` and `figure.py legs <sister> run kit_prosecutor.glb move <out>`
      (Vigilators, Knight-Centura): the longer run of another figure, trunk and weapon as before. 2.4 to 2.6 steps a second instead of 4.4 to 4.6.
+   - `figure.py grip` for everything on the Grey Knight's skeleton (Guard, Wardens, Venatari, Shield-Captain, Trajann and their leaders): the spear stays
+     in the fist in the strikes; the forearm was drawn out to it.
    - A changed clip table (`dreads/*_clips.py`) comes into a finished figure with `figure.py clip`.
 4. Vehicles `vehicles/`, dreadnoughts `dreads/` (own README): own skeletons and clips.
 5. Into the pack: `install.py <model>` (copies the model, sets clips and height in `mapping.json`, writes the Army Painter areas).

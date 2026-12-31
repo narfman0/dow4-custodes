@@ -197,14 +197,14 @@ KITS = {
     # the kit figure stands at x 78.6, y -20; the helmet lies over the second body, 28.8 to the side; the gun with its fist lies apart
     "sagittarum": dict(
         size=1.369,
-        rig="purgation", sc=.0545, budget=20000,
-        parts={"body": dict(file="sag/Sagitarius_Body_fixed.stl", role="body", off=(-78.6, 20, 0)), "head": dict(file="sag/Sagittarum_Helm.stl", role="head", off=(-49.8, 20, 0), tris=1.3), "armR": dict(file="sag/Sagitarius_R_Arm1_fixed.stl", role="armR", off=(-78.6, 20, 0)),
-               "armL": dict(file="sag/Sagitarius_L_Arm3_with_hand_fixed.stl", role="armL", off=(-78.6, 20, 0)), "gun": dict(file="sag/Sagitarius_Bolter_1_fixed.stl", role="handR", off=(-1.7, 18.2, -2.2), tris=1.3)},
+        rig="purgation", sc=.0545, budget=24000,
+        parts={"body": dict(file="sag/Sagitarius_Body_fixed.stl", role="body", off=(-78.6, 20, 0), voxel=.006), "head": dict(file="sag/Sagittarum_Helm.stl", role="head", off=(-49.8, 20, 0), tris=1.8, voxel=.004), "armR": dict(file="sag/Sagitarius_R_Arm1_fixed.stl", role="armR", off=(-78.6, 20, 0), voxel=.005, tris=1.2),
+               "armL": dict(file="sag/Sagitarius_L_Arm3_with_hand_fixed.stl", role="armL", off=(-78.6, 20, 0), voxel=.005, tris=1.2), "gun": dict(file="sag/Sagitarius_Bolter_1_fixed.stl", role="handR", off=(-1.7, 18.2, -2.2), tris=1.3, voxel=.004)},
         J=dict(pelvis=(0, .5, 20.5), spine=(0, .4, 22.5), spine1=(0, .3, 25), chest=(0, .3, 28), neck=(-.1, 0, 32.5), head=(-.1, -1, 34),
                thighL=(3.4, 0, 20.5), calfL=(5.8, .8, 13), footL=(6.9, 7.6, 5), heelL=(6.4, 12.4, 3.4), toeL=(7.6, 3.4, 0), thighR=(-3.4, 0, 20.5), calfR=(-5.9, -3.6, 13.8), footR=(-6.7, -3.2, 4), heelR=(-7.6, -.6, 0), toeR=(-8, -10, 0),
                uarmL=(5.6, 0, 29.3), farmL=(9.9, 4.4, 22), handL=(9.2, -2.8, 18.6), tipL=(9, -6.5, 17), uarmR=(-5, .1, 29), farmR=(-9.6, 1, 22), handR=(-9.6, -8, 22.8), tipR=(-9.6, -12, 23)),
         hold={"R": dict(tip=(.9, -.43, 0), edge=(0, 0, 1), rtip=(0, -.82, -.57), redge=(0, -.57, .82), line=((0, 0, 0), (0, 0, 1)), grip=(0, 0, 0), keep=lambda p: p[:, 0] > 999)},
-        padbone={"L": "force_commander_shoulder_pad_l", "R": "force_commander_shoulder_pad_r"}, padr=3.2, legr=(4.6, 6.2, 5.8), footr=6, cloth=lambda q, s, J: (np.abs(q[:, 0]) < 3.6) & (q[:, 2] > 6) & (q[:, 2] < 20) & (q[:, 1] < -3),
+        padbone={"L": "force_commander_shoulder_pad_l", "R": "force_commander_shoulder_pad_r"}, padr=99, legr=(4.6, 6.2, 5.8), footr=6, cloth=lambda q, s, J: (np.abs(q[:, 0]) < 3.6) & (q[:, 2] > 6) & (q[:, 2] < 20) & (q[:, 1] < -3),
         zones=sagit, clips=["idle_1_psycannon", "idle_2_psycannon", "run_1_psycannon", "melee_attack_2", "idle_firing_psycannon", "die_1", "die_2"], map={"height": None}),
     "venatari": dict(
         size=1.369,
@@ -330,7 +330,7 @@ KITS["guard_vexilla"] = _v("custodian_warden", zones=pale(vexilla), parts=_p("cu
     hold={"R": dict(HALBERD, tip=(0, 0, 1), edge=(0, -1, 0), line=((-8.6, -12.9, 0), (-8.6, -12.9, 69)), grip=(-8.6, -12.9, 28.6), loose=1, r=20, fist=2.4, core=1.6, keep=lambda p: p[:, 1] < -10.4)}, butt={"R": ((-8.6, -12.9, 28.6), (0, 0, -1), 6, .72)})
 KITS["warden_leader"] = _v("shield_captain", size=1.369, budget=22000, zones=pale(captain))
 KITS["sentinel_leader"] = _v("custodian_sentinel", zones=pale(sentinel, dict(head=bare)), parts=_p("custodian_sentinel", head=dict(file="al1/Head_NoHelmet.stl", role="head", off=(-8.5, 16, -5.4), tris=1.5)))
-KITS["sagittarum_leader"] = _v("sagittarum", zones=pale(sagit, dict(head=bare)), parts=_p("sagittarum", head=dict(file="ven/Venatari_Head_Hair.stl", role="head", off=(-.5, -21.3, -3.4), tris=1.5)))
+KITS["sagittarum_leader"] = _v("sagittarum", zones=pale(sagit, dict(head=bare)), parts=_p("sagittarum", head=dict(file="ven/Venatari_Head_Hair.stl", role="head", off=(-.5, -21.3, -3.4), tris=1.8, voxel=.004)))
 KITS["venatari_leader"] = _v("venatari", zones=pale(venat, dict(head=lambda n, p, r, W, I: Zo(p, "white").out())), parts=_p("venatari", head=dict(file="ven/Venatari_Helmet_Skull.stl", role="head", voxel=.005, tris=1.3), padL=dict(file="ven/Venatari_Pauldron_L_V3.stl", role="padL"), padR=dict(file="ven/Venatari_Pauldron_L_V3.stl", role="padR", mir=True, off=(.6, 0, 0))))
 KITS["allarus_leader"] = _v("allarus", zones=pale(lambda n, p, r, W, I: allarus_captain(n, p, r, W, I) if n in ("armR",) else allarus(n, p, r, W, I), dict(head=bare)), J=KITS["allarus_captain"]["J"], hold=KITS["allarus_captain"]["hold"], butt=KITS["allarus_captain"]["butt"],
     parts=_p("allarus", head=dict(file="al1/Head_NoHelmet.stl", role="head", off=(0, 2.4, 0), tris=1.5), armR=KITS["allarus_captain"]["parts"]["armR"]))
