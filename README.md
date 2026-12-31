@@ -175,4 +175,4 @@ is by KING Art Games.
   floated above the collar. The pictures of these three above still show the old models.
 - **Interface:** gold and red, seen on a stock map with the pack picked in the lobby.
 
-Not tested: playing it by hand, voices by ear, saving and loading.
+Not tested: playing it by hand, voices by ear. Loading a save works: one made in 0.5.0 loaded in 0.6.0 on 2026-12-31.
