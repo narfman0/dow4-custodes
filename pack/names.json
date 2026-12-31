@@ -134,12 +134,12 @@
   "unit_cus_intercessor_stalker_boltrifle_description": "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Strengthens units nearby</indent>",
   "unit_cus_intercessor_mixed-a_description": "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Strengthens units nearby</indent>",
   "unit_cus_infiltrat_boltcarbine_default_description": "• <indent=3%>Effective at range</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can throw grenades</indent>",
-  "unit_cus_asintercessor_chainswd_default_description": "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Venatari</indent>",
-  "unit_cus_asintercessor_sgt-powerswd_description": "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Venatari</indent>",
-  "unit_cus_asintercessor_sgt-hammer_description": "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can be traded for Venatari</indent>",
-  "unit_cus_bladeguard_default_description": "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields Custodes nearby</indent>",
+  "unit_cus_asintercessor_chainswd_default_description": "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can become Venatari</indent>",
+  "unit_cus_asintercessor_sgt-powerswd_description": "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can become Venatari</indent>",
+  "unit_cus_asintercessor_sgt-hammer_description": "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can become Venatari</indent>",
+  "unit_cus_bladeguard_default_description": "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>",
   "unit_cus_outrider_standard_default_role": "Jetbike Cavalry",
-  "unit_cus_outrider_standard_default_description": "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Deadly to retreating enemies</indent>"
+  "unit_cus_outrider_standard_default_description": "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>"
  },
  "prefixes": {
   "unit_cus_infiltrat": "Prosecutors",
