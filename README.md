@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Adeptus Custodes** as its own entry in the
 skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
-**Status:** experimental. Its AI won its check match; nobody has played it by hand yet.
+**Status:** experimental. Its AI won its check match.
 
 <!-- base -->
 ![Adeptus Custodes: units and buildings in the game](docs/base.jpg)
@@ -190,4 +190,4 @@ is by KING Art Games.
   plugin 0.7.0. What was checked: [custodes-feedback.md](https://github.com/narfman0/dow4-factions/blob/main/docs/custodes-feedback.md).
 - **Interface:** gold and red, seen on a stock map with the pack picked in the lobby.
 
-Not tested: playing it by hand, voices by ear. Loading a save works: one made in 0.5.0 loaded in 0.6.0 on 2026-12-31.
+Not tested: voices by ear. Loading a save works: one made in 0.5.0 loaded in 0.6.0 on 2026-12-31.
