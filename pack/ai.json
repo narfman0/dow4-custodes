@@ -4,16 +4,16 @@
     {"prosecutors": 1, "guard": 0.6, "melee": 0.6},
     {"guard": 1, "melee": 0.5, "witchseekers": 0.5, "prosecutors": 0.3},
     {"guard": 1, "melee": 0.6, "witchseekers": 0.4, "wardens": 0.5},
-    {"guard": 0.5, "melee": 0.3, "witchseekers": 0.2, "wardens": 1.2, "sniper": 0.3, "melta": 0.5, "allarus": 0.8, "bikes": 0.5, "suit": 0.6},
+    {"guard": 0.3, "melee": 0.49, "witchseekers": 0.2, "wardens": 2, "sniper": 0.2, "melta": 0.4, "allarus": 0.77, "bikes": 0.3, "suit": 0.48},
     {"prosecutors": 0.15, "guard": 0.15, "melee": 0.15, "witchseekers": 0.15, "sniper": 0.15, "wardens": 0.15, "melta": 0.15, "allarus": 0.15, "bikes": 0.15, "suit": 0.15, "dreadnought": 0.15, "caladius": 0.15, "heavy": 0.15},
     {"prosecutors": 0.15, "guard": 0.15, "melee": 0.15, "witchseekers": 0.15, "sniper": 0.15, "wardens": 0.15, "melta": 0.15, "allarus": 0.15, "bikes": 0.15, "suit": 0.15, "dreadnought": 0.15, "caladius": 0.15, "heavy": 0.15},
     {"prosecutors": 0.15, "guard": 0.15, "melee": 0.15, "witchseekers": 0.15, "sniper": 0.15, "wardens": 0.15, "melta": 0.15, "allarus": 0.15, "bikes": 0.15, "suit": 0.15, "dreadnought": 0.15, "caladius": 0.15, "heavy": 0.15}
   ],
   "lateFrom": 4,
   "late": {
-    "allarus": {"allarus": 1.8, "wardens": 1},
-    "caladius": {"caladius": 1.8, "guard": 0.8, "heavy": 0.8},
-    "shield": {"wardens": 1.4, "guard": 1, "dreadnought": 1.4}
+    "allarus": {"allarus": 2, "wardens": 0.96},
+    "caladius": {"caladius": 1.6, "guard": 1.28, "heavy": 0.8},
+    "shield": {"wardens": 2, "guard": 2, "dreadnought": 2}
   },
   "army": [[2, 3], [2, 4], [3, 5], [4, 6], [5, 7], [6, 9], [8, 11]],
   "strength": [[10, 18], [14, 24], [20, 38], [34, 54], [52, 82], [82, 130], [130, 200]],
@@ -53,5 +53,20 @@
     "dreadnought": {"tier": 2, "units": {"unit_spm_dreadnoughtrdm_onsgatling_default": 1}},
     "caladius": {"tier": 2, "units": {"unit_spm_gladiator_reaper_default": 1}},
     "heavy": {"tier": 2, "units": {"unit_spm_repulsorexec_plasmainci_default": 1}}
+  },
+  "wargear": {
+    "allarus": ["upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer"],
+    "caladius": ["upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer", "upg_spm_eradic_heavymeltarifle", "upg_spm_asintercessorsgt_hmrplasma", "upg_spm_asintercessorsgt_pwrflame", "upg_spm_eliminator_lasfusil"],
+    "shield": ["upg_spm_terminator_assaultcannon", "upg_spm_terminator_hvyflamer", "upg_spm_eradic_heavymeltarifle", "upg_spm_asintercessorsgt_hmrplasma", "upg_spm_asintercessorsgt_pwrflame", "upg_spm_eliminator_lasfusil"]
+  },
+  "research": {
+    "allarus": ["res_spm_resistance_meleedamage_1", "res_spm_veterancy_common_1", "res_spm_advancedprod_damage_1", "res_spm_conquerspeed_1", "res_spm_aoc_boost_1", "res_spm_production2_productionspeed_terminator", "res_spm_startingunits_armor_1", "res_spm_production3_xp_buff_1", "res_spm_productionspeed_prod1", "res_spm_reservespeed_skipmarker_1", "res_spm_tank_invulsave_1", "res_spm_vehicle_listeningpost_toughness_1", "res_spm_veterancy_production2_1", "res_spm_reserve_slots_1", "res_spm_walker_toughness_1", "res_spm_redeployment_slots_1", "res_spm_vanguard_armor_1", "res_spm_stealth_strength_1", "res_spm_outrider_meleedamage_1"],
+    "caladius": ["res_spm_resistance_meleedamage_1", "res_spm_tank_invulsave_1", "res_spm_veterancy_production2_1", "res_spm_conquerspeed_1", "res_spm_vehicle_listeningpost_toughness_1", "res_spm_veterancy_common_1", "res_spm_startingunits_armor_1", "res_spm_aoc_boost_1", "res_spm_productionspeed_prod1", "res_spm_reservespeed_skipmarker_1", "res_spm_advancedprod_damage_1", "res_spm_reserve_slots_1", "res_spm_redeployment_slots_1", "res_spm_walker_toughness_1", "res_spm_vanguard_armor_1", "res_spm_stealth_strength_1", "res_spm_production3_xp_buff_1", "res_spm_outrider_meleedamage_1", "res_spm_production2_productionspeed_terminator"],
+    "shield": ["res_spm_resistance_meleedamage_1", "res_spm_tank_invulsave_1", "res_spm_advancedprod_damage_1", "res_spm_conquerspeed_1", "res_spm_veterancy_common_1", "res_spm_walker_toughness_1", "res_spm_veterancy_production2_1", "res_spm_vehicle_listeningpost_toughness_1", "res_spm_startingunits_armor_1", "res_spm_aoc_boost_1", "res_spm_productionspeed_prod1", "res_spm_reservespeed_skipmarker_1", "res_spm_production3_xp_buff_1", "res_spm_reserve_slots_1", "res_spm_redeployment_slots_1", "res_spm_vanguard_armor_1", "res_spm_stealth_strength_1", "res_spm_outrider_meleedamage_1", "res_spm_production2_productionspeed_terminator"]
+  },
+  "stratagems": {
+    "allarus": ["strat_spm_buff_veterancy", "strat_spm_attack_orbitalbeam"],
+    "caladius": ["strat_spm_attack_orbitalbeam", "strat_spm_buff_veterancy"],
+    "shield": ["strat_spm_buff_veterancy", "strat_spm_attack_orbitalbeam"]
   }
 }
