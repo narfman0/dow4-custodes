@@ -263,6 +263,7 @@
    ],
    "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_pouches,sb_obj_rosarius,sb_obj_scrap,sb_obj_scrap_chest,sb_obj_scrap_lowerleg_l,sb_obj_scrap_lowerleg_r,sb_obj_backpack,sb_obj_cloth1,celestian_helmet,sb_obj_sword,bolter --clips idle_1,idle_2,idle_3,run,melee_1,melee_2,melee_3,idle_fire_boltpistol,die_1,die_2,die_3",
    "mapping": {
+    "rightHanded": true,
     "idle": [
      "idle_1",
      "idle_2",
@@ -1210,6 +1211,7 @@
    ],
    "args": "--show sb_obj_body,sb_obj_cloth,sb_obj_sleeves,sb_obj_hose,sb_obj_pauldron_l,sb_obj_pauldron_r,sb_obj_skull,sb_obj_pouches,sb_obj_rosarius,sb_obj_scrap,sb_obj_scrap_chest,sb_obj_scrap_lowerleg_l,sb_obj_scrap_lowerleg_r,sb_obj_backpack,sb_obj_cloth1,celestian_helmet,sb_obj_sword,bolter --clips idle_1,idle_2,idle_3,run,melee_1,melee_2,melee_3,idle_fire_boltpistol,die_1,die_2,die_3",
    "mapping": {
+    "rightHanded": true,
     "idle": [
      "idle_1",
      "idle_2",
