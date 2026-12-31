@@ -172,7 +172,11 @@ is by KING Art Games.
 - **Colours:** seven schemes, and the game's Army Painter works on every model.
 - **Knight-Centura** shares the Vigilators' sculpt in other colours; the Coronus was photographed, not filmed.
 - **Since 0.6.0:** the leaders of the Vigilators and the Prosecutors and the Sagittarum Guard have a neck; their helmets
-  floated above the collar. The pictures of these three above still show the old models.
+  floated above the collar.
+- **For 0.7.0, on `main`, in no release yet** (after a player's report on 0.5.0): Custodes stand taller than Space Marines, the Telemon taller than a
+  Redemptor and with a real stride; swords and greatblades are in the right hand; the Contemptor's blows keep one speed and its flashes go with a blow of its spear;
+  the Sagittarum Guard is rebuilt; infantry fires from its own barrels; the Teleportarium sets squads down by teleport, not by gunship. It needs the shared
+  plugin 0.7.0. What was checked: [custodes-feedback.md](https://github.com/narfman0/dow4-factions/blob/main/docs/custodes-feedback.md).
 - **Interface:** gold and red, seen on a stock map with the pack picked in the lobby.
 
 Not tested: playing it by hand, voices by ear. Loading a save works: one made in 0.5.0 loaded in 0.6.0 on 2026-12-31.
