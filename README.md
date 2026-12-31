@@ -46,7 +46,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 ## Abilities
 
-*Tested in matches on 2026-12-30, not in a release yet; it needs a shared plugin newer than 0.4.7.* The Custodes hold their ground in plain sight, the
+*New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* The Custodes hold their ground in plain sight, the
 Silent Sisters smother the enemy. The new abilities are built from abilities of the stock game (all factions) with own numbers, names and texts; their
 effects and sounds are stock. **New** ones are in bold.
 
@@ -171,7 +171,7 @@ is by KING Art Games.
 - **Resource:** **Vigilance**: the Ten Thousand are strongest where they stand watch: ground held is ground sworn to the Emperor.
 - **Colours:** seven schemes, and the game's Army Painter works on every model.
 - **Knight-Centura** shares the Vigilators' sculpt in other colours; the Coronus was photographed, not filmed.
-- **Since 0.5.0, in no release yet:** the leaders of the Vigilators and the Prosecutors and the Sagittarum Guard have a neck; their helmets
+- **Since 0.6.0:** the leaders of the Vigilators and the Prosecutors and the Sagittarum Guard have a neck; their helmets
   floated above the collar. The pictures of these three above still show the old models.
 - **Interface:** gold and red, seen on a stock map with the pack picked in the lobby.
 
