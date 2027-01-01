@@ -45,7 +45,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | Shield-Captain on Dawneagle Jetbike | `unit_spm_chaplainuniq*` |
 
 **New in 0.7.0:** the Custodian Guard (Pyrithite Spears) are on sale, in the Hall of Guardians beside the Custodian Guard: 320 requisition, no power, 15 seconds. They burn whole squads from close by and have nothing to buy; commanders can join them. Up to 0.6.0 no building made
-them. Computer players buy them too. It needs the shared plugin 0.7.0.
+them. Computer players buy them too.
 
 ## Transports
 
@@ -56,9 +56,8 @@ does not load its transports.
 
 ## Abilities
 
-*New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* The Custodes hold their ground in plain sight, the
-Silent Sisters smother the enemy. The new abilities are built from abilities of the stock game (all factions) with own numbers, names and texts; their
-effects and sounds are stock. **New** ones are in bold.
+*New in 0.6.0. Tested in matches on 2026-12-30.* The Custodes hold their ground in plain sight, the
+Silent Sisters smother the enemy. The new abilities are built from abilities of the stock game (all factions) with own numbers, names and texts; their sounds and most of their effects are stock. Since 0.8.0 a unit glows while one of them runs, the faction's shots and hits have colours of their own, and damaged vehicles and buildings smoke and burn (`OwnEffects = false` in the plugin's config turns this off). **New** ones are in bold.
 
 | Who | Ability |
 |---|---|
@@ -192,8 +191,8 @@ is by KING Art Games.
   floated above the collar.
 - **Since 0.7.0** (after a player's report on 0.5.0): Custodes stand taller than Space Marines, the Telemon taller than a
   Redemptor and with a real stride; swords and greatblades are in the right hand; the Contemptor's blows keep one speed and its flashes go with a blow of its spear;
-  the Sagittarum Guard is rebuilt; infantry fires from its own barrels; the Teleportarium sets squads down by teleport, not by gunship. It needs the shared
-  plugin 0.7.0. What was checked: [custodes-feedback.md](https://github.com/narfman0/dow4-factions/blob/main/docs/custodes-feedback.md).
+  the Sagittarum Guard is rebuilt; infantry fires from its own barrels; the Teleportarium sets squads down by teleport, not by gunship.
+  What was checked: [custodes-feedback.md](https://github.com/narfman0/dow4-factions/blob/main/docs/custodes-feedback.md).
 - **Interface:** gold and red, seen on a stock map with the pack picked in the lobby.
 
 Not tested: voices by ear. Loading a save works: one made in 0.5.0 loaded in 0.6.0 on 2026-12-31.
