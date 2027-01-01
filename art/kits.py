@@ -295,7 +295,7 @@ _t = lambda **a: dict({"idle": ["idle_1"], "move": ["move_1"], "fire": ["fire_1"
 _d = dict(idle=["idle_1", "idle_2", "idle_3"], move=["walk_1", "walk_2"], melee=["melee_1", "melee_2", "melee_3", "melee_4"], fire=["fire_1"], die=["die_1", "die_2"], aim=None)
 OTHER = {
     "praetor": dict(size=1.287, map=_t(melee=["melee_1", "melee_2"], aim=None)), "dawneagle_captain": dict(of="praetor", size=1.521, map=_t(melee=["melee_1", "melee_2"], aim=None)),
-    "caladius": dict(size=1, map=_t()), "pallas": dict(size=1, map=_t()), "coronus": dict(size=1, map=_t()), "achillus": dict(size=1.2, map=_d), "telemon": dict(size=1.3, map=_d)}
+    "caladius": dict(size=1.14, map=_t()), "pallas": dict(size=1.14, map=_t()), "coronus": dict(size=1.262, map=_t()), "achillus": dict(size=1.2, map=_d), "telemon": dict(size=1.3, map=_d)}
 
 # "size": metres in the game = the kit's own rest height times it. Since 2026-12-31 1.17 times larger (Allarus and Trajann 1.1, Achillus 1.2, Telemon 1.3):
 # they stood no taller than a Space Marine. After fit_human.py a figure with mirror=True goes through "figure.py mirror", and Sentinels, Vigilators and the

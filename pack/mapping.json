@@ -358,7 +358,7 @@
       "die": [
         "die_1"
       ],
-      "height": 2.63,
+      "height": 3,
       "moveSpeed": 3,
       "move": [
         "move_1"
@@ -397,7 +397,7 @@
       "die": [
         "die_1"
       ],
-      "height": 3.42,
+      "height": 3.9,
       "moveSpeed": 3,
       "move": [
         "move_1"
@@ -431,7 +431,7 @@
       "die": [
         "die_1"
       ],
-      "height": 4.04,
+      "height": 5.1,
       "moveSpeed": 3,
       "move": [
         "move_1"
