@@ -1,7 +1,7 @@
 {
   // What the pack's units show in place of the Space Marines' own effects: pictures and sound, never the rules. Keys: dow4-factions docs/effects-plan.md
   "shots": [
-    { "note": "las-pulsers and particle lances of the tanks and towers", "gun": ["weapon_rifle_lastalon", "weapon_beam_melta_twin", "weapon_rifle_heavylaserdestroyer"], "like": "weapon_beam_eyezofmork", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.35, 0.45], "colour": "#4a90ff", "light": 0 },
+    { "note": "las-pulsers and particle lances of the tanks and towers", "gun": ["weapon_rifle_lastalon", "weapon_beam_melta_twin", "weapon_rifle_heavylaserdestroyer"], "like": "weapon_beam_eyezofmork", "hit": "weapon_beam_eyezofmork", "hitSize": 0.5, "beam": [0.35, 0.45], "colour": "#4a90ff", "light": 0 },
     { "note": "Sagittarum Guard", "gun": ["weapon_bolter_sniper", "weapon_rifle_lasfusil"], "like": "weapon_beam_gausscannon", "hit": "weapon_beam_eyezofmork", "hitSize": 0.5, "beam": [0.2, 0.3], "colour": "#4a90ff", "light": 0 }
   ],
   "blasts": [
