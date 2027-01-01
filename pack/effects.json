@@ -1,11 +1,11 @@
 {
   // What the pack's units show in place of the Space Marines' own effects: pictures and sound, never the rules. Keys: dow4-factions docs/effects-plan.md
   "shots": [
-    { "note": "las-pulsers and particle lances of the tanks and towers", "gun": ["weapon_rifle_lastalon", "weapon_beam_melta_twin", "weapon_rifle_heavylaserdestroyer"], "like": "weapon_beam_eyezofmork", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.35, 0.45], "colour": "#4a90ff" },
-    { "note": "Sagittarum Guard", "gun": ["weapon_bolter_sniper", "weapon_rifle_lasfusil"], "like": "weapon_beam_gausscannon", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.2, 0.3], "colour": "#4a90ff" }
+    { "note": "las-pulsers and particle lances of the tanks and towers", "gun": ["weapon_rifle_lastalon", "weapon_beam_melta_twin", "weapon_rifle_heavylaserdestroyer"], "like": "weapon_beam_eyezofmork", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.35, 0.45], "colour": "#4a90ff", "light": 0 },
+    { "note": "Sagittarum Guard", "gun": ["weapon_bolter_sniper", "weapon_rifle_lasfusil"], "like": "weapon_beam_gausscannon", "hit": "weapon_beam_lascannon", "hitSize": 0.5, "beam": [0.2, 0.3], "colour": "#4a90ff", "light": 0 }
   ],
   "blasts": [
-    { "note": "the big gun of the heavy tank: a blue burst in place of the yellow one that fills the screen", "what": ["*aoe_prjctl_spm_repulsorexec_heavylaserdestroyer"], "effect": "86fb0283662497e4aa3b2283ac08f1b2", "form": "size=0.8 speed=0.8" }
+    { "note": "the big gun of the heavy tank: a blue burst in place of the yellow one that fills the screen", "what": ["*aoe_prjctl_spm_repulsorexec_heavylaserdestroyer"], "effect": "86fb0283662497e4aa3b2283ac08f1b2", "form": "size=0.8 speed=0.8 light=0" }
   ],
   "bursts": [
     { "note": "the Terminator Captain's burst, half as large", "effect": "e6abc3bb349836e4c8fd63bd4c79e438", "size": 0.5 }
