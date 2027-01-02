@@ -17,7 +17,7 @@
   "Purging Heat": "Calore purificatore",
   "Deals more damage and pierces armour better for a duration.": "Infligge più danni e perfora meglio le armature per breve tempo.",
   "Short-Range Infantry": "Fanteria a corto raggio",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Efficace a distanza ridotta</indent>\n• <indent=3%>Brucia intere squadre</indent>\n• <indent=3%>Efficace contro la fanteria</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Efficace da vicino</indent>\n• <indent=3%>Brucia intere squadre</indent>\n• <indent=3%>Buono contro fanteria</indent>",
   "Golden Vigil": "Veglia dorata",
   "Marked by the Emperor": "Marchiato dall'Imperatore",
   "Redeployment Time": "Tempo di nuovo schieramento",
@@ -69,20 +69,20 @@
   "Power of the Machine Spirit": "Potere dello spirito macchina",
   "• <indent=3%>Turns the unit into Venatari Custodians</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Venatari Harness</b></indent>": "• <indent=3%>Trasforma l'unità in Custodi Venatari</indent>\n• <indent=3%>Aumenta i PS massimi</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Imbracatura Venatari</b></indent>",
   "Increases damage dealt by the Commander.": "Aumenta i danni inflitti dal Comandante.",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Las-Pulser: Overcharge</b></indent>": "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Pulsar laser: Sovraccarico</b></indent>",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Negates cover and garrisons</indent>\n\nGrants ability:\n• <indent=3%><b>Dreadspear Charge</b></indent>": "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Annulla copertura e guarnigioni</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Carica delle lance del terrore</b></indent>",
-  "• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Indebolisce i nemici</indent>\n• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Potenzia le unità alleate</indent>",
-  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Protects units near him</indent>": "• <indent=3%>Cecchino a danno elevato</indent>\n• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Protegge le unità vicine</indent>",
-  "Fire Support Infantry": "Fanteria di supporto di fuoco",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Efficace a lunga distanza</indent>\n• <indent=3%>Spara a raffiche</indent>\n• <indent=3%>Non può sparare mentre si muove</indent>",
-  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Efficace a tutte le distanze</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Può caricare</indent>",
-  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Eccellente contro tutti i bersagli</indent>\n• <indent=3%>Può alzare uno scudo</indent>\n• <indent=3%>Durevolezza molto elevata</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Strengthens units nearby</indent>": "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Rafforza le unità vicine</indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Las-Pulser: Overcharge</b></indent>": "• <indent=3%>Buono contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Pulsar laser: Sovraccarico</b></indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Negates cover and garrisons</indent>\n\nGrants ability:\n• <indent=3%><b>Dreadspear Charge</b></indent>": "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Annulla copertura e guarnigioni</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Carica delle lance del terrore</b></indent>",
+  "• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Indebolisce i nemici</indent>\n• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Potenzia gli alleati</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Protects units near him</indent>": "• <indent=3%>Cecchino letale</indent>\n• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Protegge le unità vicine</indent>",
+  "Fire Support Infantry": "Supporto di fuoco",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Efficace da lontano</indent>\n• <indent=3%>Spara a raffiche</indent>\n• <indent=3%>Spara solo da fermo</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Efficace ovunque</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Può caricare</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Eccelle contro tutto</indent>\n• <indent=3%>Può alzare uno scudo</indent>\n• <indent=3%>Durevolezza massima</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Strengthens units nearby</indent>": "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Rafforza gli alleati</indent>",
   "• <indent=3%>Effective at range</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can throw grenades</indent>": "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Invisibile a distanza</indent>\n• <indent=3%>Può lanciare granate</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can become Venatari</indent>": "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Può diventare Venatari</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Efficace contro tutti i bersagli</indent>\n• <indent=3%>Fa da scudo alle unità vicine</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can become Venatari</indent>": "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Può diventare Venatari</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Efficace contro tutto</indent>\n• <indent=3%>Scherma gli alleati</indent>",
   "Jetbike Cavalry": "Cavalleria su motojet",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>": "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Mobilità molto elevata</indent>\n• <indent=3%>Dà la caccia alle unità in fuga</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>": "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Mobilità molto elevata</indent>\n• <indent=3%>Insegue chi fugge</indent>",
   "Swift Allarus Muster": "Adunata rapida degli Allarus",
   "Las-Pulser: Overcharge": "Pulsar laser: Sovraccarico",
   "Master Strategist": "Maestro stratega",
@@ -593,6 +593,10 @@
    "83277b1a",
    "Vigilatrici"
   ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Scavalca gli ostacoli</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "83277b1a",
    "Vigilatrici"
@@ -600,6 +604,10 @@
   "unit_spm_bladeguard_default_name": [
    "093c5899",
    "Guardia Custode (Lame Sentinella)"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Leader molto mobile</indent>\n• <indent=3%>Efficace in mischia</indent>\n• <indent=3%>Potenzia gli alleati</indent>"
   ],
   "unit_spm_chaplainuniq_default_name": [
    "5f0cafcf",
@@ -613,9 +621,25 @@
    "1eafe67e",
    "Dreadnought Contemptor-Achillus"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_role": [
+   "838bc293",
+   "Camminatore"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Efficace ovunque</indent>\n• <indent=3%>Buono contro veicoli</indent>\n• <indent=3%>Sovraccarica l'arma</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "1eafe67e",
    "Dreadnought Contemptor-Achillus"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_role": [
+   "838bc293",
+   "Camminatore"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "2c5ab7f1",
+   "• <indent=3%>Possiede un requiem tempesta</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Durevolezza ridotta</indent>"
   ],
   "unit_spm_droppod_stormbolter_name": [
    "655929dd",
@@ -629,13 +653,29 @@
    "12de3e7a",
    "Guardia Sagittarum"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "a14c72bc",
    "Custodi Guardiani"
   ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Fanteria anticarro"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle: fanteria</indent>\n• <indent=3%>Durevolezza elevata</indent>"
+  ],
   "unit_spm_gladiator_reaper_default_name": [
    "677269e6",
    "Pallas d'Attacco Gravitazionale"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle: veicoli</indent>\n• <indent=3%>Durevolezza elevata</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "10cd8130",
@@ -653,13 +693,29 @@
    "ce7d0fcb",
    "Guardia Custode"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Eccelle: fanteria</indent>\n• <indent=3%>Infligge danni ad area</indent>\n• <indent=3%>Mobilità elevata</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "985acd4d",
    "Dreadnought Pesante Telemon"
   ],
+  "unit_spm_invictor_incendium_default_role": [
+   "b41da2c0",
+   "Anti-fanteria"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Buono contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>\n• <indent=3%>Mobilità elevata</indent>"
+  ],
   "unit_spm_invictor_twinautocannon_name": [
    "985acd4d",
    "Dreadnought Pesante Telemon"
+  ],
+  "unit_spm_invictor_twinautocannon_role": [
+   "838bc293",
+   "Camminatore"
   ],
   "unit_spm_outrider_standard_default_name": [
    "8647b624",
@@ -668,6 +724,10 @@
   "unit_spm_phoboscptuniq_default_name": [
    "1215076e",
    "Capitano-Scudo"
+  ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Inarrestabile in mischia</indent>\n• <indent=3%>Eccelle contro tutto</indent>\n• <indent=3%>Durevolezza massima</indent>"
   ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "a0b879d4",
@@ -689,13 +749,17 @@
    "950c1cb4",
    "Capitano-Scudo Allarus"
   ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Efficace contro tutto</indent>\n• <indent=3%>Durevolezza massima</indent>\n• <indent=3%>Mobilità ridotta</indent>"
+  ],
   "unit_spm_terminator_stormbolter_default_name": [
    "acc7d04c",
    "Custodi Allarus"
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo rovente</b></indent>"
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Buono contro corazze</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo rovente</b></indent>"
   ],
   "upg_spm_asintjumppack_chainswd_description": [
    "640773ba",
@@ -703,7 +767,7 @@
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo rovente</b></indent>"
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Buono contro corazze</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo rovente</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "0210cb63",
@@ -719,11 +783,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "e733e27a",
-   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Annulla copertura e guarnigioni</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Lanciamissili spiculus</b></indent>"
+   "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Annulla copertura e guarnigioni</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Lanciamissili spiculus</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "7d37bf08",
-   "• <indent=3%>Efficace contro le armature pesanti</indent>\n• <indent=3%>Efficace contro i veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico al plasma</b></indent>"
+   "• <indent=3%>Buono contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Sovraccarico al plasma</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "21fb6516",
@@ -735,7 +799,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Efficace contro le armature pesanti</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo rovente</b></indent>"
+   "• <indent=3%>Scambia l'armamento di un membro</indent>\n• <indent=3%>Buono contro corazze</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo rovente</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "035d8fb7",
@@ -759,11 +823,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "fb1008f7",
-   "• <indent=3%>Efficace contro la fanteria</indent>\n• <indent=3%>Lunga gittata</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo del giustiziere</b></indent>"
+   "• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Lunga gittata</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Colpo del giustiziere</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "3c52b3f1",
-   "• <indent=3%>Efficace contro i veicoli</indent>\n• <indent=3%>Aumenta la velocità di movimento</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Vampata pyrithite</b></indent>"
+   "• <indent=3%>Buono contro veicoli</indent>\n• <indent=3%>Aumenta la velocità di movimento</indent>\n\nConferisce l'abilità:\n• <indent=3%><b>Vampata pyrithite</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "817f4f12",

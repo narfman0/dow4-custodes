@@ -601,6 +601,10 @@
    "093c5899",
    "禁軍衛士 (哨兵之刃)"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "近戰步兵"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "5f0cafcf",
    "黎明之鷹噴射機車盾衛連長"

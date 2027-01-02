@@ -17,7 +17,7 @@
   "Purging Heat": "Очищающий жар",
   "Deals more damage and pierces armour better for a duration.": "На время увеличивает наносимый урон и бронебойность.",
   "Short-Range Infantry": "Пехота ближнего действия",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Хорошо показывают себя на близкой дистанции.</indent>\n• <indent=3%>Сжигает целые отделения.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Бой накоротке.</indent>\n• <indent=3%>Сжигает целые отделения.</indent>\n• <indent=3%>Против пехоты.</indent>",
   "Golden Vigil": "Золотой дозор",
   "Marked by the Emperor": "Отмечен Императором",
   "Redeployment Time": "Время повторного развертывания",
@@ -69,20 +69,20 @@
   "Power of the Machine Spirit": "Сила духа машины",
   "• <indent=3%>Turns the unit into Venatari Custodians</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Venatari Harness</b></indent>": "• <indent=3%>Превращает боевую единицу в кустодиев-венатари.</indent>\n• <indent=3%>Увеличивает максимальную прочность.</indent>\n\nДает способность:\n• <indent=3%><b>Ранец венатари</b></indent>",
   "Increases damage dealt by the Commander.": "Увеличивает наносимый командиром урон.",
-  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Las-Pulser: Overcharge</b></indent>": "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Лазпульсар: Перегрузка</b></indent>",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Negates cover and garrisons</indent>\n\nGrants ability:\n• <indent=3%><b>Dreadspear Charge</b></indent>": "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Игнорирует укрытия и гарнизоны.</indent>\n\nДает способность:\n• <indent=3%><b>Натиск копий ужаса</b></indent>",
-  "• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Ослабляет врагов.</indent>\n• <indent=3%>Очень эффективны в ближнем бою.</indent>\n• <indent=3%>Усиливает союзные боевые единицы.</indent>",
-  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Protects units near him</indent>": "• <indent=3%>Снайпер с высоким уроном.</indent>\n• <indent=3%>Хорошо показывает себя в дальнем бою.</indent>\n• <indent=3%>Защищает боевые единицы рядом с собой.</indent>",
-  "Fire Support Infantry": "Пехота огневой поддержки",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Хорошо показывают себя на большой дальности.</indent>\n• <indent=3%>Стреляет залпами.</indent>\n• <indent=3%>Не могут вести огонь во время движения.</indent>",
-  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Хорошо показывает себя на любой дальности.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Может совершать рывок.</indent>",
-  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Очень эффективен против всех целей.</indent>\n• <indent=3%>Может поднимать щит.</indent>\n• <indent=3%>Очень высокая прочность.</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Strengthens units nearby</indent>": "• <indent=3%>Хорошо показывает себя в дальнем бою.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Усиливает боевые единицы поблизости.</indent>",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can throw grenades</indent>": "• <indent=3%>Хорошо показывает себя в дальнем бою.</indent>\n• <indent=3%>Невидимость на расстоянии.</indent>\n• <indent=3%>Могут бросать гранаты.</indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can become Venatari</indent>": "• <indent=3%>Хорошо показывает себя в ближнем бою.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Могут стать венатари.</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Очень эффективны в ближнем бою.</indent>\n• <indent=3%>Эффективен против всех целей.</indent>\n• <indent=3%>Прикрывает боевые единицы поблизости.</indent>",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Las-Pulser: Overcharge</b></indent>": "• <indent=3%>Бьет тяжелую броню.</indent>\n• <indent=3%>Против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Лазпульсар: Перегрузка</b></indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Negates cover and garrisons</indent>\n\nGrants ability:\n• <indent=3%><b>Dreadspear Charge</b></indent>": "• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Игнорирует укрытия и гарнизоны.</indent>\n\nДает способность:\n• <indent=3%><b>Натиск копий ужаса</b></indent>",
+  "• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Ослабляет врагов.</indent>\n• <indent=3%>Мастер ближнего боя.</indent>\n• <indent=3%>Усиливает союзников.</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Protects units near him</indent>": "• <indent=3%>Меткий стрелок.</indent>\n• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Защищает отряды рядом.</indent>",
+  "Fire Support Infantry": "Огневая поддержка",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Большая дальность.</indent>\n• <indent=3%>Стреляет залпами.</indent>\n• <indent=3%>Огонь только с места.</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Может делать рывок.</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Гроза любых целей.</indent>\n• <indent=3%>Поднимает щит.</indent>\n• <indent=3%>Огромная прочность.</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Strengthens units nearby</indent>": "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Усиливает отряды.</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can throw grenades</indent>": "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Издали не видно.</indent>\n• <indent=3%>Могут бросать гранаты.</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can become Venatari</indent>": "• <indent=3%>Ближний бой.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Могут стать венатари.</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Мастер ближнего боя.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Прикрывает своих.</indent>",
   "Jetbike Cavalry": "Кавалерия на гравициклах",
-  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>": "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Очень высокая мобильность.</indent>\n• <indent=3%>Охотится на бегущих врагов.</indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>": "• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Огромная скорость.</indent>\n• <indent=3%>Охота на беглецов.</indent>",
   "Swift Allarus Muster": "Быстрый сбор кустодиев «Алларус»",
   "Las-Pulser: Overcharge": "Лазпульсар: Перегрузка",
   "Master Strategist": "Мастер стратегии",
@@ -593,6 +593,14 @@
    "83277b1a",
    "Бдительницы"
   ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Штурмовая пехота"
+  ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>Ближний бой.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Прыжки через стены.</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "83277b1a",
    "Бдительницы"
@@ -600,6 +608,14 @@
   "unit_spm_bladeguard_default_name": [
    "093c5899",
    "Кустодианская гвардия (клинки часовых)"
+  ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Штурмовая пехота"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Мобильный лидер.</indent>\n• <indent=3%>Ближний бой.</indent>\n• <indent=3%>Усиливает союзников.</indent>"
   ],
   "unit_spm_chaplainuniq_default_name": [
    "5f0cafcf",
@@ -613,9 +629,25 @@
    "1eafe67e",
    "Дредноут «Контемптор-Ахиллус»"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_role": [
+   "838bc293",
+   "Боевой шагоход"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Любая дистанция.</indent>\n• <indent=3%>Против техники.</indent>\n• <indent=3%>Перегрузка оружия.</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "1eafe67e",
    "Дредноут «Контемптор-Ахиллус»"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_role": [
+   "838bc293",
+   "Боевой шагоход"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "2c5ab7f1",
+   "• <indent=3%>Использует штормовой болтер.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Низкая прочность.</indent>"
   ],
   "unit_spm_droppod_stormbolter_name": [
    "655929dd",
@@ -629,13 +661,29 @@
    "12de3e7a",
    "Гвардия Сагиттарум"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Гроза тяжелой брони.</indent>\n• <indent=3%>Против техники.</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "a14c72bc",
    "Кустодии-хранители"
   ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Против техники"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Гроза пехоты.</indent>\n• <indent=3%>Высокая прочность.</indent>"
+  ],
   "unit_spm_gladiator_reaper_default_name": [
    "677269e6",
    "Гравиштурмовик «Паллас»"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Гроза техники.</indent>\n• <indent=3%>Высокая прочность.</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "10cd8130",
@@ -649,17 +697,41 @@
    "ce7d0fcb",
    "Кустодианская гвардия"
   ],
+  "unit_spm_intercessor_auxgrenade_role": [
+   "19e0a977",
+   "Линейная пехота"
+  ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "ce7d0fcb",
    "Кустодианская гвардия"
+  ],
+  "unit_spm_intercessor_boltrifle_default_role": [
+   "19e0a977",
+   "Линейная пехота"
+  ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Гроза пехоты.</indent>\n• <indent=3%>Урон по области.</indent>\n• <indent=3%>Высокая мобильность.</indent>"
   ],
   "unit_spm_invictor_incendium_default_name": [
    "985acd4d",
    "Тяжелый дредноут «Телемон»"
   ],
+  "unit_spm_invictor_incendium_default_role": [
+   "b41da2c0",
+   "Против пехоты"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Бьет тяжелую броню.</indent>\n• <indent=3%>Против техники.</indent>\n• <indent=3%>Высокая мобильность.</indent>"
+  ],
   "unit_spm_invictor_twinautocannon_name": [
    "985acd4d",
    "Тяжелый дредноут «Телемон»"
+  ],
+  "unit_spm_invictor_twinautocannon_role": [
+   "838bc293",
+   "Боевой шагоход"
   ],
   "unit_spm_outrider_standard_default_name": [
    "8647b624",
@@ -669,6 +741,10 @@
    "1215076e",
    "Щит-капитан"
   ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Не остановить вблизи.</indent>\n• <indent=3%>Гроза любых целей.</indent>\n• <indent=3%>Огромная прочность.</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "a0b879d4",
    "Гравитранспорт «Коронус»"
@@ -677,17 +753,33 @@
    "a0b879d4",
    "Гравитранспорт «Коронус»"
   ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Гибкий универсал.</indent>\n• <indent=3%>Высокая прочность.</indent>\n• <indent=3%>Низкая мобильность.</indent>"
+  ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "950c1cb4",
    "Щит-капитан «Алларус»"
+  ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Гибкий универсал.</indent>\n• <indent=3%>Высокая прочность.</indent>\n• <indent=3%>Низкая мобильность.</indent>"
   ],
   "unit_spm_termcptuniq_default_name": [
    "950c1cb4",
    "Щит-капитан «Алларус»"
   ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Гибкий универсал.</indent>\n• <indent=3%>Высокая прочность.</indent>\n• <indent=3%>Низкая мобильность.</indent>"
+  ],
   "unit_spm_termcptuniq_hammer_name": [
    "950c1cb4",
    "Щит-капитан «Алларус»"
+  ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Огромная прочность.</indent>\n• <indent=3%>Низкая мобильность.</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "acc7d04c",
@@ -695,7 +787,7 @@
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Опаляющий выстрел</b></indent>"
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Бьет тяжелую броню.</indent>\n\nДает способность:\n• <indent=3%><b>Опаляющий выстрел</b></indent>"
   ],
   "upg_spm_asintjumppack_chainswd_description": [
    "640773ba",
@@ -703,7 +795,7 @@
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Опаляющий выстрел</b></indent>"
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Бьет тяжелую броню.</indent>\n\nДает способность:\n• <indent=3%><b>Опаляющий выстрел</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "0210cb63",
@@ -719,11 +811,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "e733e27a",
-   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Игнорирует укрытия и гарнизоны.</indent>\n\nДает способность:\n• <indent=3%><b>Пусковая установка «Спикулус»</b></indent>"
+   "• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Игнорирует укрытия и гарнизоны.</indent>\n\nДает способность:\n• <indent=3%><b>Пусковая установка «Спикулус»</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "7d37bf08",
-   "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
+   "• <indent=3%>Бьет тяжелую броню.</indent>\n• <indent=3%>Против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "21fb6516",
@@ -735,7 +827,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Опаляющий выстрел</b></indent>"
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Бьет тяжелую броню.</indent>\n\nДает способность:\n• <indent=3%><b>Опаляющий выстрел</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "035d8fb7",
@@ -759,11 +851,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "fb1008f7",
-   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Высокая дальность.</indent>\n\nДает способность:\n• <indent=3%><b>Выстрел палача</b></indent>"
+   "• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Высокая дальность.</indent>\n\nДает способность:\n• <indent=3%><b>Выстрел палача</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "3c52b3f1",
-   "• <indent=3%>Эффективен против техники.</indent>\n• <indent=3%>Увеличивает скорость передвижения.</indent>\n\nДает способность:\n• <indent=3%><b>Пиритовый взрыв</b></indent>"
+   "• <indent=3%>Против техники.</indent>\n• <indent=3%>Увеличивает скорость передвижения.</indent>\n\nДает способность:\n• <indent=3%><b>Пиритовый взрыв</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "817f4f12",
@@ -795,7 +887,7 @@
   ],
   "upg_spm_repulsorexec_plasmainci_description": [
    "cb5dd87c",
-   "• <indent=3%>Эффективен против брони.</indent>\n• <indent=3%>Наносит урон по области.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
+   "• <indent=3%>Эффективен против брони.</indent>\n• <indent=3%>Урон по области.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
   ],
   "upg_spm_repulsorexec_plasmainci_overcharge_name": [
    "bd4ab165",

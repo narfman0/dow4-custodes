@@ -72,15 +72,15 @@
   "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Las-Pulser: Overcharge</b></indent>": "• <indent=3%>중장갑을 상대로 좋음</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>라스 펄서: 과충전</b></indent>",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Negates cover and garrisons</indent>\n\nGrants ability:\n• <indent=3%><b>Dreadspear Charge</b></indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>엄폐물과 주둔지를 무시함</indent>\n\n능력 부여:\n• <indent=3%><b>드레드스피어 돌격</b></indent>",
   "• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>적을 약화시킴</indent>\n• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>동맹 유닛을 강화함</indent>",
-  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Protects units near him</indent>": "• <indent=3%>높은 피해를 주는 저격수</indent>\n• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>주변 유닛을 보호함</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Protects units near him</indent>": "• <indent=3%>치명적인 저격수</indent>\n• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>주변 유닛을 보호함</indent>",
   "Fire Support Infantry": "화력 지원 보병",
-  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>장거리에서 효과적임</indent>\n• <indent=3%>일제사격을 가함</indent>\n• <indent=3%>이동 중에 사격할 수 없음</indent>",
-  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>모든 거리에서 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>돌격 가능</indent>",
-  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>모든 대상을 상대로 매우 좋음</indent>\n• <indent=3%>보호막 전개 가능</indent>\n• <indent=3%>내구도 매우 높음</indent>",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>장거리에서 효과적임</indent>\n• <indent=3%>일제사격을 가함</indent>\n• <indent=3%>이동 중 사격 불가</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>돌격 가능</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>보호막 전개 가능</indent>\n• <indent=3%>내구도 매우 높음</indent>",
   "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Strengthens units nearby</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>주변 유닛을 강화함</indent>",
   "• <indent=3%>Effective at range</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can throw grenades</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>먼 거리에서 보이지 않음</indent>\n• <indent=3%>수류탄 투척 가능</indent>",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can become Venatari</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>베나타리로 전환 가능</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>주변 유닛에 보호막을 제공함</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>주변 유닛 보호막</indent>",
   "Jetbike Cavalry": "제트바이크 기병",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>매우 높은 기동성</indent>\n• <indent=3%>도망치는 유닛을 추격함</indent>",
   "Swift Allarus Muster": "신속한 알라루스 소집",
@@ -593,6 +593,10 @@
    "83277b1a",
    "비질레이터"
   ],
+  "unit_spm_asintjumppack_jump_description": [
+   "497dbcdd",
+   "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>장애물 도약 가능</indent>"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "83277b1a",
    "비질레이터"
@@ -613,6 +617,10 @@
    "1eafe67e",
    "컨템터-아킬루스 드레드노트"
   ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>무기 과충전 가능</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "1eafe67e",
    "컨템터-아킬루스 드레드노트"
@@ -629,13 +637,25 @@
    "12de3e7a",
    "사지타룸 가드"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>중장갑에 매우 강함</indent>\n• <indent=3%>차량을 상대로 좋음</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "a14c72bc",
    "쿠스토디안 워든"
   ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>보병에 매우 강함</indent>\n• <indent=3%>내구도 높음</indent>"
+  ],
   "unit_spm_gladiator_reaper_default_name": [
    "677269e6",
    "팔라스 그라브 어택"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>차량에 매우 강함</indent>\n• <indent=3%>내구도 높음</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "10cd8130",
@@ -653,6 +673,10 @@
    "ce7d0fcb",
    "쿠스토디안 가드"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>보병에 매우 강함</indent>\n• <indent=3%>광역 피해를 줌</indent>\n• <indent=3%>높은 기동성</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "985acd4d",
    "텔레몬 헤비 드레드노트"
@@ -669,6 +693,10 @@
    "1215076e",
    "실드 캡틴"
   ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>근접전에 출중함</indent>\n• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "a0b879d4",
    "코로누스 그라브 캐리어"
@@ -677,17 +705,33 @@
    "a0b879d4",
    "코로누스 그라브 캐리어"
   ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>다재다능한 만능 유닛</indent>\n• <indent=3%>내구도 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
+  ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "950c1cb4",
    "알라루스 실드 캡틴"
+  ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>다재다능한 만능 유닛</indent>\n• <indent=3%>내구도 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
   ],
   "unit_spm_termcptuniq_default_name": [
    "950c1cb4",
    "알라루스 실드 캡틴"
   ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>다재다능한 만능 유닛</indent>\n• <indent=3%>내구도 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
+  ],
   "unit_spm_termcptuniq_hammer_name": [
    "950c1cb4",
    "알라루스 실드 캡틴"
+  ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "acc7d04c",
