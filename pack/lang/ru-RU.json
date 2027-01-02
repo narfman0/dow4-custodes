@@ -1,0 +1,805 @@
+{
+ "_comment": "Translation into ru-RU, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Adeptus Custodes": "Адептус Кустодес",
+  "Trajann Valoris": "Траян Валорис",
+  "Captain-General of the Ten Thousand, bearer of the Watcher's Axe.": "Капитан-генерал Десяти Тысяч, носитель Топора Наблюдателя.",
+  "Shield-Captain": "Щит-капитан",
+  "Master of the stances, sent ahead of the host.": "Мастер боевых стоек, идущий впереди воинства.",
+  "Allarus Shield-Captain": "Щит-капитан «Алларус»",
+  "Strikes from golden light in Allarus plate.": "Наносит удар из золотого света в доспехах «Алларус».",
+  "Shield-Captain on Dawneagle Jetbike": "Щит-капитан на «Рассветном орле»",
+  "Leads the charge from the saddle.": "Ведет войско в атаку из седла.",
+  "Knight-Centura": "Рыцарь-центура",
+  "Sister of Silence whose presence smothers the warp.": "Сестра Тишины, чье присутствие глушит варп.",
+  "Vigilance": "Бдительность",
+  "The Ten Thousand are strongest where they stand watch: ground held is ground sworn to the Emperor.": "Десять Тысяч сильнее всего там, где несут дозор: удержанная земля присягает Императору.",
+  "Purging Heat": "Очищающий жар",
+  "Deals more damage and pierces armour better for a duration.": "На время увеличивает наносимый урон и бронебойность.",
+  "Short-Range Infantry": "Пехота ближнего действия",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Хорошо показывают себя на близкой дистанции.</indent>\n• <indent=3%>Сжигает целые отделения.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>",
+  "Golden Vigil": "Золотой дозор",
+  "Marked by the Emperor": "Отмечен Императором",
+  "Redeployment Time": "Время повторного развертывания",
+  "Storm Bolter Drop Pod": "Десант. капсула со шторм. болтером",
+  "Captain-General": "Капитан-генерал",
+  "Null Grenades": "Нуль-гранаты",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>Бросает в указанного врага гранату, нанося урон по области.</indent>\n• <indent=3%>Игнорирует укрытия.</indent>",
+  "Silent Advance": "Безмолвное наступление",
+  "Moves much faster and deals more damage for a duration.": "На время значительно увеличивает скорость передвижения и увеличивает наносимый урон.",
+  "Praesidium Shields": "Щиты «Президиум»",
+  "Custodes nearby take less damage. Several squads with it count once.": "Кустодии поблизости получают меньше урона. Эффект нескольких таких отделений не складывается.",
+  "Adrastus Salvo": "Залп «Адрастус»",
+  "Increases attack speed for a duration.": "На время увеличивает скорость атаки.",
+  "Warden's Oath": "Клятва хранителя",
+  "Takes less damage for a duration.": "На время снижает получаемый урон.",
+  "Teleport Strike": "Телепортационный удар",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "Исчезает и появляется в указанном месте в пределах области действия. Прикрепленный командир остается на месте.",
+  "Run Them Down": "Настичь бегущих",
+  "Deals more damage to retreating enemies.": "Увеличивает урон, наносимый отступающим врагам.",
+  "Hit and Run": "Бей и беги",
+  "Moves much faster and takes less damage for a duration.": "На время значительно увеличивает скорость передвижения и снижает получаемый урон.",
+  "Flare Shield": "Вспышечный щит",
+  "Moment Shackle": "Оковы мгновения",
+  "Enemies in range nearly stand still for a short time: they move and attack far slower.": "Враги в области действия ненадолго почти замирают: они движутся и атакуют гораздо медленнее.",
+  "Custodes in range deal more damage for a duration. Several squads count once.": "Кустодии в области действия на время наносят больше урона. Эффект нескольких таких отделений не складывается.",
+  "Dreadspear Charge": "Натиск копий ужаса",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Совершает рывок в указанное место, нанося урон врагам на пути и сбивая их с ног.",
+  "Spiculus Launcher": "Пусковая установка «Спикулус»",
+  "Launch missiles at target enemy, dealing area damage.": "Выпускает в указанного врага ракеты, нанося урон по области.",
+  "Culling Stroke": "Разящий удар",
+  "Kills a member of target enemy unit. Deals damage to Commanders and machines instead.": "Убивает бойца указанной вражеской боевой единицы. Командирам и машинам вместо этого наносит урон.",
+  "Culling Stroke: Sweep": "Разящий удар: Размах",
+  "Strike all around the Commander, dealing area damage and knocking down enemies.": "Поражает всех вокруг командира, нанося урон по области и сбивая врагов с ног.",
+  "Swaps the <b>Culling Stroke</b> ability for <b>Culling Stroke: Sweep</b>. Deals area damage and knocks down enemies.": "Заменяет способность <b>«Разящий удар»</b> на <b>«Разящий удар: Размах»</b>. Наносит урон по области и сбивает врагов с ног.",
+  "Null Aegis": "Нуль-эгида",
+  "Enemies in range deal less damage for a duration.": "Враги в области действия на время наносят меньше урона.",
+  "Creeping Dread": "Подкрадывающийся ужас",
+  "Enemies in range take more damage for a duration.": "Враги в области действия на время получают больше урона.",
+  "Kaptaris Stance": "Стойка Каптарис",
+  "Units in range take less damage for a duration.": "Боевые единицы в области действия на время получают меньше урона.",
+  "Golden Onslaught": "Золотой натиск",
+  "Charge towards target location, dealing damage to enemies hit.": "Совершает рывок в указанное место, нанося урон врагам на пути.",
+  "Wrath of the Ten Thousand": "Гнев Десяти Тысяч",
+  "Increases damage dealt by units in range for a duration.": "На время увеличивает урон, наносимый боевыми единицами в области действия.",
+  "Dacatarai Stance": "Стойка Дакатарай",
+  "Interceptor Charge": "Натиск перехватчика",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "Совершает рывок в указанное место, нанося урон врагам на пути и сбивая их с ног. Сначала отсоединяется от боевой единицы.",
+  "Thoughtmark Signals": "Сигналы мыслезнаков",
+  "Power of the Machine Spirit": "Сила духа машины",
+  "• <indent=3%>Turns the unit into Venatari Custodians</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Venatari Harness</b></indent>": "• <indent=3%>Превращает боевую единицу в кустодиев-венатари.</indent>\n• <indent=3%>Увеличивает максимальную прочность.</indent>\n\nДает способность:\n• <indent=3%><b>Ранец венатари</b></indent>",
+  "Increases damage dealt by the Commander.": "Увеличивает наносимый командиром урон.",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Las-Pulser: Overcharge</b></indent>": "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Лазпульсар: Перегрузка</b></indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Negates cover and garrisons</indent>\n\nGrants ability:\n• <indent=3%><b>Dreadspear Charge</b></indent>": "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Игнорирует укрытия и гарнизоны.</indent>\n\nДает способность:\n• <indent=3%><b>Натиск копий ужаса</b></indent>",
+  "• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Ослабляет врагов.</indent>\n• <indent=3%>Очень эффективны в ближнем бою.</indent>\n• <indent=3%>Усиливает союзные боевые единицы.</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Protects units near him</indent>": "• <indent=3%>Снайпер с высоким уроном.</indent>\n• <indent=3%>Хорошо показывает себя в дальнем бою.</indent>\n• <indent=3%>Защищает боевые единицы рядом с собой.</indent>",
+  "Fire Support Infantry": "Пехота огневой поддержки",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Хорошо показывают себя на большой дальности.</indent>\n• <indent=3%>Стреляет залпами.</indent>\n• <indent=3%>Не могут вести огонь во время движения.</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Хорошо показывает себя на любой дальности.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Может совершать рывок.</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Очень эффективен против всех целей.</indent>\n• <indent=3%>Может поднимать щит.</indent>\n• <indent=3%>Очень высокая прочность.</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Strengthens units nearby</indent>": "• <indent=3%>Хорошо показывает себя в дальнем бою.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Усиливает боевые единицы поблизости.</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can throw grenades</indent>": "• <indent=3%>Хорошо показывает себя в дальнем бою.</indent>\n• <indent=3%>Невидимость на расстоянии.</indent>\n• <indent=3%>Могут бросать гранаты.</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can become Venatari</indent>": "• <indent=3%>Хорошо показывает себя в ближнем бою.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Могут стать венатари.</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Очень эффективны в ближнем бою.</indent>\n• <indent=3%>Эффективен против всех целей.</indent>\n• <indent=3%>Прикрывает боевые единицы поблизости.</indent>",
+  "Jetbike Cavalry": "Кавалерия на гравициклах",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>": "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Очень высокая мобильность.</indent>\n• <indent=3%>Охотится на бегущих врагов.</indent>",
+  "Swift Allarus Muster": "Быстрый сбор кустодиев «Алларус»",
+  "Las-Pulser: Overcharge": "Лазпульсар: Перегрузка",
+  "Master Strategist": "Мастер стратегии",
+  "Searing Shot": "Опаляющий выстрел",
+  "Captain's Shield Host": "Воинство щитов капитана",
+  "Plasma Overcharge": "Перегрузка плазмы",
+  "Skyfire Missile Pod": "Ракетный блок «Небесный огонь»",
+  "Vigil: Null Ward": "Дозор: Нуль-оберег",
+  "Conclave: Unyielding": "Конклав: Непреклонность",
+  "Allarus Conclave": "Конклав «Алларус»",
+  "Null Charge": "Нуль-заряд",
+  "Executioner Shot": "Выстрел палача",
+  "Balistus Launcher": "Пусковая установка «Балистус»",
+  "Vigilator Superior: Blade and Plasma Pistol": "Старшая бдительница: Клинок и плазменный пистолет",
+  "Sentinel Commander: Falchion and Plasma Pistol": "Командир часовых: Фальшион и плазменный пистолет",
+  "Leader: Adrastus Carbine": "Предводитель: Карабин «Адрастус»",
+  "Improved Executioner Shot": "Улучшенный выстрел палача",
+  "Pyrithite Blast": "Пиритовый взрыв",
+  "Sentinel Commander: Sentinel Blade": "Командир часовых: Клинок часового",
+  "Refuse to Fall": "Отказ от смерти",
+  "Executioner Greatblade": "Большой клинок палача",
+  "Vigil: Witch Hunt": "Дозор: Охота на ведьм",
+  "Blinding Speed": "Ослепительная скорость",
+  "Dawneagle Escort": "Эскорт «Рассветных орлов»",
+  "Marksman Spear Bolters": "Копейные болтеры меткого стрелка",
+  "Master-crafted Castellan Axe": "Мастерский кастелянский топор",
+  "Emergency Teleport Reserve": "Резерв экстренной телепортации",
+  "Centura's Vigil": "Дозор центуры",
+  "Vigil Medicae": "Медикэ дозора",
+  "Sentinel Commander: Castellan Axe": "Командир часовых: Кастелянский топор",
+  "Interceptor Lance": "Копье перехватчика",
+  "Pyrithite Castellan Axe": "Пиритовый кастелянский топор",
+  "Auramite Plate": "Аурамитовые доспехи",
+  "Adrathic Castellan Axe": "Адратический кастелянский топор",
+  "Unwavering Sentinel": "Непоколебимый часовой",
+  "Arcane Genetic Alchemy": "Тайная генная алхимия",
+  "Vigilator Superior: Tempered Greatblade": "Старшая бдительница: Закаленный большой клинок",
+  "Sentinel Commander: Tempered Lance": "Командир часовых: Закаленное копье",
+  "Sentinel Commander: Sentinel Blade and Plasma Pistol": "Командир часовых: Клинок часового и плазменный пистолет",
+  "Guardian Spear": "Копье стража",
+  "Blessed Promethium": "Благословенный прометий",
+  "Emperor's Judgement": "Суд Императора",
+  "Vigilator Superior: Burning Greatblade": "Старшая бдительница: Пылающий большой клинок",
+  "Sentinel Commander: Burning Lance": "Командир часовых: Пылающее копье",
+  "Swift Charge": "Стремительный рывок",
+  "Lastrum Storm Bolter": "Штормовой болтер «Ластрум»",
+  "Corvae Las-Pulser": "Лазпульсар «Корвэ»",
+  "Rapid-fire Spear Bolters": "Скорострельные копейные болтеры",
+  "Twin Arachnus Blaze Cannons": "Спаренные лазерные пушки «Арахнус»",
+  "Rites of Warding": "Обряды защиты",
+  "Rites of Wrath": "Обряды гнева",
+  "Castellan Axe": "Кастелянский топор",
+  "Master of Ka'tah": "Мастер ка’та",
+  "Golden Bulwark": "Золотой оплот",
+  "Rendax Stance": "Стойка Рендакс",
+  "Vigilator Superior: Hammer and Bolt Pistol": "Старшая бдительница: Молот и болт-пистолет",
+  "Vigilator Superior: Power Blade and Bolt Pistol": "Старшая бдительница: Силовой клинок и болт-пистолет",
+  "Sentinel Commander: Castellan Axe and Spear Bolter": "Командир часовых: Кастелянский топор и копейный болтер",
+  "Sentinel Commander: Sentinel Blade and Spear Bolter": "Командир часовых: Клинок часового и копейный болтер",
+  "Twin Lascannon Mount": "Установка спаренной лазпушки",
+  "Warded Plate": "Доспехи с оберегами",
+  "Conclave: Oathbound": "Конклав: Связанный клятвой",
+  "Venatari Harness": "Ранец венатари",
+  "Swift Execution": "Быстрая казнь",
+  "Pyrithite Spears": "Пиритовые копья",
+  "Sentinel Commander: Pyrithite Spear": "Командир часовых: Пиритовое копье",
+  "Particle Lance": "Корпускулярное копье",
+  "Listening Post Reinforcement": "Укрепление поста прослушивания",
+  "Heavy Plasma Cannon": "Тяжелая плазменная пушка",
+  "Heavy Flamer Mount": "Установка тяжелого огнемёта",
+  "Fortified Emplacements I": "Укрепленные огневые точки I",
+  "Fortified Emplacements II": "Укрепленные огневые точки II",
+  "Hardened Listening Posts I": "Укрепленные посты прослушивания I",
+  "Hardened Listening Posts II": "Укрепленные посты прослушивания II",
+  "Hardened Listening Posts III": "Укрепленные посты прослушивания III",
+  "Veteran Crews": "Экипажи-ветераны",
+  "Sagittarum Guard Reinforcements": "Подкрепление: гвардия Сагиттарум",
+  "Allarus from Terra": "«Алларус» с Терры",
+  "Call the Venatari": "Призвать венатари",
+  "Culling Stroke: Stunning": "Разящий удар: Оглушение",
+  "Heavy Pyrithite Spears": "Тяжелые пиритовые копья",
+  "Auxiliary Grenade Launcher": "Подствольный гранатомет",
+  "Listening Post Upgrade I": "Улучшение поста прослушивания I",
+  "Listening Post Upgrade II": "Улучшение поста прослушивания II",
+  "Reinforced Bastions": "Усиленные бастионы",
+  "Blessed Armour I": "Благословенная броня I",
+  "Blessed Armour II": "Благословенная броня II",
+  "Blessed Armour III": "Благословенная броня III",
+  "Honed Interceptor Lances": "Отточенные копья перехватчиков",
+  "Word of the Emperor": "Слово Императора",
+  "Shrouding": "Сокрытие",
+  "Consecrated Armaments": "Освященное вооружение",
+  "Consecrated Armaments II": "Освященное вооружение II",
+  "Consecrated Armaments III": "Освященное вооружение III",
+  "Trials of the Blood Games": "Испытания Кровавых игр",
+  "Strike Force Armour": "Броня ударной группы",
+  "Rapid Muster": "Быстрый сбор",
+  "Golden Example": "Золотой пример",
+  "Orbital Bombardment": "Орбитальная бомбардировка",
+  "Auspex Scan": "Сканирование ауспексом",
+  "Vertus Praetors Reinforcements": "Подкрепление: преторы Вертус",
+  "Hall of Guardians Upgrade": "Улучшение зала Стражей",
+  "Forge of the Ten Thousand Upgrade": "Улучшение кузницы Десяти Тысяч",
+  "Hall of Armouries Upgrade": "Улучшение оружейного зала",
+  "Pyrithite Spear": "Пиритовое копье",
+  "Expanded Teleportarium": "Расширенный телепортариум",
+  "Orion Gunship Strike": "Удар штурмового корабля «Орион»",
+  "Eyes of the Emperor": "Глаза Императора",
+  "Adrastus Disintegrators": "Дезинтеграторы «Адрастус»",
+  "Teleport Reserve": "Резерв телепортации",
+  "Caladius Grav-Tank": "Гравитанк «Каладиус»",
+  "Medicae Kit": "Набор медикэ",
+  "Twin Plasma Projector": "Спаренный плазменный проектор",
+  "Reinforced Drop Pods": "Укрепленные десантные капсулы",
+  "Improved Concealment": "Улучшенная маскировка",
+  "Rites of Veterancy": "Обряды ветеранства",
+  "Walker Fortitude": "Стойкость шагоходов",
+  "Pallas Grav-Attack": "Гравиштурмовик «Паллас»",
+  "Swift Vigil": "Быстрый дозор",
+  "Armed Drop Pods": "Вооруженные десантные капсулы",
+  "Blessed Hull Plating I": "Благословенная обшивка корпуса I",
+  "Blessed Hull Plating II": "Благословенная обшивка корпуса II",
+  "Rites of the Ten Thousand": "Обряды Десяти Тысяч",
+  "Fire on the Advance": "Огонь в наступлении",
+  "Warding Fields": "Защитные поля",
+  "Reinforced Wargear": "Усиленное снаряжение",
+  "Carapace Armour II": "Панцирная броня II",
+  "Blessed Sarcophagus I": "Благословенный саркофаг I",
+  "Blessed Sarcophagus II": "Благословенный саркофаг II",
+  "Contemptor-Achillus Dreadnought": "Дредноут «Контемптор-Ахиллус»",
+  "Generator Output I": "Мощность генератора I",
+  "Generator Output II": "Мощность генератора II",
+  "Generator Output III": "Мощность генератора III",
+  "Expanded Reserves": "Расширенные резервы",
+  "Vigilators": "Бдительницы",
+  "Venatari Custodians": "Кустодии-венатари",
+  "Archivum": "Архивум",
+  "Plasma Generator": "Плазменный генератор",
+  "Captain-General's Command": "Приказ капитан-генерала",
+  "Swift Capture": "Быстрый захват",
+  "Swift Capture II": "Быстрый захват II",
+  "Plasma Conduits I": "Плазменные каналы I",
+  "Plasma Conduits II": "Плазменные каналы II",
+  "Plasma Conduits III": "Плазменные каналы III",
+  "Rapid Reserves": "Ускоренные резервы",
+  "Coronus Grav-Carrier": "Гравитранспорт «Коронус»",
+  "Listening Post": "Пост прослушивания",
+  "Custodian Guard": "Кустодианская гвардия",
+  "Teleportarium": "Телепортариум",
+  "Captain-General's Presence": "Присутствие капитан-генерала",
+  "Custodian Guard (Sentinel Blades)": "Кустодианская гвардия (клинки часовых)",
+  "Sagittarum Guard": "Гвардия Сагиттарум",
+  "Allarus Custodians": "Кустодии «Алларус»",
+  "Hall of Guardians": "Зал Стражей",
+  "Forge of the Ten Thousand": "Кузница Десяти Тысяч",
+  "Hall of Armouries": "Оружейный зал",
+  "Sentinel Turret": "Сторожевая турель",
+  "Auric Bunker": "Аурический бункер",
+  "Unbending Will": "Несгибаемая воля",
+  "Prosecutors": "Обвинительницы",
+  "Custodian Guard (Pyrithite Spears)": "Кустодианская гвардия (пиритовые копья)",
+  "Vertus Praetors": "Преторы Вертус",
+  "Telemon Heavy Dreadnought": "Тяжелый дредноут «Телемон»",
+  "Power Node": "Энергетический узел",
+  "Sentinel Commanders": "Командиры часовых",
+  "Custodian Wardens": "Кустодии-хранители",
+  "Orbital Drop Pod": "Орбитальная десантная капсула",
+  "Golden Bastion": "Золотой бастион",
+  "Shield Host": "Воинство Щитов",
+  "Aquilan Shield": "Щит Аквилы",
+  "Dread Host": "Воинство Ужаса",
+  "Emissaries Imperatus": "Эмиссары Императус",
+  "Shadowkeepers": "Хранители Теней",
+  "Sisters of Silence": "Сестры Тишины",
+  "Solar Watch": "Солнечный Дозор",
+  "Custodian Sentinel": "Кустодий-часовой",
+  "Custodian Warden": "Кустодий-хранитель",
+  "Sagittarum": "Сагиттарум",
+  "Venatari": "Венатари",
+  "Allarus": "«Алларус»",
+  "Praetor": "Претор",
+  "Prosecutor": "Обвинительница",
+  "Vigilator": "Бдительница",
+  "Achillus": "«Ахиллус»",
+  "Telemon": "«Телемон»",
+  "Pallas": "«Паллас»",
+  "Caladius": "«Каладиус»",
+  "Coronus": "«Коронус»",
+  "Trajann": "Траян",
+  "Shield Captain": "Щит-капитан",
+  "Allarus Captain": "Капитан «Алларус»",
+  "Dawneagle Captain": "Капитан на «Рассветном орле»",
+  "Knight Centura": "Рыцарь-центура",
+  "Headquarters": "Штаб",
+  "Barracks": "Казарма",
+  "Machine Shrine": "Святилище машин",
+  "Hall": "Зал",
+  "Librarium": "Либрариум",
+  "Teleporter": "Телепортер",
+  "Generator": "Генератор",
+  "Powernode": "Энергетический узел",
+  "Turret": "Турель",
+  "Bunker": "Бункер",
+  "Guard Pyrithite": "Гвардеец с пиритовым копьем",
+  "Guard Vexilla": "Гвардеец с вексиллой",
+  "Sentinel Leader": "Предводитель часовых",
+  "Warden Leader": "Предводитель хранителей",
+  "Sagittarum Leader": "Предводитель Сагиттарум",
+  "Venatari Leader": "Предводитель венатари",
+  "Allarus Leader": "Предводитель «Алларус»",
+  "Prosecutor Leader": "Предводительница обвинительниц",
+  "Vigilator Leader": "Предводительница бдительниц",
+  "Guard Leader Pyrithite": "Предводитель гвардии с пиритовым копьем",
+  "Allarus Pyrithite": "«Алларус» с пиритовым копьем",
+  "Allarus Captain Spear": "Капитан «Алларус» с копьем",
+  "Telemon Fist": "«Телемон» с кулаком"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "655929dd",
+   "Орбитальная десантная капсула"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "409ce9ba",
+   "Золотой бастион"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Пост прослушивания I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "3589b943",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Имеет спаренную болт-пушку «Ластрум».</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Пост прослушивания II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "5ca24ab7",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Имеет спаренную лазпушку.</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Пост прослушивания III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "3103cbd8",
+   "Зал Стражей"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "3103cbd8",
+   "Зал Стражей"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "be876e95",
+   "Кузница Десяти Тысяч"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "be876e95",
+   "Кузница Десяти Тысяч"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "18006d35",
+   "Оружейный зал"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "18006d35",
+   "Оружейный зал"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "9babf0ee",
+   "Телепортариум"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "c0415d3c",
+   "Архивум"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "55b643f7",
+   "Аурический бункер"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "55b643f7",
+   "Аурический бункер"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "03393b37",
+   "Сторожевая турель"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "03393b37",
+   "Сторожевая турель"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "3f171662",
+   "Требуется улучшенное строение: Оружейный зал"
+  ],
+  "rec_spm_build_production1": [
+   "180b1ecc",
+   "Постройте зал Стражей"
+  ],
+  "rec_spm_build_production2": [
+   "1907e706",
+   "Постройте кузницу Десяти Тысяч"
+  ],
+  "rec_spm_build_production3": [
+   "0e1656e6",
+   "Постройте оружейный зал"
+  ],
+  "rec_spm_build_production3_plain": [
+   "e5a7302b",
+   "Здесь можно производить элиту воинства"
+  ],
+  "rec_spm_build_redeployment": [
+   "b1382e61",
+   "Постройте телепортариум"
+  ],
+  "rec_spm_build_researchcenter": [
+   "4218dbb4",
+   "Постройте архивум"
+  ],
+  "rec_spm_research_production1_s1": [
+   "504bbb9c",
+   "Доступно исследование: Зал Стражей"
+  ],
+  "rec_spm_research_production1_s2": [
+   "504bbb9c",
+   "Доступно исследование: Зал Стражей"
+  ],
+  "rec_spm_research_production2_s1": [
+   "b9589e04",
+   "Доступно исследование: Кузница Десяти Тысяч"
+  ],
+  "rec_spm_research_production2_s2": [
+   "b9589e04",
+   "Доступно исследование: Кузница Десяти Тысяч"
+  ],
+  "rec_spm_research_production3_s1": [
+   "c6c88229",
+   "Доступно исследование: Оружейный зал"
+  ],
+  "rec_spm_research_production3_s2": [
+   "c6c88229",
+   "Доступно исследование: Оружейный зал"
+  ],
+  "rec_spm_research_researchcenter": [
+   "12c84945",
+   "Доступно исследование: Архивум"
+  ],
+  "rec_spm_upgrade_production1": [
+   "dc84436b",
+   "Доступно улучшение: Зал Стражей"
+  ],
+  "rec_spm_upgrade_production2": [
+   "7d3c9500",
+   "Доступно улучшение: Кузница Десяти Тысяч"
+  ],
+  "rec_spm_upgrade_production3": [
+   "c24b752c",
+   "Доступно улучшение: Оружейный зал"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "5ce51971",
+   "Увеличивает урон, наносимый боевыми единицами из оружейных залов."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "3e52e152",
+   "Увеличивает урон, наносимый преторами Вертус в ближнем бою."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "696d65b1",
+   "Значительно сокращает время производства кустодиев «Алларус», в том числе в резерве."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "32e0f713",
+   "Увеличивает количество опыта, получаемого боевыми единицами из оружейных залов."
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "feecf762",
+   "Сокращает время производства боевых единиц из зала Стражей."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ed86ade7",
+   "Увеличивает максимальную вместимость телепортариумов."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "b6e97843",
+   "Сокращает время развертывания боевых единиц из резерва и телепортариума.\n\nОтменяет дополнительное время развертывания строений за пределами области действия золотого бастиона."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "95980ddf",
+   "Увеличивает броню боевых единиц:\n• <indent=3%>Обвинительницы</indent>\n• <indent=3%>Кустодианская гвардия</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "dd201a41",
+   "Увеличивает «Спасительную неуязвимость» боевых единиц:\n• <indent=3%>Дредноут «Контемптор-Ахиллус»</indent>\n• <indent=3%>«Паллас» и «Каладиус»</indent>\n• <indent=3%>Гравитранспорт «Коронус»</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e7eb268d",
+   "Увеличивает максимальное здоровье боевых единиц:\n• <indent=3%>Обвинительницы</indent>\n• <indent=3%>Гвардия Сагиттарум</indent>\n• <indent=3%>Тяжелый дредноут «Телемон»</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Увеличивает максимальное здоровье постов прослушивания и техники."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "d7ea4a97",
+   "Все боевые единицы из зала Стражей и оружейных залов начинают с 1 уровнем ветеранства.\n\nНе распространяется на:\n• <indent=3%>Дредноут «Контемптор-Ахиллус»</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "63a4f0e8",
+   "Все боевые единицы из кузниц Десяти Тысяч начинают с 1 уровнем ветеранства."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "91435a12",
+   "Увеличивает максимальное здоровье боевых единиц:\n• <indent=3%>Тяжелый дредноут «Телемон»</indent>\n• <indent=3%>Дредноут «Контемптор-Ахиллус»</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "ac63f339",
+   "Ранец венатари"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Опаляющий выстрел"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "Опаляющий выстрел"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "0210cb63",
+   "Разящий удар"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "035d8fb7",
+   "Пусковая установка «Спикулус»"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "Перегрузка плазмы"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "21fb6516",
+   "Увеличивает поступление бдительности."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "255ba9b7",
+   "Комплекс связи обвинительниц"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Опаляющий выстрел"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "035d8fb7",
+   "Пусковая установка «Спикулус»"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "0d500f79",
+   "Увеличивает наносимый и снижает получаемый урон всех боевых единиц кустодиев."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "729e8b5f",
+   "Увеличивает поступление бдительности и весь урон, наносимый всеми боевыми единицами."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "f78991b3",
+   "Пиритовый взрыв"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "f78991b3",
+   "Пиритовый взрыв"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "421916dd",
+   "Выстрел палача"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "035d8fb7",
+   "Пусковая установка «Спикулус»"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "Перегрузка плазмы"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "e78d18c6",
+   "Штурмовой корабль «Орион» бомбит указанное место, нанося урон всем целям в области поражения."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "e597176c",
+   "Телепортирует в указанное место кустодиев «Алларус»."
+  ],
+  "tooltip_vet_spm_content": [
+   "888db7a0",
+   "Боевые единицы получают опыт в бою. Ветеранство присваивается при достижении определенного количества опыта.\n\nКаждый уровень ветеранства увеличивает максимальное здоровье боевой единицы.\n\nКаждый уровень ветеранства также увеличивает урон, наносимый боевыми единицами кустодиев."
+  ],
+  "tooltip_vet_spm_title": [
+   "659464ad",
+   "Ветеранство кустодиев"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "83277b1a",
+   "Бдительницы"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "83277b1a",
+   "Бдительницы"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "093c5899",
+   "Кустодианская гвардия (клинки часовых)"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "5f0cafcf",
+   "Щит-капитан на «Рассветном орле»"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "44413723",
+   "Рыцарь-центура"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "1eafe67e",
+   "Дредноут «Контемптор-Ахиллус»"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "1eafe67e",
+   "Дредноут «Контемптор-Ахиллус»"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "655929dd",
+   "Орбитальная десантная капсула"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "12de3e7a",
+   "Гвардия Сагиттарум"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "12de3e7a",
+   "Гвардия Сагиттарум"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "a14c72bc",
+   "Кустодии-хранители"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "677269e6",
+   "Гравиштурмовик «Паллас»"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "10cd8130",
+   "Гравитанк «Каладиус»"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "f7dc6a69",
+   "Обвинительницы"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "ce7d0fcb",
+   "Кустодианская гвардия"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "ce7d0fcb",
+   "Кустодианская гвардия"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "985acd4d",
+   "Тяжелый дредноут «Телемон»"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "985acd4d",
+   "Тяжелый дредноут «Телемон»"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "8647b624",
+   "Преторы Вертус"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "1215076e",
+   "Щит-капитан"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "a0b879d4",
+   "Гравитранспорт «Коронус»"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "a0b879d4",
+   "Гравитранспорт «Коронус»"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "950c1cb4",
+   "Щит-капитан «Алларус»"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "950c1cb4",
+   "Щит-капитан «Алларус»"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "950c1cb4",
+   "Щит-капитан «Алларус»"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "acc7d04c",
+   "Кустодии «Алларус»"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Опаляющий выстрел</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "640773ba",
+   "• <indent=3%>Улучшает экипировку боевой единицы.</indent>\n• <indent=3%>Увеличивает максимальную прочность.</indent>\n\nДает способность:\n• <indent=3%><b>Ранец венатари</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Опаляющий выстрел</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "0210cb63",
+   "Разящий удар"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "3647c9e8",
+   "Улучшает способность <b>«Разящий удар»</b> до <b>«Разящий удар: Размах»</b>. Увеличивает область действия."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "Пусковая установка «Спикулус»"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "e733e27a",
+   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Игнорирует укрытия и гарнизоны.</indent>\n\nДает способность:\n• <indent=3%><b>Пусковая установка «Спикулус»</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "21fb6516",
+   "Увеличивает поступление бдительности."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "255ba9b7",
+   "Комплекс связи обвинительниц"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Опаляющий выстрел</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "Пусковая установка «Спикулус»"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Пост прослушивания I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Пост прослушивания II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Пост прослушивания III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "729e8b5f",
+   "Увеличивает поступление бдительности и весь урон, наносимый всеми боевыми единицами."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "fb1008f7",
+   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Высокая дальность.</indent>\n\nДает способность:\n• <indent=3%><b>Выстрел палача</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "3c52b3f1",
+   "• <indent=3%>Эффективен против техники.</indent>\n• <indent=3%>Увеличивает скорость передвижения.</indent>\n\nДает способность:\n• <indent=3%><b>Пиритовый взрыв</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "62e3862d",
+   "Открывает гвардию Сагиттарум, тяжелые дредноуты «Телемон» и дополнительные исследования."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "be2aa5a9",
+   "Открывает гравиштурмовики «Паллас», гравитранспорты «Коронус» и дополнительные исследования."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "8c275357",
+   "Открывает кустодиев «Алларус», дредноуты «Контемптор-Ахиллус» и дополнительные исследования."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "Пусковая установка «Спикулус»"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>Эффективен против брони.</indent>\n• <indent=3%>Наносит урон по области.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "Перегрузка плазмы"
+  ]
+ }
+}

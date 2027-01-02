@@ -1,0 +1,805 @@
+{
+ "_comment": "Translation into fr-FR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Adeptus Custodes": "Adeptus Custodes",
+  "Trajann Valoris": "Trajann Valoris",
+  "Captain-General of the Ten Thousand, bearer of the Watcher's Axe.": "Capitaine-Général des Dix Mille, porteur de la Hache du Veilleur.",
+  "Shield-Captain": "Capitaine-Bouclier",
+  "Master of the stances, sent ahead of the host.": "Maître des postures, envoyé en avant de l'ost.",
+  "Allarus Shield-Captain": "Capitaine-Bouclier Allarus",
+  "Strikes from golden light in Allarus plate.": "Surgit d'une lumière dorée en armure Allarus.",
+  "Shield-Captain on Dawneagle Jetbike": "Capitaine-Bouclier sur Motojet Dawneagle",
+  "Leads the charge from the saddle.": "Mène la charge du haut de sa selle.",
+  "Knight-Centura": "Chevalière-Centura",
+  "Sister of Silence whose presence smothers the warp.": "Sœur du Silence dont la présence étouffe le Warp.",
+  "Vigilance": "Vigilance",
+  "The Ten Thousand are strongest where they stand watch: ground held is ground sworn to the Emperor.": "Les Dix Mille sont au plus fort là où ils montent la garde : un terrain tenu est un terrain voué à l'Empereur.",
+  "Purging Heat": "Chaleur purificatrice",
+  "Deals more damage and pierces armour better for a duration.": "Augmente temporairement les dégâts infligés et la pénétration d'armure.",
+  "Short-Range Infantry": "Infanterie à courte portée",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Efficace à courte portée</indent>\n• <indent=3%>Brûle des escouades entières</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>",
+  "Golden Vigil": "Veille dorée",
+  "Marked by the Emperor": "Marqué par l'Empereur",
+  "Redeployment Time": "Temps de redéploiement",
+  "Storm Bolter Drop Pod": "Module de largage de bolter Storm",
+  "Captain-General": "Capitaine-Général",
+  "Null Grenades": "Grenades de nullité",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>Lance une grenade sur l'ennemi ciblé et inflige des dégâts de zone</indent>\n• <indent=3%>Annule la couverture</indent>",
+  "Silent Advance": "Avancée silencieuse",
+  "Moves much faster and deals more damage for a duration.": "Augmente temporairement et fortement la vitesse de déplacement, ainsi que les dégâts infligés.",
+  "Praesidium Shields": "Boucliers Praesidium",
+  "Custodes nearby take less damage. Several squads with it count once.": "Réduit les dégâts subis par les Custodiens proches. Les effets de plusieurs escouades ne se cumulent pas.",
+  "Adrastus Salvo": "Salve Adrastus",
+  "Increases attack speed for a duration.": "Augmente temporairement la vitesse d'attaque.",
+  "Warden's Oath": "Serment du Gardien",
+  "Takes less damage for a duration.": "Réduit temporairement les dégâts subis.",
+  "Teleport Strike": "Frappe par téléportation",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "L'unité disparaît et réapparaît à l'emplacement ciblé à portée. Un commandant attaché reste sur place.",
+  "Run Them Down": "Sus aux fuyards",
+  "Deals more damage to retreating enemies.": "Augmente les dégâts infligés aux ennemis qui battent en retraite.",
+  "Hit and Run": "Frappe éclair",
+  "Moves much faster and takes less damage for a duration.": "Augmente temporairement et fortement la vitesse de déplacement, et réduit les dégâts subis.",
+  "Flare Shield": "Bouclier irradiant",
+  "Moment Shackle": "Entrave temporelle",
+  "Enemies in range nearly stand still for a short time: they move and attack far slower.": "Fige presque les ennemis à portée un court instant : ils se déplacent et attaquent bien plus lentement.",
+  "Custodes in range deal more damage for a duration. Several squads count once.": "Augmente temporairement les dégâts infligés par les Custodiens à portée. Les effets de plusieurs escouades ne se cumulent pas.",
+  "Dreadspear Charge": "Charge de Dreadspear",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Charge vers l'emplacement ciblé, inflige des dégâts aux ennemis touchés et les renverse.",
+  "Spiculus Launcher": "Lance-missiles Spiculus",
+  "Launch missiles at target enemy, dealing area damage.": "Tire des missiles sur l'ennemi ciblé et inflige des dégâts de zone.",
+  "Culling Stroke": "Coup fatal",
+  "Kills a member of target enemy unit. Deals damage to Commanders and machines instead.": "Tue un membre de l'unité ennemie ciblée. Inflige des dégâts aux commandants et aux machines à la place.",
+  "Culling Stroke: Sweep": "Coup fatal : Balayage",
+  "Strike all around the Commander, dealing area damage and knocking down enemies.": "Frappe tout autour du commandant, inflige des dégâts de zone et renverse les ennemis.",
+  "Swaps the <b>Culling Stroke</b> ability for <b>Culling Stroke: Sweep</b>. Deals area damage and knocks down enemies.": "Remplace la capacité <b>Coup fatal</b> par <b>Coup fatal : Balayage</b>. Inflige des dégâts de zone et renverse les ennemis.",
+  "Null Aegis": "Égide de nullité",
+  "Enemies in range deal less damage for a duration.": "Réduit temporairement les dégâts infligés par les ennemis à portée.",
+  "Creeping Dread": "Terreur rampante",
+  "Enemies in range take more damage for a duration.": "Augmente temporairement les dégâts subis par les ennemis à portée.",
+  "Kaptaris Stance": "Posture Kaptaris",
+  "Units in range take less damage for a duration.": "Réduit temporairement les dégâts subis par les unités à portée.",
+  "Golden Onslaught": "Assaut doré",
+  "Charge towards target location, dealing damage to enemies hit.": "Charge vers l'emplacement ciblé et inflige des dégâts aux ennemis touchés.",
+  "Wrath of the Ten Thousand": "Courroux des Dix Mille",
+  "Increases damage dealt by units in range for a duration.": "Augmente temporairement les dégâts infligés par les unités à portée.",
+  "Dacatarai Stance": "Posture Dacatarai",
+  "Interceptor Charge": "Charge d'interception",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "Charge vers l'emplacement ciblé, inflige des dégâts aux ennemis touchés et les renverse. Détache d'abord l'unité.",
+  "Thoughtmark Signals": "Signes de pensée",
+  "Power of the Machine Spirit": "Puissance de l'esprit de la machine",
+  "• <indent=3%>Turns the unit into Venatari Custodians</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Venatari Harness</b></indent>": "• <indent=3%>Transforme l'unité en Custodiens Venatari</indent>\n• <indent=3%>Augmente les PV maximums</indent>\n\nConfère la capacité :\n• <indent=3%><b>Harnais Venatari</b></indent>",
+  "Increases damage dealt by the Commander.": "Augmente les dégâts infligés par le commandant.",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Las-Pulser: Overcharge</b></indent>": "• <indent=3%>Efficace contre les armures lourdes</indent>\n• <indent=3%>Efficace contre les véhicules</indent>\n\nConfère la capacité :\n• <indent=3%><b>Pulseur laser : Surcharge</b></indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Negates cover and garrisons</indent>\n\nGrants ability:\n• <indent=3%><b>Dreadspear Charge</b></indent>": "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Annule la couverture et les garnisons</indent>\n\nConfère la capacité :\n• <indent=3%><b>Charge de Dreadspear</b></indent>",
+  "• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Affaiblit les ennemis</indent>\n• <indent=3%>Excelle au corps-à-corps</indent>\n• <indent=3%>Renforce les unités alliées</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Protects units near him</indent>": "• <indent=3%>Tireur d'élite à dégâts élevés</indent>\n• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Protège les unités proches de lui</indent>",
+  "Fire Support Infantry": "Infanterie d'appui-feu",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Efficace à longue portée</indent>\n• <indent=3%>Tire par salves</indent>\n• <indent=3%>Ne peut pas tirer en se déplaçant</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Efficace à toutes portées</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Peut charger</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Excelle contre toutes les cibles</indent>\n• <indent=3%>Peut déployer un bouclier</indent>\n• <indent=3%>Durabilité très élevée</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Strengthens units nearby</indent>": "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Renforce les unités proches</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can throw grenades</indent>": "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Invisible à distance</indent>\n• <indent=3%>Peut lancer des grenades</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can become Venatari</indent>": "• <indent=3%>Efficace au corps-à-corps</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Peut se transformer en Venatari</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Excelle au corps-à-corps</indent>\n• <indent=3%>Efficace contre toutes les cibles</indent>\n• <indent=3%>Protège les unités proches</indent>",
+  "Jetbike Cavalry": "Cavalerie sur motojets",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>": "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Très grande mobilité</indent>\n• <indent=3%>Traque les unités en fuite</indent>",
+  "Swift Allarus Muster": "Mobilisation rapide d'Allarus",
+  "Las-Pulser: Overcharge": "Pulseur laser : Surcharge",
+  "Master Strategist": "Maître stratège",
+  "Searing Shot": "Tir incandescent",
+  "Captain's Shield Host": "Ost du Capitaine",
+  "Plasma Overcharge": "Surcharge de plasma",
+  "Skyfire Missile Pod": "Nacelle de missiles antiaériens",
+  "Vigil: Null Ward": "Veille : Protection de nullité",
+  "Conclave: Unyielding": "Conclave : Inflexible",
+  "Allarus Conclave": "Conclave Allarus",
+  "Null Charge": "Charge de nullité",
+  "Executioner Shot": "Tir du Bourreau",
+  "Balistus Launcher": "Lance-grenades Balistus",
+  "Vigilator Superior: Blade and Plasma Pistol": "Supérieure : Lame/Pistolet à plasma",
+  "Sentinel Commander: Falchion and Plasma Pistol": "Chef Sentinelle : Fauchon/Pistolet à plasma",
+  "Leader: Adrastus Carbine": "Chef : Carabine Adrastus",
+  "Improved Executioner Shot": "Tir du Bourreau amélioré",
+  "Pyrithite Blast": "Décharge de pyrithite",
+  "Sentinel Commander: Sentinel Blade": "Chef Sentinelle : Lame Sentinelle",
+  "Refuse to Fall": "Refus de tomber",
+  "Executioner Greatblade": "Grande lame de bourreau",
+  "Vigil: Witch Hunt": "Veille : Chasse aux sorcières",
+  "Blinding Speed": "Vitesse aveuglante",
+  "Dawneagle Escort": "Escorte Dawneagle",
+  "Marksman Spear Bolters": "Bolters de lance de tireur d'élite",
+  "Master-crafted Castellan Axe": "Hache castellane de maître",
+  "Emergency Teleport Reserve": "Réserve de téléportation d'urgence",
+  "Centura's Vigil": "Veille de la Centura",
+  "Vigil Medicae": "Medicae de la Veille",
+  "Sentinel Commander: Castellan Axe": "Chef Sentinelle : Hache castellane",
+  "Interceptor Lance": "Lance d'interception",
+  "Pyrithite Castellan Axe": "Hache castellane à pyrithite",
+  "Auramite Plate": "Armure d'auramite",
+  "Adrathic Castellan Axe": "Hache castellane adrathique",
+  "Unwavering Sentinel": "Sentinelle inébranlable",
+  "Arcane Genetic Alchemy": "Alchimie génétique occulte",
+  "Vigilator Superior: Tempered Greatblade": "Supérieure : Grande lame trempée",
+  "Sentinel Commander: Tempered Lance": "Chef Sentinelle : Lance trempée",
+  "Sentinel Commander: Sentinel Blade and Plasma Pistol": "Chef Sentinelle : Lame Sentinelle/Pistolet à plasma",
+  "Guardian Spear": "Lance gardienne",
+  "Blessed Promethium": "Prométhium béni",
+  "Emperor's Judgement": "Jugement de l'Empereur",
+  "Vigilator Superior: Burning Greatblade": "Supérieure : Grande lame brûlante",
+  "Sentinel Commander: Burning Lance": "Chef Sentinelle : Lance brûlante",
+  "Swift Charge": "Charge rapide",
+  "Lastrum Storm Bolter": "Bolter Storm Lastrum",
+  "Corvae Las-Pulser": "Pulseur laser Corvae",
+  "Rapid-fire Spear Bolters": "Bolters de lance à tir rapide",
+  "Twin Arachnus Blaze Cannons": "Canons incendiaires Arachnus jumelés",
+  "Rites of Warding": "Rites de protection",
+  "Rites of Wrath": "Rites de courroux",
+  "Castellan Axe": "Hache castellane",
+  "Master of Ka'tah": "Maître du Ka'tah",
+  "Golden Bulwark": "Rempart doré",
+  "Rendax Stance": "Posture Rendax",
+  "Vigilator Superior: Hammer and Bolt Pistol": "Supérieure : Marteau/Pistolet bolter",
+  "Vigilator Superior: Power Blade and Bolt Pistol": "Supérieure : Lame énergétique/Pistolet bolter",
+  "Sentinel Commander: Castellan Axe and Spear Bolter": "Chef Sentinelle : Hache castellane/Bolter de lance",
+  "Sentinel Commander: Sentinel Blade and Spear Bolter": "Chef Sentinelle : Lame Sentinelle/Bolter de lance",
+  "Twin Lascannon Mount": "Affût de canons laser jumelés",
+  "Warded Plate": "Armure de protection",
+  "Conclave: Oathbound": "Conclave : Assermenté",
+  "Venatari Harness": "Harnais Venatari",
+  "Swift Execution": "Exécution rapide",
+  "Pyrithite Spears": "Lances à pyrithite",
+  "Sentinel Commander: Pyrithite Spear": "Chef Sentinelle : Lance à pyrithite",
+  "Particle Lance": "Lance à particules",
+  "Listening Post Reinforcement": "Renforcement du poste d'écoute",
+  "Heavy Plasma Cannon": "Canon à plasma lourd",
+  "Heavy Flamer Mount": "Affût de lance-flammes lourd",
+  "Fortified Emplacements I": "Emplacements fortifiés I",
+  "Fortified Emplacements II": "Emplacements fortifiés II",
+  "Hardened Listening Posts I": "Postes d'écoute endurcis I",
+  "Hardened Listening Posts II": "Postes d'écoute endurcis II",
+  "Hardened Listening Posts III": "Postes d'écoute endurcis III",
+  "Veteran Crews": "Équipages vétérans",
+  "Sagittarum Guard Reinforcements": "Renforts de Garde Sagittarum",
+  "Allarus from Terra": "Allarus de Terra",
+  "Call the Venatari": "Appel des Venatari",
+  "Culling Stroke: Stunning": "Coup fatal : Étourdissant",
+  "Heavy Pyrithite Spears": "Lances à pyrithite lourdes",
+  "Auxiliary Grenade Launcher": "Lance-grenades auxiliaire",
+  "Listening Post Upgrade I": "Amélioration du poste d'écoute I",
+  "Listening Post Upgrade II": "Amélioration du poste d'écoute II",
+  "Reinforced Bastions": "Bastions renforcés",
+  "Blessed Armour I": "Armure bénie I",
+  "Blessed Armour II": "Armure bénie II",
+  "Blessed Armour III": "Armure bénie III",
+  "Honed Interceptor Lances": "Lances d'interception affûtées",
+  "Word of the Emperor": "Parole de l'Empereur",
+  "Shrouding": "Dissimulation",
+  "Consecrated Armaments": "Armements consacrés",
+  "Consecrated Armaments II": "Armements consacrés II",
+  "Consecrated Armaments III": "Armements consacrés III",
+  "Trials of the Blood Games": "Épreuves des Jeux de Sang",
+  "Strike Force Armour": "Armure de force de frappe",
+  "Rapid Muster": "Mobilisation rapide",
+  "Golden Example": "Exemple doré",
+  "Orbital Bombardment": "Bombardement orbital",
+  "Auspex Scan": "Balayage d'auspex",
+  "Vertus Praetors Reinforcements": "Renforts de Praetors Vertus",
+  "Hall of Guardians Upgrade": "Amélioration de la Salle des Gardiens",
+  "Forge of the Ten Thousand Upgrade": "Amélioration de la Forge des Dix Mille",
+  "Hall of Armouries Upgrade": "Amélioration de la Salle des Armureries",
+  "Pyrithite Spear": "Lance à pyrithite",
+  "Expanded Teleportarium": "Teleportarium agrandi",
+  "Orion Gunship Strike": "Frappe de canonnière Orion",
+  "Eyes of the Emperor": "Yeux de l'Empereur",
+  "Adrastus Disintegrators": "Désintégrateurs Adrastus",
+  "Teleport Reserve": "Réserve de téléportation",
+  "Caladius Grav-Tank": "Char Antigrav Caladius",
+  "Medicae Kit": "Trousse de medicae",
+  "Twin Plasma Projector": "Projecteur à plasma jumelé",
+  "Reinforced Drop Pods": "Modules de largage renforcés",
+  "Improved Concealment": "Dissimulation améliorée",
+  "Rites of Veterancy": "Rites de vétérance",
+  "Walker Fortitude": "Robustesse des marcheurs",
+  "Pallas Grav-Attack": "Antigrav d'Attaque Pallas",
+  "Swift Vigil": "Veille rapide",
+  "Armed Drop Pods": "Modules de largage armés",
+  "Blessed Hull Plating I": "Blindage de coque béni I",
+  "Blessed Hull Plating II": "Blindage de coque béni II",
+  "Rites of the Ten Thousand": "Rites des Dix Mille",
+  "Fire on the Advance": "Tir en mouvement",
+  "Warding Fields": "Champs de protection",
+  "Reinforced Wargear": "Équipement de guerre renforcé",
+  "Carapace Armour II": "Armure carapace II",
+  "Blessed Sarcophagus I": "Sarcophage béni I",
+  "Blessed Sarcophagus II": "Sarcophage béni II",
+  "Contemptor-Achillus Dreadnought": "Dreadnought Contemptor-Achillus",
+  "Generator Output I": "Production du générateur I",
+  "Generator Output II": "Production du générateur II",
+  "Generator Output III": "Production du générateur III",
+  "Expanded Reserves": "Réserves accrues",
+  "Vigilators": "Vigilators",
+  "Venatari Custodians": "Custodiens Venatari",
+  "Archivum": "Archivum",
+  "Plasma Generator": "Générateur à plasma",
+  "Captain-General's Command": "Autorité du Capitaine-Général",
+  "Swift Capture": "Capture rapide",
+  "Swift Capture II": "Capture rapide II",
+  "Plasma Conduits I": "Conduits à plasma I",
+  "Plasma Conduits II": "Conduits à plasma II",
+  "Plasma Conduits III": "Conduits à plasma III",
+  "Rapid Reserves": "Réserves rapides",
+  "Coronus Grav-Carrier": "Transporteur Antigrav Coronus",
+  "Listening Post": "Poste d'écoute",
+  "Custodian Guard": "Garde Custodienne",
+  "Teleportarium": "Teleportarium",
+  "Captain-General's Presence": "Présence du Capitaine-Général",
+  "Custodian Guard (Sentinel Blades)": "Garde Custodienne (Lames Sentinelles)",
+  "Sagittarum Guard": "Garde Sagittarum",
+  "Allarus Custodians": "Custodiens Allarus",
+  "Hall of Guardians": "Salle des Gardiens",
+  "Forge of the Ten Thousand": "Forge des Dix Mille",
+  "Hall of Armouries": "Salle des Armureries",
+  "Sentinel Turret": "Tourelle Sentinelle",
+  "Auric Bunker": "Bunker aurique",
+  "Unbending Will": "Volonté inflexible",
+  "Prosecutors": "Prosecutors",
+  "Custodian Guard (Pyrithite Spears)": "Garde Custodienne (Lances à pyrithite)",
+  "Vertus Praetors": "Praetors Vertus",
+  "Telemon Heavy Dreadnought": "Dreadnought Lourd Telemon",
+  "Power Node": "Nodule d'énergie",
+  "Sentinel Commanders": "Chefs Sentinelles",
+  "Custodian Wardens": "Gardiens Custodiens",
+  "Orbital Drop Pod": "Module de largage orbital",
+  "Golden Bastion": "Bastion doré",
+  "Shield Host": "Ost du Bouclier",
+  "Aquilan Shield": "Bouclier Aquilin",
+  "Dread Host": "Ost Terrifiant",
+  "Emissaries Imperatus": "Émissaires Imperatus",
+  "Shadowkeepers": "Gardiens des Ombres",
+  "Sisters of Silence": "Sœurs du Silence",
+  "Solar Watch": "Vigie Solaire",
+  "Custodian Sentinel": "Custodien Sentinelle",
+  "Custodian Warden": "Gardien Custodien",
+  "Sagittarum": "Sagittarum",
+  "Venatari": "Venatari",
+  "Allarus": "Allarus",
+  "Praetor": "Praetor",
+  "Prosecutor": "Prosecutor",
+  "Vigilator": "Vigilator",
+  "Achillus": "Achillus",
+  "Telemon": "Telemon",
+  "Pallas": "Pallas",
+  "Caladius": "Caladius",
+  "Coronus": "Coronus",
+  "Trajann": "Trajann",
+  "Shield Captain": "Capitaine-Bouclier",
+  "Allarus Captain": "Capitaine Allarus",
+  "Dawneagle Captain": "Capitaine Dawneagle",
+  "Knight Centura": "Chevalière-Centura",
+  "Headquarters": "Quartier général",
+  "Barracks": "Caserne",
+  "Machine Shrine": "Sanctuaire des machines",
+  "Hall": "Salle",
+  "Librarium": "Librarium",
+  "Teleporter": "Téléporteur",
+  "Generator": "Générateur",
+  "Powernode": "Nodule d'énergie",
+  "Turret": "Tourelle",
+  "Bunker": "Bunker",
+  "Guard Pyrithite": "Garde à pyrithite",
+  "Guard Vexilla": "Garde à vexilla",
+  "Sentinel Leader": "Chef Sentinelle",
+  "Warden Leader": "Chef Gardien",
+  "Sagittarum Leader": "Chef Sagittarum",
+  "Venatari Leader": "Chef Venatari",
+  "Allarus Leader": "Chef Allarus",
+  "Prosecutor Leader": "Chef Prosecutor",
+  "Vigilator Leader": "Chef Vigilator",
+  "Guard Leader Pyrithite": "Chef de la Garde à pyrithite",
+  "Allarus Pyrithite": "Allarus à pyrithite",
+  "Allarus Captain Spear": "Capitaine Allarus à lance",
+  "Telemon Fist": "Telemon à poing"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "655929dd",
+   "Module de largage orbital"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "409ce9ba",
+   "Bastion doré"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Poste d'écoute I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "3589b943",
+   "• <indent=3%>Fournit de la réquisition</indent>\n• <indent=3%>Empêche la capture par l'ennemi</indent>\n• <indent=3%>Possède un canon bolter Lastrum jumelé</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Poste d'écoute II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "5ca24ab7",
+   "• <indent=3%>Fournit de la réquisition</indent>\n• <indent=3%>Empêche la capture par l'ennemi</indent>\n• <indent=3%>Possède un canon laser jumelé</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Poste d'écoute III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "3103cbd8",
+   "Salle des Gardiens"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "3103cbd8",
+   "Salle des Gardiens"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "be876e95",
+   "Forge des Dix Mille"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "be876e95",
+   "Forge des Dix Mille"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "18006d35",
+   "Salle des Armureries"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "18006d35",
+   "Salle des Armureries"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "9babf0ee",
+   "Teleportarium"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "c0415d3c",
+   "Archivum"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "55b643f7",
+   "Bunker aurique"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "55b643f7",
+   "Bunker aurique"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "03393b37",
+   "Tourelle Sentinelle"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "03393b37",
+   "Tourelle Sentinelle"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "3f171662",
+   "Requiert l'amélioration de structure : Salle des Armureries"
+  ],
+  "rec_spm_build_production1": [
+   "180b1ecc",
+   "Construire une Salle des Gardiens"
+  ],
+  "rec_spm_build_production2": [
+   "1907e706",
+   "Construire une Forge des Dix Mille"
+  ],
+  "rec_spm_build_production3": [
+   "0e1656e6",
+   "Construire une Salle des Armureries"
+  ],
+  "rec_spm_build_production3_plain": [
+   "e5a7302b",
+   "Permet de former l'élite de l'ost"
+  ],
+  "rec_spm_build_redeployment": [
+   "b1382e61",
+   "Construire un Teleportarium"
+  ],
+  "rec_spm_build_researchcenter": [
+   "4218dbb4",
+   "Construire un Archivum"
+  ],
+  "rec_spm_research_production1_s1": [
+   "504bbb9c",
+   "Recherche disponible : Salle des Gardiens"
+  ],
+  "rec_spm_research_production1_s2": [
+   "504bbb9c",
+   "Recherche disponible : Salle des Gardiens"
+  ],
+  "rec_spm_research_production2_s1": [
+   "b9589e04",
+   "Recherche disponible : Forge des Dix Mille"
+  ],
+  "rec_spm_research_production2_s2": [
+   "b9589e04",
+   "Recherche disponible : Forge des Dix Mille"
+  ],
+  "rec_spm_research_production3_s1": [
+   "c6c88229",
+   "Recherche disponible : Salle des Armureries"
+  ],
+  "rec_spm_research_production3_s2": [
+   "c6c88229",
+   "Recherche disponible : Salle des Armureries"
+  ],
+  "rec_spm_research_researchcenter": [
+   "12c84945",
+   "Recherche disponible : Archivum"
+  ],
+  "rec_spm_upgrade_production1": [
+   "dc84436b",
+   "Amélioration disponible : Salle des Gardiens"
+  ],
+  "rec_spm_upgrade_production2": [
+   "7d3c9500",
+   "Amélioration disponible : Forge des Dix Mille"
+  ],
+  "rec_spm_upgrade_production3": [
+   "c24b752c",
+   "Amélioration disponible : Salle des Armureries"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "5ce51971",
+   "Augmente les dégâts infligés par les unités des Salles des Armureries."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "3e52e152",
+   "Augmente les dégâts infligés au corps-à-corps par les Praetors Vertus."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "696d65b1",
+   "Réduit nettement le temps de production et le temps de production en réserve des Custodiens Allarus."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "32e0f713",
+   "Augmente le gain d'XP des unités des Salles des Armureries."
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "feecf762",
+   "Réduit le temps de production des unités de la Salle des Gardiens."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ed86ade7",
+   "Augmente la capacité maximum des Teleportariums."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "b6e97843",
+   "Réduit le temps de déploiement des unités de la réserve et du Teleportarium.\n\nSupprime le temps de déploiement supplémentaire des structures hors de portée d'un Bastion doré."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "95980ddf",
+   "Augmente l'armure des unités suivantes :\n• <indent=3%>Prosecutors</indent>\n• <indent=3%>Garde Custodienne</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "dd201a41",
+   "Améliore la Garde invulnérable pour les unités suivantes :\n• <indent=3%>Dreadnought Contemptor-Achillus</indent>\n• <indent=3%>Pallas et Caladius</indent>\n• <indent=3%>Transporteur Antigrav Coronus</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e7eb268d",
+   "Augmente les PV maximums des unités suivantes :\n• <indent=3%>Prosecutors</indent>\n• <indent=3%>Garde Sagittarum</indent>\n• <indent=3%>Dreadnought Lourd Telemon</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Augmente les PV maximums des postes d'écoute et des véhicules."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "d7ea4a97",
+   "Toutes les unités produites par la Salle des Gardiens et les Salles des Armureries débutent au rang de vétéran 1.\n\nNe s'applique pas à :\n• <indent=3%>Dreadnought Contemptor-Achillus</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "63a4f0e8",
+   "Toutes les unités produites par les Forges des Dix Mille débutent au rang de vétéran 1."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "91435a12",
+   "Augmente les PV maximums des unités suivantes :\n• <indent=3%>Dreadnought Lourd Telemon</indent>\n• <indent=3%>Dreadnought Contemptor-Achillus</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "ac63f339",
+   "Harnais Venatari"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Tir incandescent"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "Tir incandescent"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "0210cb63",
+   "Coup fatal"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "035d8fb7",
+   "Lance-missiles Spiculus"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "Surcharge de plasma"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "21fb6516",
+   "Augmente le gain de Vigilance."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "255ba9b7",
+   "Dispositif de communications des Prosecutors"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Tir incandescent"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "035d8fb7",
+   "Lance-missiles Spiculus"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "0d500f79",
+   "Augmente les dégâts infligés et réduit les dégâts subis par toutes les unités de Custodiens."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "729e8b5f",
+   "Augmente le gain de Vigilance et tous les dégâts infligés par toutes les unités."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "f78991b3",
+   "Décharge de pyrithite"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "f78991b3",
+   "Décharge de pyrithite"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "421916dd",
+   "Tir du Bourreau"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "035d8fb7",
+   "Lance-missiles Spiculus"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "Surcharge de plasma"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "e78d18c6",
+   "Une canonnière Orion bombarde l'emplacement ciblé et inflige des dégâts à toute unité à portée."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "e597176c",
+   "Déploie des Custodiens Allarus à l'emplacement ciblé."
+  ],
+  "tooltip_vet_spm_content": [
+   "888db7a0",
+   "Les unités gagnent de l'XP au combat. Les rangs de vétéran s'obtiennent à certains seuils d'XP.\n\nChaque rang de vétéran augmente les PV maximums de l'unité.\n\nChaque rang de vétéran augmente aussi les dégâts infligés par les unités de Custodiens."
+  ],
+  "tooltip_vet_spm_title": [
+   "659464ad",
+   "Rang de vétéran des Custodiens"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "83277b1a",
+   "Vigilators"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "83277b1a",
+   "Vigilators"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "093c5899",
+   "Garde Custodienne (Lames Sentinelles)"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "5f0cafcf",
+   "Capitaine-Bouclier sur Motojet Dawneagle"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "44413723",
+   "Chevalière-Centura"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "1eafe67e",
+   "Dreadnought Contemptor-Achillus"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "1eafe67e",
+   "Dreadnought Contemptor-Achillus"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "655929dd",
+   "Module de largage orbital"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "12de3e7a",
+   "Garde Sagittarum"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "12de3e7a",
+   "Garde Sagittarum"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "a14c72bc",
+   "Gardiens Custodiens"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "677269e6",
+   "Antigrav d'Attaque Pallas"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "10cd8130",
+   "Char Antigrav Caladius"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "f7dc6a69",
+   "Prosecutors"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "ce7d0fcb",
+   "Garde Custodienne"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "ce7d0fcb",
+   "Garde Custodienne"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "985acd4d",
+   "Dreadnought Lourd Telemon"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "985acd4d",
+   "Dreadnought Lourd Telemon"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "8647b624",
+   "Praetors Vertus"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "1215076e",
+   "Capitaine-Bouclier"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "a0b879d4",
+   "Transporteur Antigrav Coronus"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "a0b879d4",
+   "Transporteur Antigrav Coronus"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "950c1cb4",
+   "Capitaine-Bouclier Allarus"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "950c1cb4",
+   "Capitaine-Bouclier Allarus"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "950c1cb4",
+   "Capitaine-Bouclier Allarus"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "acc7d04c",
+   "Custodiens Allarus"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir incandescent</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "640773ba",
+   "• <indent=3%>Améliore l'équipement de l'unité</indent>\n• <indent=3%>Augmente les PV maximums</indent>\n\nConfère la capacité :\n• <indent=3%><b>Harnais Venatari</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir incandescent</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "0210cb63",
+   "Coup fatal"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "3647c9e8",
+   "Améliore la capacité <b>Coup fatal</b> en <b>Coup fatal : Balayage</b>. Augmente la zone d'effet."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "Lance-missiles Spiculus"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "e733e27a",
+   "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Annule la couverture et les garnisons</indent>\n\nConfère la capacité :\n• <indent=3%><b>Lance-missiles Spiculus</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>Efficace contre les armures lourdes</indent>\n• <indent=3%>Efficace contre les véhicules</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de plasma</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "21fb6516",
+   "Augmente le gain de Vigilance."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "255ba9b7",
+   "Dispositif de communications des Prosecutors"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir incandescent</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "Lance-missiles Spiculus"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Poste d'écoute I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Poste d'écoute II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Poste d'écoute III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "729e8b5f",
+   "Augmente le gain de Vigilance et tous les dégâts infligés par toutes les unités."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "fb1008f7",
+   "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Longue portée</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir du Bourreau</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "3c52b3f1",
+   "• <indent=3%>Efficace contre les véhicules</indent>\n• <indent=3%>Augmente la vitesse de déplacement</indent>\n\nConfère la capacité :\n• <indent=3%><b>Décharge de pyrithite</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "62e3862d",
+   "Déverrouille la Garde Sagittarum, les Dreadnoughts Lourds Telemon et des recherches supplémentaires."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "be2aa5a9",
+   "Déverrouille les Antigravs d'Attaque Pallas, les Transporteurs Antigrav Coronus et des recherches supplémentaires."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "8c275357",
+   "Déverrouille les Custodiens Allarus, les Dreadnoughts Contemptor-Achillus et des recherches supplémentaires."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "Lance-missiles Spiculus"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>Efficace contre les armures</indent>\n• <indent=3%>Inflige des dégâts de zone</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de plasma</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "Surcharge de plasma"
+  ]
+ }
+}

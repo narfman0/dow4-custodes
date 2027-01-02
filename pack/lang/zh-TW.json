@@ -1,0 +1,805 @@
+{
+ "_comment": "Translation into zh-TW, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Adeptus Custodes": "帝皇禁軍",
+  "Trajann Valoris": "圖拉真·瓦洛里斯",
+  "Captain-General of the Ten Thousand, bearer of the Watcher's Axe.": "萬夫團統領，守望者之斧的持有者。",
+  "Shield-Captain": "盾衛連長",
+  "Master of the stances, sent ahead of the host.": "架式大師，先於大軍出征。",
+  "Allarus Shield-Captain": "阿拉魯斯盾衛連長",
+  "Strikes from golden light in Allarus plate.": "身披阿拉魯斯護甲，自金光中發動打擊。",
+  "Shield-Captain on Dawneagle Jetbike": "黎明之鷹噴射機車盾衛連長",
+  "Leads the charge from the saddle.": "跨坐鞍上，率先衝鋒。",
+  "Knight-Centura": "騎士百夫長",
+  "Sister of Silence whose presence smothers the warp.": "寂靜修女，其存在足以壓制亞空間。",
+  "Vigilance": "警戒",
+  "The Ten Thousand are strongest where they stand watch: ground held is ground sworn to the Emperor.": "萬夫團駐守之處，便是其最強之處：堅守的土地，便是向帝皇立誓的土地。",
+  "Purging Heat": "淨化熱浪",
+  "Deals more damage and pierces armour better for a duration.": "一段時間內提升造成的傷害與穿甲。",
+  "Short-Range Infantry": "短射程步兵",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>短射程效果佳</indent>\n• <indent=3%>可焚燒整個小隊</indent>\n• <indent=3%>對步兵效果佳</indent>",
+  "Golden Vigil": "黃金守望",
+  "Marked by the Emperor": "帝皇標記",
+  "Redeployment Time": "重新部署時間",
+  "Storm Bolter Drop Pod": "風暴爆彈槍空投艙",
+  "Captain-General": "禁軍統領",
+  "Null Grenades": "虛無手榴彈",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>朝目標敵人投擲手榴彈，造成範圍傷害</indent>\n• <indent=3%>無視掩體</indent>",
+  "Silent Advance": "寂靜推進",
+  "Moves much faster and deals more damage for a duration.": "一段時間內大幅提升移動速度，並提升造成的傷害。",
+  "Praesidium Shields": "堡壘盾",
+  "Custodes nearby take less damage. Several squads with it count once.": "降低附近禁軍受到的傷害。多個小隊擁有此效果時僅計算一次。",
+  "Adrastus Salvo": "阿德拉斯圖斯齊射",
+  "Increases attack speed for a duration.": "一段時間內提升攻擊速度。",
+  "Warden's Oath": "守望者誓言",
+  "Takes less damage for a duration.": "一段時間內降低受到的傷害。",
+  "Teleport Strike": "傳送打擊",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "消失並出現在範圍內的目標位置。附編的指揮官會留在原地。",
+  "Run Them Down": "窮追猛打",
+  "Deals more damage to retreating enemies.": "對撤退中的敵人造成更多傷害。",
+  "Hit and Run": "打帶跑",
+  "Moves much faster and takes less damage for a duration.": "一段時間內大幅提升移動速度，並降低受到的傷害。",
+  "Flare Shield": "耀光護盾",
+  "Moment Shackle": "時刻枷鎖",
+  "Enemies in range nearly stand still for a short time: they move and attack far slower.": "短時間內，範圍內的敵人幾乎停滯：移動與攻擊速度大幅減慢。",
+  "Custodes in range deal more damage for a duration. Several squads count once.": "一段時間內提升範圍內禁軍造成的傷害。多個小隊僅計算一次。",
+  "Dreadspear Charge": "恐矛衝鋒",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "朝目標位置衝鋒，對擊中的敵人造成傷害並將其擊倒。",
+  "Spiculus Launcher": "斯皮庫魯斯發射器",
+  "Launch missiles at target enemy, dealing area damage.": "朝目標敵人發射飛彈，造成範圍傷害。",
+  "Culling Stroke": "收割一擊",
+  "Kills a member of target enemy unit. Deals damage to Commanders and machines instead.": "擊殺目標敵方單位的一個成員。對指揮官與機械則改為造成傷害。",
+  "Culling Stroke: Sweep": "收割一擊：橫掃",
+  "Strike all around the Commander, dealing area damage and knocking down enemies.": "攻擊指揮官周圍，造成範圍傷害並擊倒敵人。",
+  "Swaps the <b>Culling Stroke</b> ability for <b>Culling Stroke: Sweep</b>. Deals area damage and knocks down enemies.": "將<b>收割一擊</b>能力替換為<b>收割一擊：橫掃</b>。造成範圍傷害並擊倒敵人。",
+  "Null Aegis": "虛無庇護",
+  "Enemies in range deal less damage for a duration.": "一段時間內降低範圍內敵人造成的傷害。",
+  "Creeping Dread": "蔓延恐懼",
+  "Enemies in range take more damage for a duration.": "一段時間內提升範圍內敵人受到的傷害。",
+  "Kaptaris Stance": "卡普塔里斯架式",
+  "Units in range take less damage for a duration.": "一段時間內降低範圍內單位受到的傷害。",
+  "Golden Onslaught": "黃金猛攻",
+  "Charge towards target location, dealing damage to enemies hit.": "朝目標位置衝鋒，對擊中的敵人造成傷害。",
+  "Wrath of the Ten Thousand": "萬夫團之怒",
+  "Increases damage dealt by units in range for a duration.": "一段時間內提升範圍內單位造成的傷害。",
+  "Dacatarai Stance": "達卡塔萊架式",
+  "Interceptor Charge": "攔截者衝鋒",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "朝目標位置衝鋒，對擊中的敵人造成傷害並將其擊倒。會先與單位分離。",
+  "Thoughtmark Signals": "思緒手語",
+  "Power of the Machine Spirit": "機魂之力",
+  "• <indent=3%>Turns the unit into Venatari Custodians</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Venatari Harness</b></indent>": "• <indent=3%>將此單位轉變為維納塔里禁軍</indent>\n• <indent=3%>提升最大生命值</indent>\n\n賦予能力：\n• <indent=3%><b>維納塔里飛行背具</b></indent>",
+  "Increases damage dealt by the Commander.": "提升指揮官造成的傷害。",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Las-Pulser: Overcharge</b></indent>": "• <indent=3%>對重裝甲單位效果佳</indent>\n• <indent=3%>對載具效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>雷射脈衝砲：超載</b></indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Negates cover and garrisons</indent>\n\nGrants ability:\n• <indent=3%><b>Dreadspear Charge</b></indent>": "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>無視掩體和駐防地</indent>\n\n賦予能力：\n• <indent=3%><b>恐矛衝鋒</b></indent>",
+  "• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>削弱敵人</indent>\n• <indent=3%>近戰效果極佳</indent>\n• <indent=3%>增強友方單位</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Protects units near him</indent>": "• <indent=3%>高傷害射手</indent>\n• <indent=3%>遠程效果佳</indent>\n• <indent=3%>保護附近單位</indent>",
+  "Fire Support Infantry": "火力支援步兵",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>長射程效果佳</indent>\n• <indent=3%>以齊射開火</indent>\n• <indent=3%>移動時無法發射</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>遠近程效果皆佳</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>可發動衝鋒</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>對所有目標效果極佳</indent>\n• <indent=3%>可展開護盾</indent>\n• <indent=3%>耐力極高</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Strengthens units nearby</indent>": "• <indent=3%>遠程效果佳</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>強化附近單位</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can throw grenades</indent>": "• <indent=3%>遠程效果佳</indent>\n• <indent=3%>遠距離無法被偵測</indent>\n• <indent=3%>可投擲手榴彈</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can become Venatari</indent>": "• <indent=3%>近戰效果佳</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>可轉變為維納塔里禁軍</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>近戰效果極佳</indent>\n• <indent=3%>對所有目標效果佳</indent>\n• <indent=3%>為附近單位提供護盾</indent>",
+  "Jetbike Cavalry": "噴射機車騎兵",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>": "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>機動性極高</indent>\n• <indent=3%>追獵逃跑的單位</indent>",
+  "Swift Allarus Muster": "阿拉魯斯迅捷集結",
+  "Las-Pulser: Overcharge": "雷射脈衝砲：超載",
+  "Master Strategist": "戰略大師",
+  "Searing Shot": "灼熱射擊",
+  "Captain's Shield Host": "連長盾衛軍",
+  "Plasma Overcharge": "電漿超載",
+  "Skyfire Missile Pod": "天火飛彈莢艙",
+  "Vigil: Null Ward": "守望：虛無結界",
+  "Conclave: Unyielding": "密議團：不屈",
+  "Allarus Conclave": "阿拉魯斯密議團",
+  "Null Charge": "虛無炸藥",
+  "Executioner Shot": "處決射擊",
+  "Balistus Launcher": "巴利斯圖斯發射器",
+  "Vigilator Superior: Blade and Plasma Pistol": "警戒修女長：刀刃與電漿手槍",
+  "Sentinel Commander: Falchion and Plasma Pistol": "哨兵指揮官：彎刀與電漿手槍",
+  "Leader: Adrastus Carbine": "隊長：阿德拉斯圖斯卡賓槍",
+  "Improved Executioner Shot": "強化處決射擊",
+  "Pyrithite Blast": "焦熱爆破",
+  "Sentinel Commander: Sentinel Blade": "哨兵指揮官：哨兵之刃",
+  "Refuse to Fall": "拒絕倒下",
+  "Executioner Greatblade": "處決者巨刃",
+  "Vigil: Witch Hunt": "守望：獵巫行動",
+  "Blinding Speed": "疾速無影",
+  "Dawneagle Escort": "黎明之鷹護衛隊",
+  "Marksman Spear Bolters": "神射手長矛爆彈槍",
+  "Master-crafted Castellan Axe": "大師級堡主斧",
+  "Emergency Teleport Reserve": "緊急傳送後備軍",
+  "Centura's Vigil": "百夫長守望",
+  "Vigil Medicae": "守望醫療",
+  "Sentinel Commander: Castellan Axe": "哨兵指揮官：堡主斧",
+  "Interceptor Lance": "攔截者長槍",
+  "Pyrithite Castellan Axe": "焦熱堡主斧",
+  "Auramite Plate": "耀金護甲",
+  "Adrathic Castellan Axe": "阿德拉斯堡主斧",
+  "Unwavering Sentinel": "堅定哨兵",
+  "Arcane Genetic Alchemy": "奧祕基因煉金術",
+  "Vigilator Superior: Tempered Greatblade": "警戒修女長：淬鍊巨刃",
+  "Sentinel Commander: Tempered Lance": "哨兵指揮官：淬鍊長槍",
+  "Sentinel Commander: Sentinel Blade and Plasma Pistol": "哨兵指揮官：哨兵之刃與電漿手槍",
+  "Guardian Spear": "守護者長矛",
+  "Blessed Promethium": "祝福鉕素",
+  "Emperor's Judgement": "帝皇審判",
+  "Vigilator Superior: Burning Greatblade": "警戒修女長：燃燒巨刃",
+  "Sentinel Commander: Burning Lance": "哨兵指揮官：燃燒長槍",
+  "Swift Charge": "迅捷衝鋒",
+  "Lastrum Storm Bolter": "拉斯特姆風暴爆彈槍",
+  "Corvae Las-Pulser": "科爾維雷射脈衝砲",
+  "Rapid-fire Spear Bolters": "速射長矛爆彈槍",
+  "Twin Arachnus Blaze Cannons": "雙聯阿拉克努斯熾焰砲",
+  "Rites of Warding": "守護儀式",
+  "Rites of Wrath": "憤怒儀式",
+  "Castellan Axe": "堡主斧",
+  "Master of Ka'tah": "卡塔大師",
+  "Golden Bulwark": "黃金壁壘",
+  "Rendax Stance": "倫達克斯架式",
+  "Vigilator Superior: Hammer and Bolt Pistol": "警戒修女長：戰錘與爆彈手槍",
+  "Vigilator Superior: Power Blade and Bolt Pistol": "警戒修女長：動力刃與爆彈手槍",
+  "Sentinel Commander: Castellan Axe and Spear Bolter": "哨兵指揮官：堡主斧與長矛爆彈槍",
+  "Sentinel Commander: Sentinel Blade and Spear Bolter": "哨兵指揮官：哨兵之刃與長矛爆彈槍",
+  "Twin Lascannon Mount": "雙聯雷射砲架",
+  "Warded Plate": "結界護甲",
+  "Conclave: Oathbound": "密議團：立誓者",
+  "Venatari Harness": "維納塔里飛行背具",
+  "Swift Execution": "迅捷處決",
+  "Pyrithite Spears": "焦熱長矛",
+  "Sentinel Commander: Pyrithite Spear": "哨兵指揮官：焦熱長矛",
+  "Particle Lance": "粒子光矛",
+  "Listening Post Reinforcement": "監聽站強化",
+  "Heavy Plasma Cannon": "重型電漿砲",
+  "Heavy Flamer Mount": "重型噴火器砲架",
+  "Fortified Emplacements I": "加固砲台 I",
+  "Fortified Emplacements II": "加固砲台 II",
+  "Hardened Listening Posts I": "強化監聽站 I",
+  "Hardened Listening Posts II": "強化監聽站 II",
+  "Hardened Listening Posts III": "強化監聽站 III",
+  "Veteran Crews": "老兵車組",
+  "Sagittarum Guard Reinforcements": "薩吉塔倫衛士援軍",
+  "Allarus from Terra": "泰拉的阿拉魯斯",
+  "Call the Venatari": "召喚維納塔里",
+  "Culling Stroke: Stunning": "收割一擊：震懾",
+  "Heavy Pyrithite Spears": "重型焦熱長矛",
+  "Auxiliary Grenade Launcher": "輔助榴彈發射器",
+  "Listening Post Upgrade I": "監聽站升級 I",
+  "Listening Post Upgrade II": "監聽站升級 II",
+  "Reinforced Bastions": "強化堡壘",
+  "Blessed Armour I": "祝福護甲 I",
+  "Blessed Armour II": "祝福護甲 II",
+  "Blessed Armour III": "祝福護甲 III",
+  "Honed Interceptor Lances": "精進攔截者長槍",
+  "Word of the Emperor": "帝皇聖言",
+  "Shrouding": "隱蔽",
+  "Consecrated Armaments": "封聖武裝",
+  "Consecrated Armaments II": "封聖武裝 II",
+  "Consecrated Armaments III": "封聖武裝 III",
+  "Trials of the Blood Games": "鮮血遊戲試煉",
+  "Strike Force Armour": "打擊部隊護甲",
+  "Rapid Muster": "快速集結",
+  "Golden Example": "黃金典範",
+  "Orbital Bombardment": "軌道轟炸",
+  "Auspex Scan": "偵蒐儀掃描",
+  "Vertus Praetors Reinforcements": "維爾圖斯禁衛援軍",
+  "Hall of Guardians Upgrade": "守護者大廳升級",
+  "Forge of the Ten Thousand Upgrade": "萬夫團鍛造廠升級",
+  "Hall of Armouries Upgrade": "軍械大廳升級",
+  "Pyrithite Spear": "焦熱長矛",
+  "Expanded Teleportarium": "擴建傳送室",
+  "Orion Gunship Strike": "獵戶座砲艇空襲",
+  "Eyes of the Emperor": "帝皇之眼",
+  "Adrastus Disintegrators": "阿德拉斯圖斯分解槍",
+  "Teleport Reserve": "傳送後備軍",
+  "Caladius Grav-Tank": "卡拉迪烏斯反重力戰車",
+  "Medicae Kit": "醫療套件",
+  "Twin Plasma Projector": "雙聯電漿投射器",
+  "Reinforced Drop Pods": "強化空投艙",
+  "Improved Concealment": "強化隱蔽",
+  "Rites of Veterancy": "老兵儀式",
+  "Walker Fortitude": "行者剛毅",
+  "Pallas Grav-Attack": "帕拉斯反重力攻擊艇",
+  "Swift Vigil": "迅捷守望",
+  "Armed Drop Pods": "武裝空投艙",
+  "Blessed Hull Plating I": "祝福車體裝甲 I",
+  "Blessed Hull Plating II": "祝福車體裝甲 II",
+  "Rites of the Ten Thousand": "萬夫團儀式",
+  "Fire on the Advance": "推進射擊",
+  "Warding Fields": "守護力場",
+  "Reinforced Wargear": "強化戰甲",
+  "Carapace Armour II": "甲殼護甲 II",
+  "Blessed Sarcophagus I": "祝福石棺 I",
+  "Blessed Sarcophagus II": "祝福石棺 II",
+  "Contemptor-Achillus Dreadnought": "蔑視者阿基勒斯無畏機兵",
+  "Generator Output I": "發電機輸出 I",
+  "Generator Output II": "發電機輸出 II",
+  "Generator Output III": "發電機輸出 III",
+  "Expanded Reserves": "擴充後備軍",
+  "Vigilators": "警戒修女",
+  "Venatari Custodians": "維納塔里禁軍",
+  "Archivum": "檔案庫",
+  "Plasma Generator": "電漿發電機",
+  "Captain-General's Command": "統領號令",
+  "Swift Capture": "迅捷佔領",
+  "Swift Capture II": "迅捷佔領 II",
+  "Plasma Conduits I": "電漿導管 I",
+  "Plasma Conduits II": "電漿導管 II",
+  "Plasma Conduits III": "電漿導管 III",
+  "Rapid Reserves": "快速後備軍",
+  "Coronus Grav-Carrier": "科羅努斯反重力運輸車",
+  "Listening Post": "監聽站",
+  "Custodian Guard": "禁軍衛士",
+  "Teleportarium": "傳送室",
+  "Captain-General's Presence": "統領威儀",
+  "Custodian Guard (Sentinel Blades)": "禁軍衛士 (哨兵之刃)",
+  "Sagittarum Guard": "薩吉塔倫衛士",
+  "Allarus Custodians": "阿拉魯斯禁軍",
+  "Hall of Guardians": "守護者大廳",
+  "Forge of the Ten Thousand": "萬夫團鍛造廠",
+  "Hall of Armouries": "軍械大廳",
+  "Sentinel Turret": "哨兵砲塔",
+  "Auric Bunker": "耀金地堡",
+  "Unbending Will": "不屈意志",
+  "Prosecutors": "控訴修女",
+  "Custodian Guard (Pyrithite Spears)": "禁軍衛士 (焦熱長矛)",
+  "Vertus Praetors": "維爾圖斯禁衛",
+  "Telemon Heavy Dreadnought": "泰勒蒙重型無畏機兵",
+  "Power Node": "電力節點",
+  "Sentinel Commanders": "哨兵指揮官",
+  "Custodian Wardens": "禁軍守望者",
+  "Orbital Drop Pod": "軌道空投艙",
+  "Golden Bastion": "黃金堡壘",
+  "Shield Host": "盾衛軍",
+  "Aquilan Shield": "天鷹之盾",
+  "Dread Host": "恐懼軍",
+  "Emissaries Imperatus": "帝國使者",
+  "Shadowkeepers": "暗影守護者",
+  "Sisters of Silence": "寂靜修女",
+  "Solar Watch": "太陽守望",
+  "Custodian Sentinel": "禁軍哨兵",
+  "Custodian Warden": "禁軍守望者",
+  "Sagittarum": "薩吉塔倫衛士",
+  "Venatari": "維納塔里",
+  "Allarus": "阿拉魯斯",
+  "Praetor": "禁衛",
+  "Prosecutor": "控訴修女",
+  "Vigilator": "警戒修女",
+  "Achillus": "阿基勒斯",
+  "Telemon": "泰勒蒙",
+  "Pallas": "帕拉斯",
+  "Caladius": "卡拉迪烏斯",
+  "Coronus": "科羅努斯",
+  "Trajann": "圖拉真",
+  "Shield Captain": "盾衛連長",
+  "Allarus Captain": "阿拉魯斯連長",
+  "Dawneagle Captain": "黎明之鷹連長",
+  "Knight Centura": "騎士百夫長",
+  "Headquarters": "總部",
+  "Barracks": "兵營",
+  "Machine Shrine": "機械神龕",
+  "Hall": "大廳",
+  "Librarium": "智庫館",
+  "Teleporter": "傳送器",
+  "Generator": "發電機",
+  "Powernode": "電力節點",
+  "Turret": "砲塔",
+  "Bunker": "地堡",
+  "Guard Pyrithite": "衛士焦熱長矛",
+  "Guard Vexilla": "衛士軍旗",
+  "Sentinel Leader": "哨兵隊長",
+  "Warden Leader": "守望者隊長",
+  "Sagittarum Leader": "薩吉塔倫隊長",
+  "Venatari Leader": "維納塔里隊長",
+  "Allarus Leader": "阿拉魯斯隊長",
+  "Prosecutor Leader": "控訴修女隊長",
+  "Vigilator Leader": "警戒修女隊長",
+  "Guard Leader Pyrithite": "衛士隊長焦熱長矛",
+  "Allarus Pyrithite": "阿拉魯斯焦熱長矛",
+  "Allarus Captain Spear": "阿拉魯斯連長長矛",
+  "Telemon Fist": "泰勒蒙動力拳"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "655929dd",
+   "軌道空投艙"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "409ce9ba",
+   "黃金堡壘"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "監聽站 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "3589b943",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>裝備雙聯拉斯特姆爆彈砲</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "監聽站 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "5ca24ab7",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>裝備雙聯雷射砲</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "監聽站 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "3103cbd8",
+   "守護者大廳"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "3103cbd8",
+   "守護者大廳"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "be876e95",
+   "萬夫團鍛造廠"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "be876e95",
+   "萬夫團鍛造廠"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "18006d35",
+   "軍械大廳"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "18006d35",
+   "軍械大廳"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "9babf0ee",
+   "傳送室"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "c0415d3c",
+   "檔案庫"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "55b643f7",
+   "耀金地堡"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "55b643f7",
+   "耀金地堡"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "03393b37",
+   "哨兵砲塔"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "03393b37",
+   "哨兵砲塔"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "3f171662",
+   "需要升級建築：軍械大廳"
+  ],
+  "rec_spm_build_production1": [
+   "180b1ecc",
+   "建造守護者大廳"
+  ],
+  "rec_spm_build_production2": [
+   "1907e706",
+   "建造萬夫團鍛造廠"
+  ],
+  "rec_spm_build_production3": [
+   "0e1656e6",
+   "建造軍械大廳"
+  ],
+  "rec_spm_build_production3_plain": [
+   "e5a7302b",
+   "建造以生產盾衛軍精英"
+  ],
+  "rec_spm_build_redeployment": [
+   "b1382e61",
+   "建造傳送室"
+  ],
+  "rec_spm_build_researchcenter": [
+   "4218dbb4",
+   "建造檔案庫"
+  ],
+  "rec_spm_research_production1_s1": [
+   "504bbb9c",
+   "可進行研究：守護者大廳"
+  ],
+  "rec_spm_research_production1_s2": [
+   "504bbb9c",
+   "可進行研究：守護者大廳"
+  ],
+  "rec_spm_research_production2_s1": [
+   "b9589e04",
+   "可進行研究：萬夫團鍛造廠"
+  ],
+  "rec_spm_research_production2_s2": [
+   "b9589e04",
+   "可進行研究：萬夫團鍛造廠"
+  ],
+  "rec_spm_research_production3_s1": [
+   "c6c88229",
+   "可進行研究：軍械大廳"
+  ],
+  "rec_spm_research_production3_s2": [
+   "c6c88229",
+   "可進行研究：軍械大廳"
+  ],
+  "rec_spm_research_researchcenter": [
+   "12c84945",
+   "可進行研究：檔案庫"
+  ],
+  "rec_spm_upgrade_production1": [
+   "dc84436b",
+   "可升級：守護者大廳"
+  ],
+  "rec_spm_upgrade_production2": [
+   "7d3c9500",
+   "可升級：萬夫團鍛造廠"
+  ],
+  "rec_spm_upgrade_production3": [
+   "c24b752c",
+   "可升級：軍械大廳"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "5ce51971",
+   "提升軍械大廳單位造成的傷害。"
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "3e52e152",
+   "提升維爾圖斯禁衛造成的近戰傷害。"
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "696d65b1",
+   "大幅縮短阿拉魯斯禁軍的生產時間與後備軍生產時間。"
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "32e0f713",
+   "提升軍械大廳單位的經驗值獲得量。"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "feecf762",
+   "縮短守護者大廳單位的生產時間。"
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ed86ade7",
+   "提升傳送室的最大儲備量。"
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "b6e97843",
+   "縮短後備軍與傳送室單位的部署時間。\n\n移除黃金堡壘範圍外建築的額外部署時間。"
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "95980ddf",
+   "提升下列單位的護甲：\n• <indent=3%>控訴修女</indent>\n• <indent=3%>禁軍衛士</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "dd201a41",
+   "提升下列單位的無敵豁免效果：\n• <indent=3%>蔑視者阿基勒斯無畏機兵</indent>\n• <indent=3%>帕拉斯與卡拉迪烏斯</indent>\n• <indent=3%>科羅努斯反重力運輸車</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e7eb268d",
+   "提升下列單位的最大生命值：\n• <indent=3%>控訴修女</indent>\n• <indent=3%>薩吉塔倫衛士</indent>\n• <indent=3%>泰勒蒙重型無畏機兵</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "增加監聽站與載具的最大生命值。"
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "d7ea4a97",
+   "守護者大廳與軍械大廳生產的所有單位初始即為老兵等級 1。\n\n不適用於：\n• <indent=3%>蔑視者阿基勒斯無畏機兵</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "63a4f0e8",
+   "萬夫團鍛造廠生產的所有單位初始即為老兵等級 1。"
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "91435a12",
+   "提升下列單位的最大生命值：\n• <indent=3%>泰勒蒙重型無畏機兵</indent>\n• <indent=3%>蔑視者阿基勒斯無畏機兵</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "ac63f339",
+   "維納塔里飛行背具"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "灼熱射擊"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "灼熱射擊"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "0210cb63",
+   "收割一擊"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "035d8fb7",
+   "斯皮庫魯斯發射器"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "電漿超載"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "21fb6516",
+   "提升警戒獲得量。"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "255ba9b7",
+   "控訴修女通訊陣列"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "灼熱射擊"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "035d8fb7",
+   "斯皮庫魯斯發射器"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "0d500f79",
+   "提升所有禁軍單位造成的傷害，並降低其受到的傷害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "729e8b5f",
+   "提升警戒獲得量，以及所有單位造成的所有傷害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "f78991b3",
+   "焦熱爆破"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "f78991b3",
+   "焦熱爆破"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "421916dd",
+   "處決射擊"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "035d8fb7",
+   "斯皮庫魯斯發射器"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "電漿超載"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "e78d18c6",
+   "獵戶座砲艇對目標位置進行轟炸，對範圍內的一切事物造成傷害。"
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "e597176c",
+   "將阿拉魯斯禁軍部署至目標位置。"
+  ],
+  "tooltip_vet_spm_content": [
+   "888db7a0",
+   "單位可透過戰鬥獲得經驗值。達到特定經驗值門檻時會提升老兵等級。\n\n每提升一個老兵等級，單位的最大生命值都會增加。\n\n禁軍單位每提升一個老兵等級，造成的傷害也會提升。"
+  ],
+  "tooltip_vet_spm_title": [
+   "659464ad",
+   "禁軍老兵等級"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "83277b1a",
+   "警戒修女"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "83277b1a",
+   "警戒修女"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "093c5899",
+   "禁軍衛士 (哨兵之刃)"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "5f0cafcf",
+   "黎明之鷹噴射機車盾衛連長"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "44413723",
+   "騎士百夫長"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "1eafe67e",
+   "蔑視者阿基勒斯無畏機兵"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "1eafe67e",
+   "蔑視者阿基勒斯無畏機兵"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "655929dd",
+   "軌道空投艙"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "12de3e7a",
+   "薩吉塔倫衛士"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "12de3e7a",
+   "薩吉塔倫衛士"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "a14c72bc",
+   "禁軍守望者"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "677269e6",
+   "帕拉斯反重力攻擊艇"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "10cd8130",
+   "卡拉迪烏斯反重力戰車"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "f7dc6a69",
+   "控訴修女"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "ce7d0fcb",
+   "禁軍衛士"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "ce7d0fcb",
+   "禁軍衛士"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "985acd4d",
+   "泰勒蒙重型無畏機兵"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "985acd4d",
+   "泰勒蒙重型無畏機兵"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "8647b624",
+   "維爾圖斯禁衛"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "1215076e",
+   "盾衛連長"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "a0b879d4",
+   "科羅努斯反重力運輸車"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "a0b879d4",
+   "科羅努斯反重力運輸車"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "950c1cb4",
+   "阿拉魯斯盾衛連長"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "950c1cb4",
+   "阿拉魯斯盾衛連長"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "950c1cb4",
+   "阿拉魯斯盾衛連長"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "acc7d04c",
+   "阿拉魯斯禁軍"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>替換一個成員的武器</indent>\n• <indent=3%>對重裝甲單位效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>灼熱射擊</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "640773ba",
+   "• <indent=3%>升級單位裝備</indent>\n• <indent=3%>提升最大生命值</indent>\n\n賦予能力：\n• <indent=3%><b>維納塔里飛行背具</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>替換一個成員的武器</indent>\n• <indent=3%>對重裝甲單位效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>灼熱射擊</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "0210cb63",
+   "收割一擊"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "3647c9e8",
+   "將<b>收割一擊</b>能力升級為<b>收割一擊：橫掃</b>。增加效果範圍。"
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "斯皮庫魯斯發射器"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "e733e27a",
+   "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>無視掩體和駐防地</indent>\n\n賦予能力：\n• <indent=3%><b>斯皮庫魯斯發射器</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>對重裝甲單位效果佳</indent>\n• <indent=3%>對載具效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>電漿超載</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "21fb6516",
+   "提升警戒獲得量。"
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "255ba9b7",
+   "控訴修女通訊陣列"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>替換一個成員的武器</indent>\n• <indent=3%>對重裝甲單位效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>灼熱射擊</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "斯皮庫魯斯發射器"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "監聽站 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "監聽站 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "監聽站 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "729e8b5f",
+   "提升警戒獲得量，以及所有單位造成的所有傷害。"
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "fb1008f7",
+   "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>射程長</indent>\n\n賦予能力：\n• <indent=3%><b>處決射擊</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "3c52b3f1",
+   "• <indent=3%>對載具效果佳</indent>\n• <indent=3%>提升移動速度</indent>\n\n賦予能力：\n• <indent=3%><b>焦熱爆破</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "62e3862d",
+   "解鎖薩吉塔倫衛士、泰勒蒙重型無畏機兵和額外研究。"
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "be2aa5a9",
+   "解鎖帕拉斯反重力攻擊艇、科羅努斯反重力運輸車和額外研究。"
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "8c275357",
+   "解鎖阿拉魯斯禁軍、蔑視者阿基勒斯無畏機兵和額外研究。"
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "斯皮庫魯斯發射器"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>對裝甲單位效果佳</indent>\n• <indent=3%>造成範圍傷害</indent>\n\n賦予能力：\n• <indent=3%><b>電漿超載</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "電漿超載"
+  ]
+ }
+}

@@ -1,0 +1,805 @@
+{
+ "_comment": "Translation into ko-KR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Adeptus Custodes": "아뎁투스 쿠스토데스",
+  "Trajann Valoris": "트라잔 발로리스",
+  "Captain-General of the Ten Thousand, bearer of the Watcher's Axe.": "감시자의 도끼를 지닌 만인대의 캡틴 제너럴.",
+  "Shield-Captain": "실드 캡틴",
+  "Master of the stances, sent ahead of the host.": "본대에 앞서 파견된 태세의 대가.",
+  "Allarus Shield-Captain": "알라루스 실드 캡틴",
+  "Strikes from golden light in Allarus plate.": "알라루스 갑옷을 입고 황금빛 속에서 들이친다.",
+  "Shield-Captain on Dawneagle Jetbike": "돈이글 제트바이크를 탄 실드 캡틴",
+  "Leads the charge from the saddle.": "안장 위에서 돌격을 이끈다.",
+  "Knight-Centura": "나이트 센투라",
+  "Sister of Silence whose presence smothers the warp.": "존재만으로 워프를 질식시키는 침묵의 자매.",
+  "Vigilance": "경계",
+  "The Ten Thousand are strongest where they stand watch: ground held is ground sworn to the Emperor.": "만인대는 파수를 서는 곳에서 가장 강하다. 지켜 낸 땅은 곧 황제께 맹세한 땅이다.",
+  "Purging Heat": "정화의 열기",
+  "Deals more damage and pierces armour better for a duration.": "일정 시간 동안 주는 피해량과 장갑 관통이 증가합니다.",
+  "Short-Range Infantry": "근거리 보병",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>근거리에서 효과적임</indent>\n• <indent=3%>분대 전체를 불태움</indent>\n• <indent=3%>보병을 상대로 좋음</indent>",
+  "Golden Vigil": "황금의 파수",
+  "Marked by the Emperor": "황제의 표식",
+  "Redeployment Time": "재배치 시간",
+  "Storm Bolter Drop Pod": "스톰 볼터 드랍 포드",
+  "Captain-General": "캡틴 제너럴",
+  "Null Grenades": "널 수류탄",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>적 대상에게 수류탄을 던져 광역 피해를 줍니다</indent>\n• <indent=3%>엄폐물을 무시함</indent>",
+  "Silent Advance": "침묵의 진군",
+  "Moves much faster and deals more damage for a duration.": "일정 시간 동안 이동 속도가 크게 증가하고 주는 피해량이 증가합니다.",
+  "Praesidium Shields": "프라이시디움 실드",
+  "Custodes nearby take less damage. Several squads with it count once.": "주변의 쿠스토데스가 받는 피해량이 감소합니다. 같은 능력을 지닌 분대가 여럿이어도 한 번만 적용됩니다.",
+  "Adrastus Salvo": "아드라스투스 일제사격",
+  "Increases attack speed for a duration.": "일정 시간 동안 공격 속도가 증가합니다.",
+  "Warden's Oath": "워든의 맹세",
+  "Takes less damage for a duration.": "일정 시간 동안 받는 피해량이 감소합니다.",
+  "Teleport Strike": "순간이동 강습",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "사라졌다가 범위 내의 대상 지점에 나타납니다. 합류한 지휘관은 남습니다.",
+  "Run Them Down": "끝까지 추격",
+  "Deals more damage to retreating enemies.": "후퇴하는 적에게 주는 피해량이 증가합니다.",
+  "Hit and Run": "치고 빠지기",
+  "Moves much faster and takes less damage for a duration.": "일정 시간 동안 이동 속도가 크게 증가하고 받는 피해량이 감소합니다.",
+  "Flare Shield": "플레어 실드",
+  "Moment Shackle": "순간의 족쇄",
+  "Enemies in range nearly stand still for a short time: they move and attack far slower.": "범위 내에 있는 적이 잠시 거의 멈춰 섭니다. 이동 속도와 공격 속도가 크게 느려집니다.",
+  "Custodes in range deal more damage for a duration. Several squads count once.": "일정 시간 동안 범위 내에 있는 쿠스토데스가 주는 피해량이 증가합니다. 분대가 여럿이어도 한 번만 적용됩니다.",
+  "Dreadspear Charge": "드레드스피어 돌격",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "대상 지점으로 돌격하여 부딪힌 적에게 피해를 주고 넘어뜨립니다.",
+  "Spiculus Launcher": "스피쿨루스 발사기",
+  "Launch missiles at target enemy, dealing area damage.": "적 대상에게 미사일을 발사하여 광역 피해를 줍니다.",
+  "Culling Stroke": "도태의 일격",
+  "Kills a member of target enemy unit. Deals damage to Commanders and machines instead.": "대상 적 유닛의 분대원 하나를 처치합니다. 지휘관과 기계에는 대신 피해를 줍니다.",
+  "Culling Stroke: Sweep": "도태의 일격: 휩쓸기",
+  "Strike all around the Commander, dealing area damage and knocking down enemies.": "지휘관 주위를 휘둘러 광역 피해를 주고 적을 넘어뜨립니다.",
+  "Swaps the <b>Culling Stroke</b> ability for <b>Culling Stroke: Sweep</b>. Deals area damage and knocks down enemies.": "<b>도태의 일격</b> 능력을 <b>도태의 일격: 휩쓸기</b>로 교체합니다. 광역 피해를 주고 적을 넘어뜨립니다.",
+  "Null Aegis": "널 아이기스",
+  "Enemies in range deal less damage for a duration.": "일정 시간 동안 범위 내에 있는 적이 주는 피해량이 감소합니다.",
+  "Creeping Dread": "스며드는 공포",
+  "Enemies in range take more damage for a duration.": "일정 시간 동안 범위 내에 있는 적이 받는 피해량이 증가합니다.",
+  "Kaptaris Stance": "캅타리스 태세",
+  "Units in range take less damage for a duration.": "일정 시간 동안 범위 내에 있는 유닛이 받는 피해량이 감소합니다.",
+  "Golden Onslaught": "황금의 맹공",
+  "Charge towards target location, dealing damage to enemies hit.": "대상 지점으로 돌격하여 부딪힌 적에게 피해를 줍니다.",
+  "Wrath of the Ten Thousand": "만인대의 분노",
+  "Increases damage dealt by units in range for a duration.": "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다.",
+  "Dacatarai Stance": "다카타라이 태세",
+  "Interceptor Charge": "인터셉터 돌격",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "대상 지점으로 돌격하여 부딪힌 적에게 피해를 주고 넘어뜨립니다. 먼저 유닛을 분리합니다.",
+  "Thoughtmark Signals": "생각표식 신호",
+  "Power of the Machine Spirit": "머신 스피릿의 힘",
+  "• <indent=3%>Turns the unit into Venatari Custodians</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Venatari Harness</b></indent>": "• <indent=3%>유닛을 베나타리 쿠스토디안으로 전환함</indent>\n• <indent=3%>최대 체력이 증가함</indent>\n\n능력 부여:\n• <indent=3%><b>베나타리 하네스</b></indent>",
+  "Increases damage dealt by the Commander.": "지휘관이 주는 피해량이 증가합니다.",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Las-Pulser: Overcharge</b></indent>": "• <indent=3%>중장갑을 상대로 좋음</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>라스 펄서: 과충전</b></indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Negates cover and garrisons</indent>\n\nGrants ability:\n• <indent=3%><b>Dreadspear Charge</b></indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>엄폐물과 주둔지를 무시함</indent>\n\n능력 부여:\n• <indent=3%><b>드레드스피어 돌격</b></indent>",
+  "• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>적을 약화시킴</indent>\n• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>동맹 유닛을 강화함</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Protects units near him</indent>": "• <indent=3%>높은 피해를 주는 저격수</indent>\n• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>주변 유닛을 보호함</indent>",
+  "Fire Support Infantry": "화력 지원 보병",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>장거리에서 효과적임</indent>\n• <indent=3%>일제사격을 가함</indent>\n• <indent=3%>이동 중에 사격할 수 없음</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>모든 거리에서 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>돌격 가능</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>모든 대상을 상대로 매우 좋음</indent>\n• <indent=3%>보호막 전개 가능</indent>\n• <indent=3%>내구도 매우 높음</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Strengthens units nearby</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>주변 유닛을 강화함</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can throw grenades</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>먼 거리에서 보이지 않음</indent>\n• <indent=3%>수류탄 투척 가능</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can become Venatari</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>베나타리로 전환 가능</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>주변 유닛에 보호막을 제공함</indent>",
+  "Jetbike Cavalry": "제트바이크 기병",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>": "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>매우 높은 기동성</indent>\n• <indent=3%>도망치는 유닛을 추격함</indent>",
+  "Swift Allarus Muster": "신속한 알라루스 소집",
+  "Las-Pulser: Overcharge": "라스 펄서: 과충전",
+  "Master Strategist": "전략의 대가",
+  "Searing Shot": "작열 사격",
+  "Captain's Shield Host": "캡틴의 실드 호스트",
+  "Plasma Overcharge": "플라스마 과충전",
+  "Skyfire Missile Pod": "스카이파이어 미사일 포드",
+  "Vigil: Null Ward": "파수대: 널 수호 결계",
+  "Conclave: Unyielding": "콘클라베: 불굴",
+  "Allarus Conclave": "알라루스 콘클라베",
+  "Null Charge": "널 장약",
+  "Executioner Shot": "처형 사격",
+  "Balistus Launcher": "발리스투스 발사기",
+  "Vigilator Superior: Blade and Plasma Pistol": "비질레이터 슈피리어: 블레이드/플라스마 피스톨",
+  "Sentinel Commander: Falchion and Plasma Pistol": "센티널 커맨더: 팔치온/플라스마 피스톨",
+  "Leader: Adrastus Carbine": "지휘자: 아드라스투스 카빈",
+  "Improved Executioner Shot": "강화된 처형 사격",
+  "Pyrithite Blast": "파이리타이트 폭발",
+  "Sentinel Commander: Sentinel Blade": "센티널 커맨더: 센티널 블레이드",
+  "Refuse to Fall": "쓰러지지 않는 의지",
+  "Executioner Greatblade": "익스큐셔너 그레이트블레이드",
+  "Vigil: Witch Hunt": "파수대: 마녀 사냥",
+  "Blinding Speed": "눈부신 속도",
+  "Dawneagle Escort": "돈이글 호위대",
+  "Marksman Spear Bolters": "저격수 스피어 볼터",
+  "Master-crafted Castellan Axe": "명품 카스텔란 액스",
+  "Emergency Teleport Reserve": "비상 순간이동 예비대",
+  "Centura's Vigil": "센투라의 파수대",
+  "Vigil Medicae": "파수대 메디케",
+  "Sentinel Commander: Castellan Axe": "센티널 커맨더: 카스텔란 액스",
+  "Interceptor Lance": "인터셉터 랜스",
+  "Pyrithite Castellan Axe": "파이리타이트 카스텔란 액스",
+  "Auramite Plate": "아우라마이트 갑옷",
+  "Adrathic Castellan Axe": "아드라틱 카스텔란 액스",
+  "Unwavering Sentinel": "흔들림 없는 파수꾼",
+  "Arcane Genetic Alchemy": "비전 유전 연금술",
+  "Vigilator Superior: Tempered Greatblade": "비질레이터 슈피리어: 단련된 그레이트블레이드",
+  "Sentinel Commander: Tempered Lance": "센티널 커맨더: 단련된 랜스",
+  "Sentinel Commander: Sentinel Blade and Plasma Pistol": "센티널 커맨더: 센티널 블레이드/플라스마 피스톨",
+  "Guardian Spear": "가디언 스피어",
+  "Blessed Promethium": "축복받은 프로메슘",
+  "Emperor's Judgement": "황제의 심판",
+  "Vigilator Superior: Burning Greatblade": "비질레이터 슈피리어: 불타는 그레이트블레이드",
+  "Sentinel Commander: Burning Lance": "센티널 커맨더: 불타는 랜스",
+  "Swift Charge": "신속한 돌격",
+  "Lastrum Storm Bolter": "라스트럼 스톰 볼터",
+  "Corvae Las-Pulser": "코르바이 라스 펄서",
+  "Rapid-fire Spear Bolters": "속사 스피어 볼터",
+  "Twin Arachnus Blaze Cannons": "트윈 아라크누스 블레이즈 캐논",
+  "Rites of Warding": "수호의 의식",
+  "Rites of Wrath": "분노의 의식",
+  "Castellan Axe": "카스텔란 액스",
+  "Master of Ka'tah": "카타의 대가",
+  "Golden Bulwark": "황금 방벽",
+  "Rendax Stance": "렌닥스 태세",
+  "Vigilator Superior: Hammer and Bolt Pistol": "비질레이터 슈피리어: 해머/볼트 피스톨",
+  "Vigilator Superior: Power Blade and Bolt Pistol": "비질레이터 슈피리어: 파워 블레이드/볼트 피스톨",
+  "Sentinel Commander: Castellan Axe and Spear Bolter": "센티널 커맨더: 카스텔란 액스/스피어 볼터",
+  "Sentinel Commander: Sentinel Blade and Spear Bolter": "센티널 커맨더: 센티널 블레이드/스피어 볼터",
+  "Twin Lascannon Mount": "트윈 라스캐논 거치대",
+  "Warded Plate": "수호받는 갑옷",
+  "Conclave: Oathbound": "콘클라베: 맹세에 묶인 자",
+  "Venatari Harness": "베나타리 하네스",
+  "Swift Execution": "신속한 처형",
+  "Pyrithite Spears": "파이리타이트 스피어",
+  "Sentinel Commander: Pyrithite Spear": "센티널 커맨더: 파이리타이트 스피어",
+  "Particle Lance": "파티클 랜스",
+  "Listening Post Reinforcement": "청음 초소 보강",
+  "Heavy Plasma Cannon": "헤비 플라스마 캐논",
+  "Heavy Flamer Mount": "헤비 플레이머 거치대",
+  "Fortified Emplacements I": "포대 요새화 I",
+  "Fortified Emplacements II": "포대 요새화 II",
+  "Hardened Listening Posts I": "청음 초소 강화 I",
+  "Hardened Listening Posts II": "청음 초소 강화 II",
+  "Hardened Listening Posts III": "청음 초소 강화 III",
+  "Veteran Crews": "베테랑 승무원",
+  "Sagittarum Guard Reinforcements": "사지타룸 가드 증원",
+  "Allarus from Terra": "테라에서 온 알라루스",
+  "Call the Venatari": "베나타리 호출",
+  "Culling Stroke: Stunning": "도태의 일격: 기절 효과",
+  "Heavy Pyrithite Spears": "헤비 파이리타이트 스피어",
+  "Auxiliary Grenade Launcher": "보조 유탄 발사기",
+  "Listening Post Upgrade I": "청음 초소 업그레이드 I",
+  "Listening Post Upgrade II": "청음 초소 업그레이드 II",
+  "Reinforced Bastions": "보루 보강",
+  "Blessed Armour I": "축복받은 갑옷 I",
+  "Blessed Armour II": "축복받은 갑옷 II",
+  "Blessed Armour III": "축복받은 갑옷 III",
+  "Honed Interceptor Lances": "연마된 인터셉터 랜스",
+  "Word of the Emperor": "황제의 말씀",
+  "Shrouding": "은폐 장막",
+  "Consecrated Armaments": "축성된 무장",
+  "Consecrated Armaments II": "축성된 무장 II",
+  "Consecrated Armaments III": "축성된 무장 III",
+  "Trials of the Blood Games": "블러드 게임의 시험",
+  "Strike Force Armour": "타격대 갑옷",
+  "Rapid Muster": "신속한 소집",
+  "Golden Example": "황금의 귀감",
+  "Orbital Bombardment": "궤도 폭격",
+  "Auspex Scan": "오스펙스 스캔",
+  "Vertus Praetors Reinforcements": "베르투스 프라이토르 증원",
+  "Hall of Guardians Upgrade": "가디언의 전당 업그레이드",
+  "Forge of the Ten Thousand Upgrade": "만인대의 대장간 업그레이드",
+  "Hall of Armouries Upgrade": "무기고의 전당 업그레이드",
+  "Pyrithite Spear": "파이리타이트 스피어",
+  "Expanded Teleportarium": "텔레포타리움 확장",
+  "Orion Gunship Strike": "오리온 건십 폭격",
+  "Eyes of the Emperor": "황제의 눈",
+  "Adrastus Disintegrators": "아드라스투스 디스인티그레이터",
+  "Teleport Reserve": "순간이동 예비대",
+  "Caladius Grav-Tank": "칼라디우스 그라브 탱크",
+  "Medicae Kit": "메디케 키트",
+  "Twin Plasma Projector": "트윈 플라스마 프로젝터",
+  "Reinforced Drop Pods": "드랍 포드 보강",
+  "Improved Concealment": "은폐 강화",
+  "Rites of Veterancy": "숙련의 의식",
+  "Walker Fortitude": "워커 내구력",
+  "Pallas Grav-Attack": "팔라스 그라브 어택",
+  "Swift Vigil": "신속한 파수대",
+  "Armed Drop Pods": "드랍 포드 무장",
+  "Blessed Hull Plating I": "축복받은 선체 장갑판 I",
+  "Blessed Hull Plating II": "축복받은 선체 장갑판 II",
+  "Rites of the Ten Thousand": "만인대의 의식",
+  "Fire on the Advance": "전진 사격",
+  "Warding Fields": "수호 역장",
+  "Reinforced Wargear": "워기어 보강",
+  "Carapace Armour II": "카라페이스 아머 II",
+  "Blessed Sarcophagus I": "축복받은 석관 I",
+  "Blessed Sarcophagus II": "축복받은 석관 II",
+  "Contemptor-Achillus Dreadnought": "컨템터-아킬루스 드레드노트",
+  "Generator Output I": "발전기 출력 I",
+  "Generator Output II": "발전기 출력 II",
+  "Generator Output III": "발전기 출력 III",
+  "Expanded Reserves": "예비대 확장",
+  "Vigilators": "비질레이터",
+  "Venatari Custodians": "베나타리 쿠스토디안",
+  "Archivum": "아카이붐",
+  "Plasma Generator": "플라스마 발전기",
+  "Captain-General's Command": "캡틴 제너럴의 명령",
+  "Swift Capture": "신속한 점령",
+  "Swift Capture II": "신속한 점령 II",
+  "Plasma Conduits I": "플라스마 도관 I",
+  "Plasma Conduits II": "플라스마 도관 II",
+  "Plasma Conduits III": "플라스마 도관 III",
+  "Rapid Reserves": "신속한 예비대",
+  "Coronus Grav-Carrier": "코로누스 그라브 캐리어",
+  "Listening Post": "청음 초소",
+  "Custodian Guard": "쿠스토디안 가드",
+  "Teleportarium": "텔레포타리움",
+  "Captain-General's Presence": "캡틴 제너럴의 존재감",
+  "Custodian Guard (Sentinel Blades)": "쿠스토디안 가드(센티널 블레이드)",
+  "Sagittarum Guard": "사지타룸 가드",
+  "Allarus Custodians": "알라루스 쿠스토디안",
+  "Hall of Guardians": "가디언의 전당",
+  "Forge of the Ten Thousand": "만인대의 대장간",
+  "Hall of Armouries": "무기고의 전당",
+  "Sentinel Turret": "센티널 터렛",
+  "Auric Bunker": "황금 벙커",
+  "Unbending Will": "굽히지 않는 의지",
+  "Prosecutors": "프로시큐터",
+  "Custodian Guard (Pyrithite Spears)": "쿠스토디안 가드(파이리타이트 스피어)",
+  "Vertus Praetors": "베르투스 프라이토르",
+  "Telemon Heavy Dreadnought": "텔레몬 헤비 드레드노트",
+  "Power Node": "전력 노드",
+  "Sentinel Commanders": "센티널 커맨더",
+  "Custodian Wardens": "쿠스토디안 워든",
+  "Orbital Drop Pod": "궤도 드랍 포드",
+  "Golden Bastion": "황금 보루",
+  "Shield Host": "실드 호스트",
+  "Aquilan Shield": "아퀼란 실드",
+  "Dread Host": "드레드 호스트",
+  "Emissaries Imperatus": "에미서리 임페라투스",
+  "Shadowkeepers": "섀도우키퍼",
+  "Sisters of Silence": "침묵의 자매단",
+  "Solar Watch": "솔라 워치",
+  "Custodian Sentinel": "쿠스토디안 센티널",
+  "Custodian Warden": "쿠스토디안 워든",
+  "Sagittarum": "사지타룸",
+  "Venatari": "베나타리",
+  "Allarus": "알라루스",
+  "Praetor": "프라이토르",
+  "Prosecutor": "프로시큐터",
+  "Vigilator": "비질레이터",
+  "Achillus": "아킬루스",
+  "Telemon": "텔레몬",
+  "Pallas": "팔라스",
+  "Caladius": "칼라디우스",
+  "Coronus": "코로누스",
+  "Trajann": "트라잔",
+  "Shield Captain": "실드 캡틴",
+  "Allarus Captain": "알라루스 캡틴",
+  "Dawneagle Captain": "돈이글 캡틴",
+  "Knight Centura": "나이트 센투라",
+  "Headquarters": "본부",
+  "Barracks": "병영",
+  "Machine Shrine": "기계 성소",
+  "Hall": "전당",
+  "Librarium": "라이브러리움",
+  "Teleporter": "순간이동기",
+  "Generator": "발전기",
+  "Powernode": "전력 노드",
+  "Turret": "터렛",
+  "Bunker": "벙커",
+  "Guard Pyrithite": "가드 파이리타이트",
+  "Guard Vexilla": "가드 벡실라",
+  "Sentinel Leader": "센티널 지휘자",
+  "Warden Leader": "워든 지휘자",
+  "Sagittarum Leader": "사지타룸 지휘자",
+  "Venatari Leader": "베나타리 지휘자",
+  "Allarus Leader": "알라루스 지휘자",
+  "Prosecutor Leader": "프로시큐터 지휘자",
+  "Vigilator Leader": "비질레이터 지휘자",
+  "Guard Leader Pyrithite": "가드 지휘자 파이리타이트",
+  "Allarus Pyrithite": "알라루스 파이리타이트",
+  "Allarus Captain Spear": "알라루스 캡틴 스피어",
+  "Telemon Fist": "텔레몬 피스트"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "655929dd",
+   "궤도 드랍 포드"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "409ce9ba",
+   "황금 보루"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "청음 초소 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "3589b943",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>트윈 라스트럼 볼트 캐논으로 무장함</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "청음 초소 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "5ca24ab7",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>트윈 라스캐논으로 무장함</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "청음 초소 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "3103cbd8",
+   "가디언의 전당"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "3103cbd8",
+   "가디언의 전당"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "be876e95",
+   "만인대의 대장간"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "be876e95",
+   "만인대의 대장간"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "18006d35",
+   "무기고의 전당"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "18006d35",
+   "무기고의 전당"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "9babf0ee",
+   "텔레포타리움"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "c0415d3c",
+   "아카이붐"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "55b643f7",
+   "황금 벙커"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "55b643f7",
+   "황금 벙커"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "03393b37",
+   "센티널 터렛"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "03393b37",
+   "센티널 터렛"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "3f171662",
+   "업그레이드된 건물 필요: 무기고의 전당"
+  ],
+  "rec_spm_build_production1": [
+   "180b1ecc",
+   "가디언의 전당 건설"
+  ],
+  "rec_spm_build_production2": [
+   "1907e706",
+   "만인대의 대장간 건설"
+  ],
+  "rec_spm_build_production3": [
+   "0e1656e6",
+   "무기고의 전당 건설"
+  ],
+  "rec_spm_build_production3_plain": [
+   "e5a7302b",
+   "건설 시 호스트의 정예병을 생산할 수 있습니다"
+  ],
+  "rec_spm_build_redeployment": [
+   "b1382e61",
+   "텔레포타리움 건설"
+  ],
+  "rec_spm_build_researchcenter": [
+   "4218dbb4",
+   "아카이붐 건설"
+  ],
+  "rec_spm_research_production1_s1": [
+   "504bbb9c",
+   "연구 가능: 가디언의 전당"
+  ],
+  "rec_spm_research_production1_s2": [
+   "504bbb9c",
+   "연구 가능: 가디언의 전당"
+  ],
+  "rec_spm_research_production2_s1": [
+   "b9589e04",
+   "연구 가능: 만인대의 대장간"
+  ],
+  "rec_spm_research_production2_s2": [
+   "b9589e04",
+   "연구 가능: 만인대의 대장간"
+  ],
+  "rec_spm_research_production3_s1": [
+   "c6c88229",
+   "연구 가능: 무기고의 전당"
+  ],
+  "rec_spm_research_production3_s2": [
+   "c6c88229",
+   "연구 가능: 무기고의 전당"
+  ],
+  "rec_spm_research_researchcenter": [
+   "12c84945",
+   "연구 가능: 아카이붐"
+  ],
+  "rec_spm_upgrade_production1": [
+   "dc84436b",
+   "업그레이드 가능: 가디언의 전당"
+  ],
+  "rec_spm_upgrade_production2": [
+   "7d3c9500",
+   "업그레이드 가능: 만인대의 대장간"
+  ],
+  "rec_spm_upgrade_production3": [
+   "c24b752c",
+   "업그레이드 가능: 무기고의 전당"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "5ce51971",
+   "무기고의 전당에서 생산되는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "3e52e152",
+   "베르투스 프라이토르가 주는 근접 피해량이 증가합니다."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "696d65b1",
+   "알라루스 쿠스토디안의 생산 시간과 예비대 생산 시간이 대폭 감소합니다."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "32e0f713",
+   "무기고의 전당에서 생산되는 유닛의 경험치 획득량이 증가합니다."
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "feecf762",
+   "가디언의 전당에서 생산되는 유닛의 생산 시간이 감소합니다."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ed86ade7",
+   "텔레포타리움의 최대 수용 인원이 증가합니다."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "b6e97843",
+   "예비대와 텔레포타리움에서 나오는 유닛의 배치 시간이 감소합니다.\n\n황금 보루의 범위 밖에 있는 구조물의 추가 배치 시간이 사라집니다."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "95980ddf",
+   "다음 유닛의 장갑이 증가합니다.\n• <indent=3%>프로시큐터</indent>\n• <indent=3%>쿠스토디안 가드</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "dd201a41",
+   "다음 유닛의 불침 방호가 증가합니다.\n• <indent=3%>컨템터-아킬루스 드레드노트</indent>\n• <indent=3%>팔라스와 칼라디우스</indent>\n• <indent=3%>코로누스 그라브 캐리어</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e7eb268d",
+   "다음 유닛의 최대 체력이 증가합니다.\n• <indent=3%>프로시큐터</indent>\n• <indent=3%>사지타룸 가드</indent>\n• <indent=3%>텔레몬 헤비 드레드노트</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "청음 초소와 차량의 최대 체력이 증가합니다."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "d7ea4a97",
+   "가디언의 전당과 무기고의 전당에서 생산되는 모든 유닛이 숙련도 레벨 1로 시작합니다.\n\n다음 유닛에는 적용되지 않습니다.\n• <indent=3%>컨템터-아킬루스 드레드노트</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "63a4f0e8",
+   "만인대의 대장간에서 생산되는 모든 유닛이 숙련도 레벨 1로 시작합니다."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "91435a12",
+   "다음 유닛의 최대 체력이 증가합니다.\n• <indent=3%>텔레몬 헤비 드레드노트</indent>\n• <indent=3%>컨템터-아킬루스 드레드노트</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "ac63f339",
+   "베나타리 하네스"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "작열 사격"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "작열 사격"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "0210cb63",
+   "도태의 일격"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "035d8fb7",
+   "스피쿨루스 발사기"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "플라스마 과충전"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "21fb6516",
+   "경계 획득량이 증가합니다."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "255ba9b7",
+   "프로시큐터 통신기"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "작열 사격"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "035d8fb7",
+   "스피쿨루스 발사기"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "0d500f79",
+   "모든 쿠스토디안 유닛이 주는 피해량이 증가하고 받는 피해량이 감소합니다."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "729e8b5f",
+   "경계 획득량과 모든 유닛이 주는 모든 피해량이 증가합니다."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "f78991b3",
+   "파이리타이트 폭발"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "f78991b3",
+   "파이리타이트 폭발"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "421916dd",
+   "처형 사격"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "035d8fb7",
+   "스피쿨루스 발사기"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "플라스마 과충전"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "e78d18c6",
+   "오리온 건십이 대상 지점을 폭격하여 범위 내에 있는 모든 대상에게 피해를 줍니다."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "e597176c",
+   "대상 지점에 알라루스 쿠스토디안을 배치합니다."
+  ],
+  "tooltip_vet_spm_content": [
+   "888db7a0",
+   "유닛이 전투를 통해 경험치를 획득합니다. 경험치가 일정 수치에 도달하면 숙련도를 얻습니다.\n\n숙련도 레벨이 오를 때마다 유닛의 최대 체력이 증가합니다.\n\n쿠스토디안 유닛은 숙련도 레벨이 오를 때마다 주는 피해량도 증가합니다."
+  ],
+  "tooltip_vet_spm_title": [
+   "659464ad",
+   "쿠스토디안 숙련도"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "83277b1a",
+   "비질레이터"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "83277b1a",
+   "비질레이터"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "093c5899",
+   "쿠스토디안 가드(센티널 블레이드)"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "5f0cafcf",
+   "돈이글 제트바이크를 탄 실드 캡틴"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "44413723",
+   "나이트 센투라"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "1eafe67e",
+   "컨템터-아킬루스 드레드노트"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "1eafe67e",
+   "컨템터-아킬루스 드레드노트"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "655929dd",
+   "궤도 드랍 포드"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "12de3e7a",
+   "사지타룸 가드"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "12de3e7a",
+   "사지타룸 가드"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "a14c72bc",
+   "쿠스토디안 워든"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "677269e6",
+   "팔라스 그라브 어택"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "10cd8130",
+   "칼라디우스 그라브 탱크"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "f7dc6a69",
+   "프로시큐터"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "ce7d0fcb",
+   "쿠스토디안 가드"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "ce7d0fcb",
+   "쿠스토디안 가드"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "985acd4d",
+   "텔레몬 헤비 드레드노트"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "985acd4d",
+   "텔레몬 헤비 드레드노트"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "8647b624",
+   "베르투스 프라이토르"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "1215076e",
+   "실드 캡틴"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "a0b879d4",
+   "코로누스 그라브 캐리어"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "a0b879d4",
+   "코로누스 그라브 캐리어"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "950c1cb4",
+   "알라루스 실드 캡틴"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "950c1cb4",
+   "알라루스 실드 캡틴"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "950c1cb4",
+   "알라루스 실드 캡틴"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "acc7d04c",
+   "알라루스 쿠스토디안"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>분대원 하나의 무장을 교체함</indent>\n• <indent=3%>중장갑을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>작열 사격</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "640773ba",
+   "• <indent=3%>해당 유닛의 장비를 업그레이드함</indent>\n• <indent=3%>최대 체력이 증가함</indent>\n\n능력 부여:\n• <indent=3%><b>베나타리 하네스</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>분대원 하나의 무장을 교체함</indent>\n• <indent=3%>중장갑을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>작열 사격</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "0210cb63",
+   "도태의 일격"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "3647c9e8",
+   "<b>도태의 일격</b> 능력을 <b>도태의 일격: 휩쓸기</b>로 업그레이드합니다. 효과 범위가 증가합니다."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "스피쿨루스 발사기"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "e733e27a",
+   "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>엄폐물과 주둔지를 무시함</indent>\n\n능력 부여:\n• <indent=3%><b>스피쿨루스 발사기</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>중장갑을 상대로 좋음</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>플라스마 과충전</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "21fb6516",
+   "경계 획득량이 증가합니다."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "255ba9b7",
+   "프로시큐터 통신기"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>분대원 하나의 무장을 교체함</indent>\n• <indent=3%>중장갑을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>작열 사격</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "스피쿨루스 발사기"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "청음 초소 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "청음 초소 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "청음 초소 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "729e8b5f",
+   "경계 획득량과 모든 유닛이 주는 모든 피해량이 증가합니다."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "fb1008f7",
+   "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>긴 사정거리</indent>\n\n능력 부여:\n• <indent=3%><b>처형 사격</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "3c52b3f1",
+   "• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>이동 속도가 증가함</indent>\n\n능력 부여:\n• <indent=3%><b>파이리타이트 폭발</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "62e3862d",
+   "사지타룸 가드, 텔레몬 헤비 드레드노트 및 추가 연구를 잠금 해제합니다."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "be2aa5a9",
+   "팔라스 그라브 어택, 코로누스 그라브 캐리어 및 추가 연구를 잠금 해제합니다."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "8c275357",
+   "알라루스 쿠스토디안, 컨템터-아킬루스 드레드노트 및 추가 연구를 잠금 해제합니다."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "스피쿨루스 발사기"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>장갑을 상대로 좋음</indent>\n• <indent=3%>광역 피해를 줌</indent>\n\n능력 부여:\n• <indent=3%><b>플라스마 과충전</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "플라스마 과충전"
+  ]
+ }
+}

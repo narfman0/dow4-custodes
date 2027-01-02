@@ -1,0 +1,805 @@
+{
+ "_comment": "Translation into zh-CN, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Adeptus Custodes": "帝皇禁军",
+  "Trajann Valoris": "图拉真·瓦洛里斯",
+  "Captain-General of the Ten Thousand, bearer of the Watcher's Axe.": "万夫团的禁军统领，手持守望者之斧。",
+  "Shield-Captain": "盾卫连长",
+  "Master of the stances, sent ahead of the host.": "精通诸般架势，先于大军出阵。",
+  "Allarus Shield-Captain": "阿拉鲁斯盾卫连长",
+  "Strikes from golden light in Allarus plate.": "身披阿拉鲁斯战甲，自金光中出击。",
+  "Shield-Captain on Dawneagle Jetbike": "晨鹰喷气摩托盾卫连长",
+  "Leads the charge from the saddle.": "驾驭座驾率先冲锋。",
+  "Knight-Centura": "骑士百夫长",
+  "Sister of Silence whose presence smothers the warp.": "寂静修女，其存在足以扼杀亚空间。",
+  "Vigilance": "警戒",
+  "The Ten Thousand are strongest where they stand watch: ground held is ground sworn to the Emperor.": "万夫团在其守望之地最为强大：守住的土地，便是誓献帝皇的土地。",
+  "Purging Heat": "净化热浪",
+  "Deals more damage and pierces armour better for a duration.": "一段时间内提升造成的伤害与穿甲。",
+  "Short-Range Infantry": "短射程步兵",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>短射程效果佳</indent>\n• <indent=3%>可焚烧整支小队</indent>\n• <indent=3%>对步兵效果佳</indent>",
+  "Golden Vigil": "黄金守望",
+  "Marked by the Emperor": "帝皇的标记",
+  "Redeployment Time": "重新部署时间",
+  "Storm Bolter Drop Pod": "风暴爆矢枪空降舱",
+  "Captain-General": "禁军统领",
+  "Null Grenades": "虚无手雷",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>朝目标敌人投掷手雷，造成范围伤害</indent>\n• <indent=3%>无视掩体</indent>",
+  "Silent Advance": "静默推进",
+  "Moves much faster and deals more damage for a duration.": "一段时间内大幅提升移动速度，并提升造成的伤害。",
+  "Praesidium Shields": "禁卫护盾",
+  "Custodes nearby take less damage. Several squads with it count once.": "降低附近禁军受到的伤害。多个小队拥有此能力时效果不叠加。",
+  "Adrastus Salvo": "阿德拉斯图斯齐射",
+  "Increases attack speed for a duration.": "一段时间内提升攻击速度。",
+  "Warden's Oath": "典狱官之誓",
+  "Takes less damage for a duration.": "一段时间内降低受到的伤害。",
+  "Teleport Strike": "传送突袭",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "消失并出现在范围内的目标位置。附编的指挥官会留在原地。",
+  "Run Them Down": "赶尽杀绝",
+  "Deals more damage to retreating enemies.": "对撤退中的敌人造成更多伤害。",
+  "Hit and Run": "打了就跑",
+  "Moves much faster and takes less damage for a duration.": "一段时间内大幅提升移动速度，并降低受到的伤害。",
+  "Flare Shield": "耀斑护盾",
+  "Moment Shackle": "时刻枷锁",
+  "Enemies in range nearly stand still for a short time: they move and attack far slower.": "短时间内让范围内的敌人近乎停滞：移动与攻击速度大幅降低。",
+  "Custodes in range deal more damage for a duration. Several squads count once.": "一段时间内提升范围内禁军造成的伤害。多个小队时效果不叠加。",
+  "Dreadspear Charge": "恐矛冲锋",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "朝目标位置冲锋，对击中的敌人造成伤害并将其击倒。",
+  "Spiculus Launcher": "锥刺发射器",
+  "Launch missiles at target enemy, dealing area damage.": "朝目标敌人发射导弹，造成范围伤害。",
+  "Culling Stroke": "斩杀一击",
+  "Kills a member of target enemy unit. Deals damage to Commanders and machines instead.": "击杀目标敌方单位的一个成员。对指挥官和机械则改为造成伤害。",
+  "Culling Stroke: Sweep": "斩杀一击：横扫",
+  "Strike all around the Commander, dealing area damage and knocking down enemies.": "向指挥官四周猛力挥击，造成范围伤害并击倒敌人。",
+  "Swaps the <b>Culling Stroke</b> ability for <b>Culling Stroke: Sweep</b>. Deals area damage and knocks down enemies.": "将<b>斩杀一击</b>能力替换为<b>斩杀一击：横扫</b>。造成范围伤害并击倒敌人。",
+  "Null Aegis": "虚无神盾",
+  "Enemies in range deal less damage for a duration.": "一段时间内降低范围内敌人造成的伤害。",
+  "Creeping Dread": "蔓延恐惧",
+  "Enemies in range take more damage for a duration.": "一段时间内提升范围内敌人受到的伤害。",
+  "Kaptaris Stance": "卡普塔里斯架势",
+  "Units in range take less damage for a duration.": "一段时间内降低范围内单位受到的伤害。",
+  "Golden Onslaught": "黄金猛攻",
+  "Charge towards target location, dealing damage to enemies hit.": "朝目标位置冲锋，对击中的敌人造成伤害。",
+  "Wrath of the Ten Thousand": "万夫团之怒",
+  "Increases damage dealt by units in range for a duration.": "一段时间内提升范围内单位造成的伤害。",
+  "Dacatarai Stance": "达卡塔莱架势",
+  "Interceptor Charge": "拦截者冲锋",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "朝目标位置冲锋，对击中的敌人造成伤害并将其击倒。会先与单位分离。",
+  "Thoughtmark Signals": "思维手语",
+  "Power of the Machine Spirit": "机魂之力",
+  "• <indent=3%>Turns the unit into Venatari Custodians</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Venatari Harness</b></indent>": "• <indent=3%>将单位转为维纳塔里禁军</indent>\n• <indent=3%>提升最大生命值</indent>\n\n获得能力：\n• <indent=3%><b>维纳塔里飞行背具</b></indent>",
+  "Increases damage dealt by the Commander.": "提升指挥官造成的伤害。",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Las-Pulser: Overcharge</b></indent>": "• <indent=3%>对重装甲单位效果佳</indent>\n• <indent=3%>对载具效果佳</indent>\n\n获得能力：\n• <indent=3%><b>激光脉冲炮：过充</b></indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Negates cover and garrisons</indent>\n\nGrants ability:\n• <indent=3%><b>Dreadspear Charge</b></indent>": "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>无视掩体和驻防地</indent>\n\n获得能力：\n• <indent=3%><b>恐矛冲锋</b></indent>",
+  "• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>可削弱敌人</indent>\n• <indent=3%>近战效果极佳</indent>\n• <indent=3%>增强友方单位</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Protects units near him</indent>": "• <indent=3%>高伤害射手</indent>\n• <indent=3%>远程效果佳</indent>\n• <indent=3%>可保护附近的单位</indent>",
+  "Fire Support Infantry": "火力支援步兵",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>长射程效果佳</indent>\n• <indent=3%>以齐射开火</indent>\n• <indent=3%>移动时无法发射</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>远近距离效果皆佳</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>可冲锋</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>对所有目标效果极佳</indent>\n• <indent=3%>可升起护盾</indent>\n• <indent=3%>耐力极高</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Strengthens units nearby</indent>": "• <indent=3%>远程效果佳</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>可强化附近的单位</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can throw grenades</indent>": "• <indent=3%>远程效果佳</indent>\n• <indent=3%>远距离无法被检测</indent>\n• <indent=3%>可投掷手雷</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can become Venatari</indent>": "• <indent=3%>近战效果佳</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>可转为维纳塔里禁军</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>近战效果极佳</indent>\n• <indent=3%>对所有目标效果佳</indent>\n• <indent=3%>可为附近的单位提供护盾</indent>",
+  "Jetbike Cavalry": "喷气摩托骑兵",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>": "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>机动性极高</indent>\n• <indent=3%>可追猎逃跑的单位</indent>",
+  "Swift Allarus Muster": "阿拉鲁斯迅捷集结",
+  "Las-Pulser: Overcharge": "激光脉冲炮：过充",
+  "Master Strategist": "战略大师",
+  "Searing Shot": "灼热射击",
+  "Captain's Shield Host": "连长的盾卫军",
+  "Plasma Overcharge": "等离子过充",
+  "Skyfire Missile Pod": "天火导弹舱",
+  "Vigil: Null Ward": "守望：虚无结界",
+  "Conclave: Unyielding": "秘议团：不屈",
+  "Allarus Conclave": "阿拉鲁斯秘议团",
+  "Null Charge": "虚无炸药",
+  "Executioner Shot": "处决射击",
+  "Balistus Launcher": "巴利斯图斯发射器",
+  "Vigilator Superior: Blade and Plasma Pistol": "高阶警戒修女：利刃与等离子手枪",
+  "Sentinel Commander: Falchion and Plasma Pistol": "哨兵指挥官：弯刃剑与等离子手枪",
+  "Leader: Adrastus Carbine": "领队：阿德拉斯图斯卡宾枪",
+  "Improved Executioner Shot": "强化处决射击",
+  "Pyrithite Blast": "炎晶冲击",
+  "Sentinel Commander: Sentinel Blade": "哨兵指挥官：哨兵剑",
+  "Refuse to Fall": "拒不倒下",
+  "Executioner Greatblade": "处决者巨剑",
+  "Vigil: Witch Hunt": "守望：猎巫",
+  "Blinding Speed": "迅疾如电",
+  "Dawneagle Escort": "晨鹰护卫",
+  "Marksman Spear Bolters": "神射长矛爆矢枪",
+  "Master-crafted Castellan Axe": "大师级堡主斧",
+  "Emergency Teleport Reserve": "紧急传送预备",
+  "Centura's Vigil": "百夫长的守望",
+  "Vigil Medicae": "守望医疗",
+  "Sentinel Commander: Castellan Axe": "哨兵指挥官：堡主斧",
+  "Interceptor Lance": "拦截者骑枪",
+  "Pyrithite Castellan Axe": "炎晶堡主斧",
+  "Auramite Plate": "耀金战甲",
+  "Adrathic Castellan Axe": "阿德拉斯堡主斧",
+  "Unwavering Sentinel": "不动哨兵",
+  "Arcane Genetic Alchemy": "奥秘基因炼金术",
+  "Vigilator Superior: Tempered Greatblade": "高阶警戒修女：淬炼巨剑",
+  "Sentinel Commander: Tempered Lance": "哨兵指挥官：淬炼骑枪",
+  "Sentinel Commander: Sentinel Blade and Plasma Pistol": "哨兵指挥官：哨兵剑与等离子手枪",
+  "Guardian Spear": "守护之矛",
+  "Blessed Promethium": "受祝钷素",
+  "Emperor's Judgement": "帝皇审判",
+  "Vigilator Superior: Burning Greatblade": "高阶警戒修女：燃烧巨剑",
+  "Sentinel Commander: Burning Lance": "哨兵指挥官：燃烧骑枪",
+  "Swift Charge": "迅捷冲锋",
+  "Lastrum Storm Bolter": "拉斯特鲁姆风暴爆矢枪",
+  "Corvae Las-Pulser": "科瓦埃激光脉冲炮",
+  "Rapid-fire Spear Bolters": "速射长矛爆矢枪",
+  "Twin Arachnus Blaze Cannons": "双联阿拉克努斯烈焰炮",
+  "Rites of Warding": "守护仪式",
+  "Rites of Wrath": "愤怒仪式",
+  "Castellan Axe": "堡主斧",
+  "Master of Ka'tah": "卡塔大师",
+  "Golden Bulwark": "黄金壁垒",
+  "Rendax Stance": "伦达克斯架势",
+  "Vigilator Superior: Hammer and Bolt Pistol": "高阶警戒修女：战锤与爆矢手枪",
+  "Vigilator Superior: Power Blade and Bolt Pistol": "高阶警戒修女：能量刃与爆矢手枪",
+  "Sentinel Commander: Castellan Axe and Spear Bolter": "哨兵指挥官：堡主斧与长矛爆矢枪",
+  "Sentinel Commander: Sentinel Blade and Spear Bolter": "哨兵指挥官：哨兵剑与长矛爆矢枪",
+  "Twin Lascannon Mount": "双联激光炮炮座",
+  "Warded Plate": "符印战甲",
+  "Conclave: Oathbound": "秘议团：誓约之身",
+  "Venatari Harness": "维纳塔里飞行背具",
+  "Swift Execution": "迅捷处决",
+  "Pyrithite Spears": "炎晶长矛",
+  "Sentinel Commander: Pyrithite Spear": "哨兵指挥官：炎晶长矛",
+  "Particle Lance": "粒子长矛",
+  "Listening Post Reinforcement": "加固监听哨",
+  "Heavy Plasma Cannon": "重型等离子炮",
+  "Heavy Flamer Mount": "重型火焰喷射器炮座",
+  "Fortified Emplacements I": "加固炮位 I",
+  "Fortified Emplacements II": "加固炮位 II",
+  "Hardened Listening Posts I": "坚固监听哨 I",
+  "Hardened Listening Posts II": "坚固监听哨 II",
+  "Hardened Listening Posts III": "坚固监听哨 III",
+  "Veteran Crews": "老兵乘员",
+  "Sagittarum Guard Reinforcements": "射手禁军援军",
+  "Allarus from Terra": "泰拉阿拉鲁斯禁军",
+  "Call the Venatari": "召唤维纳塔里禁军",
+  "Culling Stroke: Stunning": "斩杀一击：击晕",
+  "Heavy Pyrithite Spears": "重型炎晶长矛",
+  "Auxiliary Grenade Launcher": "辅助榴弹发射器",
+  "Listening Post Upgrade I": "升级监听哨 I",
+  "Listening Post Upgrade II": "升级监听哨 II",
+  "Reinforced Bastions": "强化堡垒",
+  "Blessed Armour I": "受祝护甲 I",
+  "Blessed Armour II": "受祝护甲 II",
+  "Blessed Armour III": "受祝护甲 III",
+  "Honed Interceptor Lances": "精磨拦截者骑枪",
+  "Word of the Emperor": "帝皇之言",
+  "Shrouding": "遮蔽",
+  "Consecrated Armaments": "祝圣武装",
+  "Consecrated Armaments II": "祝圣武装 II",
+  "Consecrated Armaments III": "祝圣武装 III",
+  "Trials of the Blood Games": "鲜血游戏试炼",
+  "Strike Force Armour": "打击部队护甲",
+  "Rapid Muster": "快速集结",
+  "Golden Example": "黄金典范",
+  "Orbital Bombardment": "轨道轰炸",
+  "Auspex Scan": "占卜仪扫描",
+  "Vertus Praetors Reinforcements": "维图斯禁卫援军",
+  "Hall of Guardians Upgrade": "升级守护者大厅",
+  "Forge of the Ten Thousand Upgrade": "升级万夫团锻炉",
+  "Hall of Armouries Upgrade": "升级军备大厅",
+  "Pyrithite Spear": "炎晶长矛",
+  "Expanded Teleportarium": "扩建传送间",
+  "Orion Gunship Strike": "猎户座炮艇空袭",
+  "Eyes of the Emperor": "帝皇之眼",
+  "Adrastus Disintegrators": "阿德拉斯图斯分解炮",
+  "Teleport Reserve": "传送预备",
+  "Caladius Grav-Tank": "卡拉迪乌斯反重力坦克",
+  "Medicae Kit": "医疗包",
+  "Twin Plasma Projector": "双联等离子投射器",
+  "Reinforced Drop Pods": "强化空降舱",
+  "Improved Concealment": "强化隐蔽",
+  "Rites of Veterancy": "老兵仪式",
+  "Walker Fortitude": "行者坚韧",
+  "Pallas Grav-Attack": "帕拉斯反重力攻击艇",
+  "Swift Vigil": "迅捷守望",
+  "Armed Drop Pods": "武装空降舱",
+  "Blessed Hull Plating I": "受祝车体装甲 I",
+  "Blessed Hull Plating II": "受祝车体装甲 II",
+  "Rites of the Ten Thousand": "万夫团仪式",
+  "Fire on the Advance": "行进间射击",
+  "Warding Fields": "守护力场",
+  "Reinforced Wargear": "强化战甲",
+  "Carapace Armour II": "甲壳护甲 II",
+  "Blessed Sarcophagus I": "受祝石棺 I",
+  "Blessed Sarcophagus II": "受祝石棺 II",
+  "Contemptor-Achillus Dreadnought": "蔑视者-阿喀琉斯无畏机甲",
+  "Generator Output I": "发电机产能 I",
+  "Generator Output II": "发电机产能 II",
+  "Generator Output III": "发电机产能 III",
+  "Expanded Reserves": "扩充预备军",
+  "Vigilators": "警戒修女",
+  "Venatari Custodians": "维纳塔里禁军",
+  "Archivum": "档案馆",
+  "Plasma Generator": "等离子发电机",
+  "Captain-General's Command": "禁军统领号令",
+  "Swift Capture": "迅捷占领",
+  "Swift Capture II": "迅捷占领 II",
+  "Plasma Conduits I": "等离子导管 I",
+  "Plasma Conduits II": "等离子导管 II",
+  "Plasma Conduits III": "等离子导管 III",
+  "Rapid Reserves": "快速预备军",
+  "Coronus Grav-Carrier": "科罗努斯反重力运输艇",
+  "Listening Post": "监听哨",
+  "Custodian Guard": "禁军卫士",
+  "Teleportarium": "传送间",
+  "Captain-General's Presence": "禁军统领威仪",
+  "Custodian Guard (Sentinel Blades)": "禁军卫士(哨兵剑)",
+  "Sagittarum Guard": "射手禁军",
+  "Allarus Custodians": "阿拉鲁斯禁军",
+  "Hall of Guardians": "守护者大厅",
+  "Forge of the Ten Thousand": "万夫团锻炉",
+  "Hall of Armouries": "军备大厅",
+  "Sentinel Turret": "哨兵炮台",
+  "Auric Bunker": "金色碉堡",
+  "Unbending Will": "不屈意志",
+  "Prosecutors": "检诉修女",
+  "Custodian Guard (Pyrithite Spears)": "禁军卫士(炎晶长矛)",
+  "Vertus Praetors": "维图斯禁卫",
+  "Telemon Heavy Dreadnought": "泰勒蒙重型无畏机甲",
+  "Power Node": "电力节点",
+  "Sentinel Commanders": "哨兵指挥官",
+  "Custodian Wardens": "禁军典狱官",
+  "Orbital Drop Pod": "轨道空降舱",
+  "Golden Bastion": "黄金堡垒",
+  "Shield Host": "盾卫军",
+  "Aquilan Shield": "天鹰之盾",
+  "Dread Host": "恐惧军",
+  "Emissaries Imperatus": "帝皇特使",
+  "Shadowkeepers": "守影者",
+  "Sisters of Silence": "寂静修女",
+  "Solar Watch": "太阳守望",
+  "Custodian Sentinel": "禁军哨兵",
+  "Custodian Warden": "禁军典狱官",
+  "Sagittarum": "射手禁军",
+  "Venatari": "维纳塔里禁军",
+  "Allarus": "阿拉鲁斯禁军",
+  "Praetor": "维图斯禁卫",
+  "Prosecutor": "检诉修女",
+  "Vigilator": "警戒修女",
+  "Achillus": "蔑视者-阿喀琉斯无畏机甲",
+  "Telemon": "泰勒蒙重型无畏机甲",
+  "Pallas": "帕拉斯反重力攻击艇",
+  "Caladius": "卡拉迪乌斯反重力坦克",
+  "Coronus": "科罗努斯反重力运输艇",
+  "Trajann": "图拉真",
+  "Shield Captain": "盾卫连长",
+  "Allarus Captain": "阿拉鲁斯连长",
+  "Dawneagle Captain": "晨鹰连长",
+  "Knight Centura": "骑士百夫长",
+  "Headquarters": "总部",
+  "Barracks": "兵营",
+  "Machine Shrine": "机械神龛",
+  "Hall": "大厅",
+  "Librarium": "智库馆",
+  "Teleporter": "传送器",
+  "Generator": "发电机",
+  "Powernode": "电力节点",
+  "Turret": "炮台",
+  "Bunker": "碉堡",
+  "Guard Pyrithite": "禁军卫士(炎晶)",
+  "Guard Vexilla": "禁军卫士(军旗)",
+  "Sentinel Leader": "哨兵领队",
+  "Warden Leader": "典狱官领队",
+  "Sagittarum Leader": "射手禁军领队",
+  "Venatari Leader": "维纳塔里领队",
+  "Allarus Leader": "阿拉鲁斯领队",
+  "Prosecutor Leader": "检诉修女领队",
+  "Vigilator Leader": "警戒修女领队",
+  "Guard Leader Pyrithite": "禁军卫士领队(炎晶)",
+  "Allarus Pyrithite": "阿拉鲁斯禁军(炎晶)",
+  "Allarus Captain Spear": "阿拉鲁斯连长(长矛)",
+  "Telemon Fist": "泰勒蒙重型无畏机甲(铁拳)"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "655929dd",
+   "轨道空降舱"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "409ce9ba",
+   "黄金堡垒"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "监听哨 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "3589b943",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>装备双联拉斯特鲁姆爆矢炮</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "监听哨 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "5ca24ab7",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>装备双联激光炮</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "监听哨 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "3103cbd8",
+   "守护者大厅"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "3103cbd8",
+   "守护者大厅"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "be876e95",
+   "万夫团锻炉"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "be876e95",
+   "万夫团锻炉"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "18006d35",
+   "军备大厅"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "18006d35",
+   "军备大厅"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "9babf0ee",
+   "传送间"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "c0415d3c",
+   "档案馆"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "55b643f7",
+   "金色碉堡"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "55b643f7",
+   "金色碉堡"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "03393b37",
+   "哨兵炮台"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "03393b37",
+   "哨兵炮台"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "3f171662",
+   "需要已升级的建筑：军备大厅"
+  ],
+  "rec_spm_build_production1": [
+   "180b1ecc",
+   "建造守护者大厅"
+  ],
+  "rec_spm_build_production2": [
+   "1907e706",
+   "建造万夫团锻炉"
+  ],
+  "rec_spm_build_production3": [
+   "0e1656e6",
+   "建造军备大厅"
+  ],
+  "rec_spm_build_production3_plain": [
+   "e5a7302b",
+   "建造以生产大军精英"
+  ],
+  "rec_spm_build_redeployment": [
+   "b1382e61",
+   "建造传送间"
+  ],
+  "rec_spm_build_researchcenter": [
+   "4218dbb4",
+   "建造档案馆"
+  ],
+  "rec_spm_research_production1_s1": [
+   "504bbb9c",
+   "可进行研究：守护者大厅"
+  ],
+  "rec_spm_research_production1_s2": [
+   "504bbb9c",
+   "可进行研究：守护者大厅"
+  ],
+  "rec_spm_research_production2_s1": [
+   "b9589e04",
+   "可进行研究：万夫团锻炉"
+  ],
+  "rec_spm_research_production2_s2": [
+   "b9589e04",
+   "可进行研究：万夫团锻炉"
+  ],
+  "rec_spm_research_production3_s1": [
+   "c6c88229",
+   "可进行研究：军备大厅"
+  ],
+  "rec_spm_research_production3_s2": [
+   "c6c88229",
+   "可进行研究：军备大厅"
+  ],
+  "rec_spm_research_researchcenter": [
+   "12c84945",
+   "可进行研究：档案馆"
+  ],
+  "rec_spm_upgrade_production1": [
+   "dc84436b",
+   "可升级：守护者大厅"
+  ],
+  "rec_spm_upgrade_production2": [
+   "7d3c9500",
+   "可升级：万夫团锻炉"
+  ],
+  "rec_spm_upgrade_production3": [
+   "c24b752c",
+   "可升级：军备大厅"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "5ce51971",
+   "提升军备大厅单位造成的伤害。"
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "3e52e152",
+   "提升维图斯禁卫造成的近战伤害。"
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "696d65b1",
+   "大幅缩短阿拉鲁斯禁军的生产时间与预备军生产时间。"
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "32e0f713",
+   "提升军备大厅单位的经验值获得量。"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "feecf762",
+   "缩短守护者大厅单位的生产时间。"
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ed86ade7",
+   "提升传送间的最大储备量。"
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "b6e97843",
+   "缩短预备军与传送间单位的部署时间。\n\n移除黄金堡垒范围外建筑的额外部署时间。"
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "95980ddf",
+   "提升下列单位的护甲：\n• <indent=3%>检诉修女</indent>\n• <indent=3%>禁军卫士</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "dd201a41",
+   "提升下列单位的无敌豁免效果：\n• <indent=3%>蔑视者-阿喀琉斯无畏机甲</indent>\n• <indent=3%>帕拉斯反重力攻击艇与卡拉迪乌斯反重力坦克</indent>\n• <indent=3%>科罗努斯反重力运输艇</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e7eb268d",
+   "提升下列单位的最大生命值：\n• <indent=3%>检诉修女</indent>\n• <indent=3%>射手禁军</indent>\n• <indent=3%>泰勒蒙重型无畏机甲</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "增加监听哨与载具的最大生命值。"
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "d7ea4a97",
+   "守护者大厅与军备大厅生产的所有单位初始老兵等级为 1。\n\n不适用于：\n• <indent=3%>蔑视者-阿喀琉斯无畏机甲</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "63a4f0e8",
+   "万夫团锻炉生产的所有单位初始老兵等级为 1。"
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "91435a12",
+   "提升下列单位的最大生命值：\n• <indent=3%>泰勒蒙重型无畏机甲</indent>\n• <indent=3%>蔑视者-阿喀琉斯无畏机甲</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "ac63f339",
+   "维纳塔里飞行背具"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "灼热射击"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "灼热射击"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "0210cb63",
+   "斩杀一击"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "035d8fb7",
+   "锥刺发射器"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "等离子过充"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "21fb6516",
+   "提升警戒获得量。"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "255ba9b7",
+   "检诉修女通讯网络"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "灼热射击"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "035d8fb7",
+   "锥刺发射器"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "0d500f79",
+   "提升所有禁军单位造成的伤害，并降低其受到的伤害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "729e8b5f",
+   "提升警戒获得量和所有单位造成的所有伤害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "f78991b3",
+   "炎晶冲击"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "f78991b3",
+   "炎晶冲击"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "421916dd",
+   "处决射击"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "035d8fb7",
+   "锥刺发射器"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "等离子过充"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "e78d18c6",
+   "一架猎户座炮艇轰炸目标位置，对范围内的一切事物造成伤害。"
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "e597176c",
+   "将阿拉鲁斯禁军部署至目标位置。"
+  ],
+  "tooltip_vet_spm_content": [
+   "888db7a0",
+   "单位可从战斗中获得经验值。达到特定经验值门槛即可提升老兵等级。\n\n每个老兵等级都会提升单位的最大生命值。\n\n每个老兵等级还会提升禁军单位造成的伤害。"
+  ],
+  "tooltip_vet_spm_title": [
+   "659464ad",
+   "禁军老兵等级"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "83277b1a",
+   "警戒修女"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "83277b1a",
+   "警戒修女"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "093c5899",
+   "禁军卫士(哨兵剑)"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "5f0cafcf",
+   "晨鹰喷气摩托盾卫连长"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "44413723",
+   "骑士百夫长"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "1eafe67e",
+   "蔑视者-阿喀琉斯无畏机甲"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "1eafe67e",
+   "蔑视者-阿喀琉斯无畏机甲"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "655929dd",
+   "轨道空降舱"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "12de3e7a",
+   "射手禁军"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "12de3e7a",
+   "射手禁军"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "a14c72bc",
+   "禁军典狱官"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "677269e6",
+   "帕拉斯反重力攻击艇"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "10cd8130",
+   "卡拉迪乌斯反重力坦克"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "f7dc6a69",
+   "检诉修女"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "ce7d0fcb",
+   "禁军卫士"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "ce7d0fcb",
+   "禁军卫士"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "985acd4d",
+   "泰勒蒙重型无畏机甲"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "985acd4d",
+   "泰勒蒙重型无畏机甲"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "8647b624",
+   "维图斯禁卫"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "1215076e",
+   "盾卫连长"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "a0b879d4",
+   "科罗努斯反重力运输艇"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "a0b879d4",
+   "科罗努斯反重力运输艇"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "950c1cb4",
+   "阿拉鲁斯盾卫连长"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "950c1cb4",
+   "阿拉鲁斯盾卫连长"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "950c1cb4",
+   "阿拉鲁斯盾卫连长"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "acc7d04c",
+   "阿拉鲁斯禁军"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果佳</indent>\n\n获得能力：\n• <indent=3%><b>灼热射击</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "640773ba",
+   "• <indent=3%>升级单位装备</indent>\n• <indent=3%>提升最大生命值</indent>\n\n获得能力：\n• <indent=3%><b>维纳塔里飞行背具</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果佳</indent>\n\n获得能力：\n• <indent=3%><b>灼热射击</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "0210cb63",
+   "斩杀一击"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "3647c9e8",
+   "将<b>斩杀一击</b>能力升级为<b>斩杀一击：横扫</b>。扩大效果范围。"
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "锥刺发射器"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "e733e27a",
+   "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>无视掩体和驻防地</indent>\n\n获得能力：\n• <indent=3%><b>锥刺发射器</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>对重装甲单位效果佳</indent>\n• <indent=3%>对载具效果佳</indent>\n\n获得能力：\n• <indent=3%><b>等离子过充</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "21fb6516",
+   "提升警戒获得量。"
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "255ba9b7",
+   "检诉修女通讯网络"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果佳</indent>\n\n获得能力：\n• <indent=3%><b>灼热射击</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "锥刺发射器"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "监听哨 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "监听哨 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "监听哨 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "729e8b5f",
+   "提升警戒获得量和所有单位造成的所有伤害。"
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "fb1008f7",
+   "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>射程长</indent>\n\n获得能力：\n• <indent=3%><b>处决射击</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "3c52b3f1",
+   "• <indent=3%>对载具效果佳</indent>\n• <indent=3%>提升移动速度</indent>\n\n获得能力：\n• <indent=3%><b>炎晶冲击</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "62e3862d",
+   "解锁射手禁军、泰勒蒙重型无畏机甲和额外研究。"
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "be2aa5a9",
+   "解锁帕拉斯反重力攻击艇、科罗努斯反重力运输艇和额外研究。"
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "8c275357",
+   "解锁阿拉鲁斯禁军、蔑视者-阿喀琉斯无畏机甲和额外研究。"
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "锥刺发射器"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>对装甲单位效果佳</indent>\n• <indent=3%>造成范围伤害</indent>\n\n获得能力：\n• <indent=3%><b>等离子过充</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "等离子过充"
+  ]
+ }
+}

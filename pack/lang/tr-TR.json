@@ -1,0 +1,805 @@
+{
+ "_comment": "Translation into tr-TR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Adeptus Custodes": "Adeptus Custodes",
+  "Trajann Valoris": "Trajann Valoris",
+  "Captain-General of the Ten Thousand, bearer of the Watcher's Axe.": "On Binler'in Başkomutanı, Gözcünün Baltası'nın taşıyıcısı.",
+  "Shield-Captain": "Kalkan Yüzbaşısı",
+  "Master of the stances, sent ahead of the host.": "Duruşların ustasıdır, ordunun önünden gönderilir.",
+  "Allarus Shield-Captain": "Allarus Kalkan Yüzbaşısı",
+  "Strikes from golden light in Allarus plate.": "Allarus zırhıyla altın ışığın içinden vurur.",
+  "Shield-Captain on Dawneagle Jetbike": "Dawneagle Motosikletli Kalkan Yüzbaşısı",
+  "Leads the charge from the saddle.": "Hücumu eyer üstünden yönetir.",
+  "Knight-Centura": "Şövalye Centura",
+  "Sister of Silence whose presence smothers the warp.": "Varlığı Warp'ı boğan bir Sessizlik Rahibesi.",
+  "Vigilance": "Teyakkuz",
+  "The Ten Thousand are strongest where they stand watch: ground held is ground sworn to the Emperor.": "On Binler, nöbet tuttukları yerde en güçlüdür: Elde tutulan toprak, İmparator'a adanmış topraktır.",
+  "Purging Heat": "Arındıran Hararet",
+  "Deals more damage and pierces armour better for a duration.": "Bir süreliğine daha fazla hasar verir ve zırhı daha iyi deler.",
+  "Short-Range Infantry": "Kısa Menzilli Piyade",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Kısa mesafede kullanışlıdır</indent>\n• <indent=3%>Mangaları topyekûn yakar</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>",
+  "Golden Vigil": "Altın Nöbet",
+  "Marked by the Emperor": "İmparator Tarafından Damgalanmış",
+  "Redeployment Time": "Yeniden Konuşlandırma Süresi",
+  "Storm Bolter Drop Pod": "Yel Bulonatarı İndirme Kapsülü",
+  "Captain-General": "Başkomutan",
+  "Null Grenades": "Sönümleyici El Bombaları",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>Hedef düşmana alan hasarı veren bir el bombası fırlatır</indent>\n• <indent=3%>Siperleri yadsır</indent>",
+  "Silent Advance": "Sessiz İlerleyiş",
+  "Moves much faster and deals more damage for a duration.": "Bir süreliğine çok daha hızlı hareket eder ve daha fazla hasar verir.",
+  "Praesidium Shields": "Praesidium Kalkanları",
+  "Custodes nearby take less damage. Several squads with it count once.": "Yakındaki Custodes birimleri daha az hasar alır. Bu kabiliyete sahip birden fazla manga bir kez sayılır.",
+  "Adrastus Salvo": "Adrastus Salvosu",
+  "Increases attack speed for a duration.": "Bir süreliğine saldırı hızını artırır.",
+  "Warden's Oath": "Bekçinin Yemini",
+  "Takes less damage for a duration.": "Bir süreliğine daha az hasar alır.",
+  "Teleport Strike": "Işınlanma Saldırısı",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "Gözden kaybolur ve menzildeki hedef konumda belirir. Bağlı Komutan geride kalır.",
+  "Run Them Down": "Peşlerini Bırakma",
+  "Deals more damage to retreating enemies.": "Geri çekilen düşmanlara daha fazla hasar verir.",
+  "Hit and Run": "Vur Kaç",
+  "Moves much faster and takes less damage for a duration.": "Bir süreliğine çok daha hızlı hareket eder ve daha az hasar alır.",
+  "Flare Shield": "Parıltı Kalkanı",
+  "Moment Shackle": "An Prangası",
+  "Enemies in range nearly stand still for a short time: they move and attack far slower.": "Menzildeki düşmanlar kısa süreliğine neredeyse donakalır: Çok daha yavaş hareket eder ve saldırırlar.",
+  "Custodes in range deal more damage for a duration. Several squads count once.": "Menzildeki Custodes birimleri bir süreliğine daha fazla hasar verir. Birden fazla manga bir kez sayılır.",
+  "Dreadspear Charge": "Dehşet Mızrağı Hücumu",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Hedef konuma hücum eder, çarptığı düşmanlara hasar verir ve onları yere serer.",
+  "Spiculus Launcher": "Spiculus Füzeatarı",
+  "Launch missiles at target enemy, dealing area damage.": "Hedef düşmana alan hasarı veren füzeler fırlatır.",
+  "Culling Stroke": "Biçen Darbe",
+  "Kills a member of target enemy unit. Deals damage to Commanders and machines instead.": "Hedef düşman biriminin bir üyesini öldürür. Komutanlara ve makinelere ise hasar verir.",
+  "Culling Stroke: Sweep": "Biçen Darbe: Savuruş",
+  "Strike all around the Commander, dealing area damage and knocking down enemies.": "Komutan'ın çevresine vurur, alan hasarı verir ve düşmanları yere serer.",
+  "Swaps the <b>Culling Stroke</b> ability for <b>Culling Stroke: Sweep</b>. Deals area damage and knocks down enemies.": "<b>Biçen Darbe</b> kabiliyetini <b>Biçen Darbe: Savuruş</b> ile değiştirir. Alan hasarı verir ve düşmanları yere serer.",
+  "Null Aegis": "Sönümleyici Saye",
+  "Enemies in range deal less damage for a duration.": "Menzildeki düşmanlar bir süreliğine daha az hasar verir.",
+  "Creeping Dread": "Sinsi Dehşet",
+  "Enemies in range take more damage for a duration.": "Menzildeki düşmanlar bir süreliğine daha fazla hasar alır.",
+  "Kaptaris Stance": "Kaptaris Duruşu",
+  "Units in range take less damage for a duration.": "Menzildeki birimler bir süreliğine daha az hasar alır.",
+  "Golden Onslaught": "Altın Akın",
+  "Charge towards target location, dealing damage to enemies hit.": "Hedef konuma hücum eder ve çarptığı düşmanlara hasar verir.",
+  "Wrath of the Ten Thousand": "On Binler'in Gazabı",
+  "Increases damage dealt by units in range for a duration.": "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır.",
+  "Dacatarai Stance": "Dacatarai Duruşu",
+  "Interceptor Charge": "Önleyici Hücumu",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "Hedef konuma hücum eder, çarptığı düşmanlara hasar verir ve onları yere serer. Önce birimden ayrılır.",
+  "Thoughtmark Signals": "Düşünce İşareti Sinyalleri",
+  "Power of the Machine Spirit": "Makine Ruhu'nun Gücü",
+  "• <indent=3%>Turns the unit into Venatari Custodians</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Venatari Harness</b></indent>": "• <indent=3%>Birimi Venatari Custodes birimine dönüştürür</indent>\n• <indent=3%>Maksimum canı artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Venatari Koşumu</b></indent>",
+  "Increases damage dealt by the Commander.": "Komutan'ın verdiği hasarı artırır.",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Las-Pulser: Overcharge</b></indent>": "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Lazatım Silahı: Aşırı Yükleme</b></indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Negates cover and garrisons</indent>\n\nGrants ability:\n• <indent=3%><b>Dreadspear Charge</b></indent>": "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Siperleri ve garnizonları yadsır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Dehşet Mızrağı Hücumu</b></indent>",
+  "• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>Düşmanları zayıflatır</indent>\n• <indent=3%>Yakın dövüşte son derece etkilidir</indent>\n• <indent=3%>Müttefik birimleri güçlendirir</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Protects units near him</indent>": "• <indent=3%>Yüksek hasar veren bir nişancıdır</indent>\n• <indent=3%>Uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Yakınındaki birimleri korur</indent>",
+  "Fire Support Infantry": "Ateş Destek Piyadesi",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>Çok uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Salvolar hâlinde ateş eder</indent>\n• <indent=3%>Hareket ederken ateşlenemez</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>Tüm mesafelerde kullanışlıdır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Hücuma geçebilir</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Tüm hedeflere karşı son derece etkilidir</indent>\n• <indent=3%>Kalkan kaldırabilir</indent>\n• <indent=3%>Çok yüksek dayanıklılığa sahiptir</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Strengthens units nearby</indent>": "• <indent=3%>Uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Yakındaki birimleri güçlendirir</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can throw grenades</indent>": "• <indent=3%>Uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Uzaktan görülemez</indent>\n• <indent=3%>El bombası fırlatabilir</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can become Venatari</indent>": "• <indent=3%>Yakın dövüşte kullanışlıdır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Venatari'ye dönüşebilir</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Yakın dövüşte son derece etkilidir</indent>\n• <indent=3%>Tüm hedeflere karşı etkilidir</indent>\n• <indent=3%>Yakındaki birimleri kalkanla korur</indent>",
+  "Jetbike Cavalry": "Jet Motosikletli Süvari",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>": "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Hareket becerisi çok yüksektir</indent>\n• <indent=3%>Kaçan birimleri avlar</indent>",
+  "Swift Allarus Muster": "Süratli Allarus İçtiması",
+  "Las-Pulser: Overcharge": "Lazatım Silahı: Aşırı Yükleme",
+  "Master Strategist": "Usta Stratejist",
+  "Searing Shot": "Kavuran Atış",
+  "Captain's Shield Host": "Yüzbaşının Kalkan Ordusu",
+  "Plasma Overcharge": "Plazma Aşırı Yüklemesi",
+  "Skyfire Missile Pod": "Gök Ateşi Füze Kapsülü",
+  "Vigil: Null Ward": "Nöbet: Sönümleyici Tılsım",
+  "Conclave: Unyielding": "Kurul: Boyun Eğmez",
+  "Allarus Conclave": "Allarus Kurulu",
+  "Null Charge": "Sönümleyici Patlayıcı",
+  "Executioner Shot": "Cellat Atışı",
+  "Balistus Launcher": "Balistus Bomba Atarı",
+  "Vigilator Superior: Blade and Plasma Pistol": "Üst Vigilatör: Kılıç ve Plazma Tabancası",
+  "Sentinel Commander: Falchion and Plasma Pistol": "Nöbet Komutanı: Pala ve Plazma Tabancası",
+  "Leader: Adrastus Carbine": "Lider: Adrastus Karabinası",
+  "Improved Executioner Shot": "Geliştirilmiş Cellat Atışı",
+  "Pyrithite Blast": "Piritit Patlaması",
+  "Sentinel Commander: Sentinel Blade": "Nöbet Komutanı: Nöbetçi Kılıcı",
+  "Refuse to Fall": "Düşmeyi Reddet",
+  "Executioner Greatblade": "Cellat Büyük Kılıcı",
+  "Vigil: Witch Hunt": "Nöbet: Cadı Avı",
+  "Blinding Speed": "Göz Kamaştıran Hız",
+  "Dawneagle Escort": "Dawneagle Refakati",
+  "Marksman Spear Bolters": "Nişancı Mızrak Bulonatarları",
+  "Master-crafted Castellan Axe": "Usta İşi Kale Baltası",
+  "Emergency Teleport Reserve": "Acil Işınlanma İhtiyatı",
+  "Centura's Vigil": "Centura'nın Nöbeti",
+  "Vigil Medicae": "Nöbet Sıhhiyesi",
+  "Sentinel Commander: Castellan Axe": "Nöbet Komutanı: Kale Baltası",
+  "Interceptor Lance": "Önleyici Mızrağı",
+  "Pyrithite Castellan Axe": "Piritit Kale Baltası",
+  "Auramite Plate": "Auramit Zırh",
+  "Adrathic Castellan Axe": "Adratik Kale Baltası",
+  "Unwavering Sentinel": "Sarsılmaz Nöbetçi",
+  "Arcane Genetic Alchemy": "Gizemli Genetik Simya",
+  "Vigilator Superior: Tempered Greatblade": "Üst Vigilatör: Temperlenmiş Büyük Kılıç",
+  "Sentinel Commander: Tempered Lance": "Nöbet Komutanı: Temperlenmiş Mızrak",
+  "Sentinel Commander: Sentinel Blade and Plasma Pistol": "Nöbet Komutanı: Nöbetçi Kılıcı ve Plazma Tabancası",
+  "Guardian Spear": "Muhafız Mızrağı",
+  "Blessed Promethium": "Kutsanmış Prometyum",
+  "Emperor's Judgement": "İmparator'un Hükmü",
+  "Vigilator Superior: Burning Greatblade": "Üst Vigilatör: Yanan Büyük Kılıç",
+  "Sentinel Commander: Burning Lance": "Nöbet Komutanı: Yanan Mızrak",
+  "Swift Charge": "Süratli Hücum",
+  "Lastrum Storm Bolter": "Lastrum Yel Bulonatarı",
+  "Corvae Las-Pulser": "Corvae Lazatım Silahı",
+  "Rapid-fire Spear Bolters": "Seri Atışlı Mızrak Bulonatarları",
+  "Twin Arachnus Blaze Cannons": "İkiz Arachnus Alaz Topu",
+  "Rites of Warding": "Koruma Ritüelleri",
+  "Rites of Wrath": "Gazap Ritüelleri",
+  "Castellan Axe": "Kale Baltası",
+  "Master of Ka'tah": "Ka'tah Ustası",
+  "Golden Bulwark": "Altın Siper",
+  "Rendax Stance": "Rendax Duruşu",
+  "Vigilator Superior: Hammer and Bolt Pistol": "Üst Vigilatör: Çekiç ve Bulon Tabancası",
+  "Vigilator Superior: Power Blade and Bolt Pistol": "Üst Vigilatör: Güç Kılıcı ve Bulon Tabancası",
+  "Sentinel Commander: Castellan Axe and Spear Bolter": "Nöbet Komutanı: Kale Baltası ve Mızrak Bulonatarı",
+  "Sentinel Commander: Sentinel Blade and Spear Bolter": "Nöbet Komutanı: Nöbetçi Kılıcı ve Mızrak Bulonatarı",
+  "Twin Lascannon Mount": "İkiz Laztop Montajı",
+  "Warded Plate": "Tılsımlı Zırh",
+  "Conclave: Oathbound": "Kurul: Yeminli",
+  "Venatari Harness": "Venatari Koşumu",
+  "Swift Execution": "Süratli İnfaz",
+  "Pyrithite Spears": "Piritit Mızraklar",
+  "Sentinel Commander: Pyrithite Spear": "Nöbet Komutanı: Piritit Mızrak",
+  "Particle Lance": "Parçacık Mızrağı",
+  "Listening Post Reinforcement": "Dinleme Karakolu Takviyesi",
+  "Heavy Plasma Cannon": "Ağır Plazma Topu",
+  "Heavy Flamer Mount": "Ağır Alevsaçan Montajı",
+  "Fortified Emplacements I": "Tahkim Edilmiş Mevziler I",
+  "Fortified Emplacements II": "Tahkim Edilmiş Mevziler II",
+  "Hardened Listening Posts I": "Sağlamlaştırılmış Dinleme Karakolları I",
+  "Hardened Listening Posts II": "Sağlamlaştırılmış Dinleme Karakolları II",
+  "Hardened Listening Posts III": "Sağlamlaştırılmış Dinleme Karakolları III",
+  "Veteran Crews": "Kıdemli Mürettebat",
+  "Sagittarum Guard Reinforcements": "Sagittarum Muhafızı Takviyeleri",
+  "Allarus from Terra": "Terra'dan Gelen Allarus",
+  "Call the Venatari": "Venatari'yi Çağır",
+  "Culling Stroke: Stunning": "Biçen Darbe: Sersemletici",
+  "Heavy Pyrithite Spears": "Ağır Piritit Mızraklar",
+  "Auxiliary Grenade Launcher": "Tali Bomba Atar",
+  "Listening Post Upgrade I": "Dinleme Karakolu Geliştirmesi I",
+  "Listening Post Upgrade II": "Dinleme Karakolu Geliştirmesi II",
+  "Reinforced Bastions": "Güçlendirilmiş Burçlar",
+  "Blessed Armour I": "Kutsanmış Zırh I",
+  "Blessed Armour II": "Kutsanmış Zırh II",
+  "Blessed Armour III": "Kutsanmış Zırh III",
+  "Honed Interceptor Lances": "Bilenmiş Önleyici Mızrakları",
+  "Word of the Emperor": "İmparator'un Sözü",
+  "Shrouding": "Örtme",
+  "Consecrated Armaments": "Takdis Edilmiş Silahlar",
+  "Consecrated Armaments II": "Takdis Edilmiş Silahlar II",
+  "Consecrated Armaments III": "Takdis Edilmiş Silahlar III",
+  "Trials of the Blood Games": "Kan Oyunları Sınavları",
+  "Strike Force Armour": "Vurucu Kuvvet Zırhı",
+  "Rapid Muster": "Seri İçtima",
+  "Golden Example": "Altın Örnek",
+  "Orbital Bombardment": "Yörünge Bombardımanı",
+  "Auspex Scan": "Uzgören Taraması",
+  "Vertus Praetors Reinforcements": "Vertus Pretoru Takviyeleri",
+  "Hall of Guardians Upgrade": "Muhafızlar Salonu Geliştirmesi",
+  "Forge of the Ten Thousand Upgrade": "On Binler'in Demirhanesi Geliştirmesi",
+  "Hall of Armouries Upgrade": "Cephanelikler Salonu Geliştirmesi",
+  "Pyrithite Spear": "Piritit Mızrak",
+  "Expanded Teleportarium": "Genişletilmiş Işınlanma Odası",
+  "Orion Gunship Strike": "Orion Hücum Gemisi Saldırısı",
+  "Eyes of the Emperor": "İmparator'un Gözleri",
+  "Adrastus Disintegrators": "Adrastus Parçalayıcıları",
+  "Teleport Reserve": "Işınlanma İhtiyatı",
+  "Caladius Grav-Tank": "Caladius Grav Tankı",
+  "Medicae Kit": "Sıhhiye Çantası",
+  "Twin Plasma Projector": "İkiz Plazma Püskürtücü",
+  "Reinforced Drop Pods": "Güçlendirilmiş İndirme Kapsülleri",
+  "Improved Concealment": "Geliştirilmiş Gizlenme",
+  "Rites of Veterancy": "Kıdem Ritüelleri",
+  "Walker Fortitude": "Yürüyücü Metaneti",
+  "Pallas Grav-Attack": "Pallas Grav Saldırı Aracı",
+  "Swift Vigil": "Süratli Nöbet",
+  "Armed Drop Pods": "Silahlı İndirme Kapsülleri",
+  "Blessed Hull Plating I": "Kutsanmış Gövde Kaplaması I",
+  "Blessed Hull Plating II": "Kutsanmış Gövde Kaplaması II",
+  "Rites of the Ten Thousand": "On Binler'in Ritüelleri",
+  "Fire on the Advance": "İlerlerken Ateş",
+  "Warding Fields": "Koruma Alanları",
+  "Reinforced Wargear": "Güçlendirilmiş Savaş Giysisi",
+  "Carapace Armour II": "Kabuk Zırh II",
+  "Blessed Sarcophagus I": "Kutsanmış Lahit I",
+  "Blessed Sarcophagus II": "Kutsanmış Lahit II",
+  "Contemptor-Achillus Dreadnought": "Contemptor-Achillus Dretnotu",
+  "Generator Output I": "Jeneratör Verimi I",
+  "Generator Output II": "Jeneratör Verimi II",
+  "Generator Output III": "Jeneratör Verimi III",
+  "Expanded Reserves": "Genişletilmiş İhtiyat Kuvvetleri",
+  "Vigilators": "Vigilatörler",
+  "Venatari Custodians": "Venatari Custodes",
+  "Archivum": "Arşiv",
+  "Plasma Generator": "Plazma Jeneratörü",
+  "Captain-General's Command": "Başkomutan'ın Emri",
+  "Swift Capture": "Süratli Ele Geçirme",
+  "Swift Capture II": "Süratli Ele Geçirme II",
+  "Plasma Conduits I": "Plazma Kanalları I",
+  "Plasma Conduits II": "Plazma Kanalları II",
+  "Plasma Conduits III": "Plazma Kanalları III",
+  "Rapid Reserves": "Seri İhtiyat Kuvvetleri",
+  "Coronus Grav-Carrier": "Coronus Grav Nakliye Aracı",
+  "Listening Post": "Dinleme Karakolu",
+  "Custodian Guard": "Custodes Muhafızları",
+  "Teleportarium": "Işınlanma Odası",
+  "Captain-General's Presence": "Başkomutan'ın Varlığı",
+  "Custodian Guard (Sentinel Blades)": "Custodes Muhafızları (Nöbetçi Kılıçları)",
+  "Sagittarum Guard": "Sagittarum Muhafızları",
+  "Allarus Custodians": "Allarus Custodes",
+  "Hall of Guardians": "Muhafızlar Salonu",
+  "Forge of the Ten Thousand": "On Binler'in Demirhanesi",
+  "Hall of Armouries": "Cephanelikler Salonu",
+  "Sentinel Turret": "Nöbetçi Tareti",
+  "Auric Bunker": "Altın Sığınak",
+  "Unbending Will": "Bükülmez İrade",
+  "Prosecutors": "Prosekütörler",
+  "Custodian Guard (Pyrithite Spears)": "Custodes Muhafızları (Piritit Mızraklar)",
+  "Vertus Praetors": "Vertus Pretorları",
+  "Telemon Heavy Dreadnought": "Telemon Ağır Dretnotu",
+  "Power Node": "Güç Nodu",
+  "Sentinel Commanders": "Nöbet Komutanları",
+  "Custodian Wardens": "Custodes Bekçileri",
+  "Orbital Drop Pod": "Yörünge İndirme Kapsülü",
+  "Golden Bastion": "Altın Burç",
+  "Shield Host": "Kalkan Ordusu",
+  "Aquilan Shield": "Aquila Kalkanı",
+  "Dread Host": "Dehşet Ordusu",
+  "Emissaries Imperatus": "Emissaries Imperatus",
+  "Shadowkeepers": "Gölge Bekçileri",
+  "Sisters of Silence": "Sessizlik Rahibeleri",
+  "Solar Watch": "Güneş Nöbeti",
+  "Custodian Sentinel": "Custodes Nöbetçisi",
+  "Custodian Warden": "Custodes Bekçisi",
+  "Sagittarum": "Sagittarum",
+  "Venatari": "Venatari",
+  "Allarus": "Allarus",
+  "Praetor": "Pretor",
+  "Prosecutor": "Prosekütör",
+  "Vigilator": "Vigilatör",
+  "Achillus": "Achillus",
+  "Telemon": "Telemon",
+  "Pallas": "Pallas",
+  "Caladius": "Caladius",
+  "Coronus": "Coronus",
+  "Trajann": "Trajann",
+  "Shield Captain": "Kalkan Yüzbaşısı",
+  "Allarus Captain": "Allarus Yüzbaşısı",
+  "Dawneagle Captain": "Dawneagle Yüzbaşısı",
+  "Knight Centura": "Şövalye Centura",
+  "Headquarters": "Karargâh",
+  "Barracks": "Kışla",
+  "Machine Shrine": "Makine Mabedi",
+  "Hall": "Salon",
+  "Librarium": "Kütüphane",
+  "Teleporter": "Işınlayıcı",
+  "Generator": "Jeneratör",
+  "Powernode": "Güç Nodu",
+  "Turret": "Taret",
+  "Bunker": "Sığınak",
+  "Guard Pyrithite": "Piritit Mızraklı Muhafız",
+  "Guard Vexilla": "Vexillalı Muhafız",
+  "Sentinel Leader": "Nöbetçi Lideri",
+  "Warden Leader": "Bekçi Lideri",
+  "Sagittarum Leader": "Sagittarum Lideri",
+  "Venatari Leader": "Venatari Lideri",
+  "Allarus Leader": "Allarus Lideri",
+  "Prosecutor Leader": "Prosekütör Lideri",
+  "Vigilator Leader": "Vigilatör Lideri",
+  "Guard Leader Pyrithite": "Piritit Mızraklı Muhafız Lideri",
+  "Allarus Pyrithite": "Piritit Mızraklı Allarus",
+  "Allarus Captain Spear": "Mızraklı Allarus Yüzbaşısı",
+  "Telemon Fist": "Yumruklu Telemon"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "655929dd",
+   "Yörünge İndirme Kapsülü"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "409ce9ba",
+   "Altın Burç"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Dinleme Karakolu I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "3589b943",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>İkiz Lastrum Bulon Topu kullanır</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Dinleme Karakolu II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "5ca24ab7",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>İkiz Laztop kullanır</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Dinleme Karakolu III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "3103cbd8",
+   "Muhafızlar Salonu"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "3103cbd8",
+   "Muhafızlar Salonu"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "be876e95",
+   "On Binler'in Demirhanesi"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "be876e95",
+   "On Binler'in Demirhanesi"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "18006d35",
+   "Cephanelikler Salonu"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "18006d35",
+   "Cephanelikler Salonu"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "9babf0ee",
+   "Işınlanma Odası"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "c0415d3c",
+   "Arşiv"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "55b643f7",
+   "Altın Sığınak"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "55b643f7",
+   "Altın Sığınak"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "03393b37",
+   "Nöbetçi Tareti"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "03393b37",
+   "Nöbetçi Tareti"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "3f171662",
+   "Geliştirilmiş yapı gerektirir: Cephanelikler Salonu"
+  ],
+  "rec_spm_build_production1": [
+   "180b1ecc",
+   "Muhafızlar Salonu İnşa Et"
+  ],
+  "rec_spm_build_production2": [
+   "1907e706",
+   "On Binler'in Demirhanesi'ni İnşa Et"
+  ],
+  "rec_spm_build_production3": [
+   "0e1656e6",
+   "Cephanelikler Salonu İnşa Et"
+  ],
+  "rec_spm_build_production3_plain": [
+   "e5a7302b",
+   "Ordunun seçkinlerini üretmek için inşa et"
+  ],
+  "rec_spm_build_redeployment": [
+   "b1382e61",
+   "Işınlanma Odası İnşa Et"
+  ],
+  "rec_spm_build_researchcenter": [
+   "4218dbb4",
+   "Arşiv İnşa Et"
+  ],
+  "rec_spm_research_production1_s1": [
+   "504bbb9c",
+   "Araştırma Mevcut: Muhafızlar Salonu"
+  ],
+  "rec_spm_research_production1_s2": [
+   "504bbb9c",
+   "Araştırma Mevcut: Muhafızlar Salonu"
+  ],
+  "rec_spm_research_production2_s1": [
+   "b9589e04",
+   "Araştırma Mevcut: On Binler'in Demirhanesi"
+  ],
+  "rec_spm_research_production2_s2": [
+   "b9589e04",
+   "Araştırma Mevcut: On Binler'in Demirhanesi"
+  ],
+  "rec_spm_research_production3_s1": [
+   "c6c88229",
+   "Araştırma Mevcut: Cephanelikler Salonu"
+  ],
+  "rec_spm_research_production3_s2": [
+   "c6c88229",
+   "Araştırma Mevcut: Cephanelikler Salonu"
+  ],
+  "rec_spm_research_researchcenter": [
+   "12c84945",
+   "Araştırma Mevcut: Arşiv"
+  ],
+  "rec_spm_upgrade_production1": [
+   "dc84436b",
+   "Geliştirme Mevcut: Muhafızlar Salonu"
+  ],
+  "rec_spm_upgrade_production2": [
+   "7d3c9500",
+   "Geliştirme Mevcut: On Binler'in Demirhanesi"
+  ],
+  "rec_spm_upgrade_production3": [
+   "c24b752c",
+   "Geliştirme Mevcut: Cephanelikler Salonu"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "5ce51971",
+   "Cephanelikler Salonlarında üretilen birimlerin verdiği hasarı artırır."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "3e52e152",
+   "Vertus Pretorlarının verdiği yakın dövüş hasarını artırır."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "696d65b1",
+   "Allarus Custodes biriminin üretim süresini ve İhtiyat Kuvvetleri üretim süresini önemli ölçüde kısaltır."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "32e0f713",
+   "Cephanelikler Salonlarında üretilen birimlerin tecrübe kazancını artırır."
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "feecf762",
+   "Muhafızlar Salonunda üretilen birimlerin üretim süresini kısaltır."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ed86ade7",
+   "Işınlanma Odalarının maksimum kapasitesini artırır."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "b6e97843",
+   "İhtiyat Kuvvetleri'nden ve Işınlanma Odasından gelen birimlerin konuşlandırma süresini kısaltır.\n\nAltın Burç menzili dışındaki yapıların ek konuşlandırma süresini kaldırır."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "95980ddf",
+   "Şu birimlerin zırhını artırır:\n• <indent=3%>Prosekütörler</indent>\n• <indent=3%>Custodes Muhafızları</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "dd201a41",
+   "Şu birimlerin Korunmasız Kurtarışını artırır:\n• <indent=3%>Contemptor-Achillus Dretnotu</indent>\n• <indent=3%>Pallas ve Caladius</indent>\n• <indent=3%>Coronus Grav Nakliye Aracı</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e7eb268d",
+   "Şu birimlerin maksimum canını artırır:\n• <indent=3%>Prosekütörler</indent>\n• <indent=3%>Sagittarum Muhafızları</indent>\n• <indent=3%>Telemon Ağır Dretnotu</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Dinleme Karakollarının ve araçların maksimum canını artırır."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "d7ea4a97",
+   "Muhafızlar Salonunda ve Cephanelikler Salonlarında üretilen tüm birimler 1. seviye Kıdemle başlar.\n\nAşağıdakiler için geçersizdir:\n• <indent=3%>Contemptor-Achillus Dretnotu</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "63a4f0e8",
+   "On Binler'in Demirhanelerinde üretilen tüm birimler 1. seviye Kıdemle başlar."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "91435a12",
+   "Şu birimlerin maksimum canını artırır:\n• <indent=3%>Telemon Ağır Dretnotu</indent>\n• <indent=3%>Contemptor-Achillus Dretnotu</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "ac63f339",
+   "Venatari Koşumu"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Kavuran Atış"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "Kavuran Atış"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "0210cb63",
+   "Biçen Darbe"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "035d8fb7",
+   "Spiculus Füzeatarı"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "Plazma Aşırı Yüklemesi"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "21fb6516",
+   "Teyakkuz kazancını artırır."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "255ba9b7",
+   "Prosekütör İletişim Ağı"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Kavuran Atış"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "035d8fb7",
+   "Spiculus Füzeatarı"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "0d500f79",
+   "Tüm Custodes birimlerinin verdiği hasarı artırır ve aldığı hasarı azaltır."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "729e8b5f",
+   "Teyakkuz kazancını ve tüm birimlerin verdiği tüm hasarı artırır."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "f78991b3",
+   "Piritit Patlaması"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "f78991b3",
+   "Piritit Patlaması"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "421916dd",
+   "Cellat Atışı"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "035d8fb7",
+   "Spiculus Füzeatarı"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "Plazma Aşırı Yüklemesi"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "e78d18c6",
+   "Bir Orion Hücum Gemisi, hedef konumu bombalar ve menzildeki her şeye hasar verir."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "e597176c",
+   "Hedef konuma Allarus Custodes konuşlandır."
+  ],
+  "tooltip_vet_spm_content": [
+   "888db7a0",
+   "Birimler çatışmadan tecrübe kazanır. Belirli tecrübe eşiklerinde Kıdem elde edilir.\n\nHer Kıdem seviyesi, birimin maksimum canını artırır.\n\nCustodes birimlerinin verdiği hasar da her Kıdem seviyesiyle artar."
+  ],
+  "tooltip_vet_spm_title": [
+   "659464ad",
+   "Custodes Kıdemi"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "83277b1a",
+   "Vigilatörler"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "83277b1a",
+   "Vigilatörler"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "093c5899",
+   "Custodes Muhafızları (Nöbetçi Kılıçları)"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "5f0cafcf",
+   "Dawneagle Motosikletli Kalkan Yüzbaşısı"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "44413723",
+   "Şövalye Centura"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "1eafe67e",
+   "Contemptor-Achillus Dretnotu"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "1eafe67e",
+   "Contemptor-Achillus Dretnotu"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "655929dd",
+   "Yörünge İndirme Kapsülü"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "12de3e7a",
+   "Sagittarum Muhafızları"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "12de3e7a",
+   "Sagittarum Muhafızları"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "a14c72bc",
+   "Custodes Bekçileri"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "677269e6",
+   "Pallas Grav Saldırı Aracı"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "10cd8130",
+   "Caladius Grav Tankı"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "f7dc6a69",
+   "Prosekütörler"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "ce7d0fcb",
+   "Custodes Muhafızları"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "ce7d0fcb",
+   "Custodes Muhafızları"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "985acd4d",
+   "Telemon Ağır Dretnotu"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "985acd4d",
+   "Telemon Ağır Dretnotu"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "8647b624",
+   "Vertus Pretorları"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "1215076e",
+   "Kalkan Yüzbaşısı"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "a0b879d4",
+   "Coronus Grav Nakliye Aracı"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "a0b879d4",
+   "Coronus Grav Nakliye Aracı"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "950c1cb4",
+   "Allarus Kalkan Yüzbaşısı"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "950c1cb4",
+   "Allarus Kalkan Yüzbaşısı"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "950c1cb4",
+   "Allarus Kalkan Yüzbaşısı"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "acc7d04c",
+   "Allarus Custodes"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "640773ba",
+   "• <indent=3%>Birimin ekipmanını geliştirir</indent>\n• <indent=3%>Maksimum canı artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Venatari Koşumu</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "0210cb63",
+   "Biçen Darbe"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "3647c9e8",
+   "<b>Biçen Darbe</b> kabiliyetini <b>Biçen Darbe: Savuruş</b> olarak geliştirir. Etki alanını genişletir."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "Spiculus Füzeatarı"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "e733e27a",
+   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Siperleri ve garnizonları yadsır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Spiculus Füzeatarı</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Aşırı Yüklemesi</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "21fb6516",
+   "Teyakkuz kazancını artırır."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "255ba9b7",
+   "Prosekütör İletişim Ağı"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "Spiculus Füzeatarı"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Dinleme Karakolu I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Dinleme Karakolu II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Dinleme Karakolu III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "729e8b5f",
+   "Teyakkuz kazancını ve tüm birimlerin verdiği tüm hasarı artırır."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "fb1008f7",
+   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Uzun mesafelidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Cellat Atışı</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "3c52b3f1",
+   "• <indent=3%>Araçlara karşı etkilidir</indent>\n• <indent=3%>Hareket hızını artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Piritit Patlaması</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "62e3862d",
+   "Sagittarum Muhafızlarını, Telemon Ağır Dretnotlarını ve daha fazla araştırmayı açar."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "be2aa5a9",
+   "Pallas Grav Saldırı Araçlarını, Coronus Grav Nakliye Araçlarını ve daha fazla araştırmayı açar."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "8c275357",
+   "Allarus Custodes birimini, Contemptor-Achillus Dretnotlarını ve daha fazla araştırmayı açar."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "Spiculus Füzeatarı"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>Zırhlara karşı etkilidir</indent>\n• <indent=3%>Alan hasarı verir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Aşırı Yüklemesi</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "Plazma Aşırı Yüklemesi"
+  ]
+ }
+}

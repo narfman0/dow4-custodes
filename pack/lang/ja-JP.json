@@ -1,0 +1,805 @@
+{
+ "_comment": "Translation into ja-JP, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Adeptus Custodes": "アデプトゥス・カストーデス",
+  "Trajann Valoris": "トラヤン・ヴァロリス",
+  "Captain-General of the Ten Thousand, bearer of the Watcher's Axe.": "一万の衛士を束ねるキャプテン・ジェネラル。監視者の斧の担い手",
+  "Shield-Captain": "シールドキャプテン",
+  "Master of the stances, sent ahead of the host.": "数々の構えを極め、軍勢に先んじて戦場に立つ",
+  "Allarus Shield-Captain": "アラルス・シールドキャプテン",
+  "Strikes from golden light in Allarus plate.": "アラルスの鎧をまとい、黄金の光の中から襲いかかる",
+  "Shield-Captain on Dawneagle Jetbike": "シールドキャプテン（ドーンイーグル騎乗）",
+  "Leads the charge from the saddle.": "鞍上から突撃の先頭に立つ",
+  "Knight-Centura": "ナイト・センチュラ",
+  "Sister of Silence whose presence smothers the warp.": "その存在だけで歪みを封じるシスター・オヴ・サイレンス",
+  "Vigilance": "警戒",
+  "The Ten Thousand are strongest where they stand watch: ground held is ground sworn to the Emperor.": "一万の衛士は、見張りに立つ地でこそ最も強い。守り抜く地は皇帝に誓った地である",
+  "Purging Heat": "浄化の熱",
+  "Deals more damage and pierces armour better for a duration.": "一定時間、与ダメージとアーマー貫通が増加する",
+  "Short-Range Infantry": "近距離歩兵",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>近距離を得意とする</indent>\n• <indent=3%>分隊をまとめて焼き払う</indent>\n• <indent=3%>歩兵に有効</indent>",
+  "Golden Vigil": "黄金の見張り",
+  "Marked by the Emperor": "皇帝の刻印",
+  "Redeployment Time": "再配置時間",
+  "Storm Bolter Drop Pod": "ストームボルター・ドロップポッド",
+  "Captain-General": "キャプテン・ジェネラル",
+  "Null Grenades": "ヌル・グレネード",
+  "• <indent=3%>Throw a grenade at target enemy, dealing area damage</indent>\n• <indent=3%>Negates cover</indent>": "• <indent=3%>対象の敵にグレネードを投げ、範囲ダメージを与える</indent>\n• <indent=3%>遮蔽物を無効化する</indent>",
+  "Silent Advance": "沈黙の前進",
+  "Moves much faster and deals more damage for a duration.": "一定時間、移動速度が大幅に上がり、与ダメージが増加する",
+  "Praesidium Shields": "プラエシディウム・シールド",
+  "Custodes nearby take less damage. Several squads with it count once.": "周囲のカストーデスの被ダメージが減少する。複数の分隊がいても効果は重複しない",
+  "Adrastus Salvo": "アドラストゥス一斉射撃",
+  "Increases attack speed for a duration.": "一定時間、攻撃速度が上がる",
+  "Warden's Oath": "ウォーデンの誓い",
+  "Takes less damage for a duration.": "一定時間、被ダメージが減少する",
+  "Teleport Strike": "テレポート・ストライク",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "姿を消し、範囲内の指定位置に現れる。合流中の司令官はその場に残る",
+  "Run Them Down": "追い討ち",
+  "Deals more damage to retreating enemies.": "退却中の敵への与ダメージが増加する",
+  "Hit and Run": "一撃離脱",
+  "Moves much faster and takes less damage for a duration.": "一定時間、移動速度が大幅に上がり、被ダメージが減少する",
+  "Flare Shield": "フレアシールド",
+  "Moment Shackle": "刹那の枷",
+  "Enemies in range nearly stand still for a short time: they move and attack far slower.": "短時間、範囲内の敵の動きをほぼ止める。移動速度と攻撃速度が大幅に下がる",
+  "Custodes in range deal more damage for a duration. Several squads count once.": "一定時間、範囲内のカストーデスの与ダメージが増加する。複数の分隊がいても効果は重複しない",
+  "Dreadspear Charge": "ドレッドスピア突撃",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "指定位置に突撃し、当たった敵にダメージを与えてノックダウンさせる",
+  "Spiculus Launcher": "スピクルス・ランチャー",
+  "Launch missiles at target enemy, dealing area damage.": "対象の敵にミサイルを発射し、範囲ダメージを与える",
+  "Culling Stroke": "間引きの一太刀",
+  "Kills a member of target enemy unit. Deals damage to Commanders and machines instead.": "対象の敵ユニットのメンバーを一体殺す。司令官と機械に対してはダメージを与える",
+  "Culling Stroke: Sweep": "間引きの一太刀：薙ぎ払い",
+  "Strike all around the Commander, dealing area damage and knocking down enemies.": "司令官の周囲を薙ぎ払い、範囲ダメージを与えて敵をノックダウンさせる",
+  "Swaps the <b>Culling Stroke</b> ability for <b>Culling Stroke: Sweep</b>. Deals area damage and knocks down enemies.": "アビリティ「<b>間引きの一太刀</b>」が「<b>間引きの一太刀：薙ぎ払い</b>」に変わる。範囲ダメージを与え、敵をノックダウンさせる",
+  "Null Aegis": "ヌル・イージス",
+  "Enemies in range deal less damage for a duration.": "一定時間、範囲内の敵の与ダメージが減少する",
+  "Creeping Dread": "忍び寄る戦慄",
+  "Enemies in range take more damage for a duration.": "一定時間、範囲内の敵の被ダメージが増加する",
+  "Kaptaris Stance": "カプタリスの構え",
+  "Units in range take less damage for a duration.": "一定時間、範囲内のユニットの被ダメージが減少する",
+  "Golden Onslaught": "黄金の猛攻",
+  "Charge towards target location, dealing damage to enemies hit.": "指定位置に突撃し、当たった敵にダメージを与える",
+  "Wrath of the Ten Thousand": "一万の衛士の憤怒",
+  "Increases damage dealt by units in range for a duration.": "一定時間、範囲内のユニットの与ダメージが増加する",
+  "Dacatarai Stance": "ダカタライの構え",
+  "Interceptor Charge": "インターセプターの突撃",
+  "Charge towards target location, damaging and knocking down enemies hit. Detaches unit first.": "指定位置に突撃し、当たった敵にダメージを与えてノックダウンさせる。使用時に合流ユニットは離脱する",
+  "Thoughtmark Signals": "ソートマークの手信号",
+  "Power of the Machine Spirit": "機械精霊の力",
+  "• <indent=3%>Turns the unit into Venatari Custodians</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Venatari Harness</b></indent>": "• <indent=3%>ユニットがヴェナタリ・カストーディアンに変わる</indent>\n• <indent=3%>最大HPが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>ヴェナタリ・ハーネス</b></indent>",
+  "Increases damage dealt by the Commander.": "司令官の与ダメージが増加する",
+  "• <indent=3%>Good versus heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n\nGrants ability:\n• <indent=3%><b>Las-Pulser: Overcharge</b></indent>": "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>ラスパルサー：オーバーチャージ</b></indent>",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Negates cover and garrisons</indent>\n\nGrants ability:\n• <indent=3%><b>Dreadspear Charge</b></indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>遮蔽物と駐屯地を無効化する</indent>\n\nアビリティを付与：\n• <indent=3%><b>ドレッドスピア突撃</b></indent>",
+  "• <indent=3%>Weakens enemies</indent>\n• <indent=3%>Excels in melee</indent>\n• <indent=3%>Empowers allied units</indent>": "• <indent=3%>敵を弱体化させる</indent>\n• <indent=3%>近接攻撃をきわめて得意とする</indent>\n• <indent=3%>味方ユニットを強化する</indent>",
+  "• <indent=3%>High-damage marksman</indent>\n• <indent=3%>Effective at range</indent>\n• <indent=3%>Protects units near him</indent>": "• <indent=3%>高火力の狙撃手</indent>\n• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>周囲のユニットを守る</indent>",
+  "Fire Support Infantry": "火力支援歩兵",
+  "• <indent=3%>Effective at long range</indent>\n• <indent=3%>Fires in salvoes</indent>\n• <indent=3%>Cannot fire while moving</indent>": "• <indent=3%>遠距離を得意とする</indent>\n• <indent=3%>一斉射撃を行う</indent>\n• <indent=3%>移動中は射撃できない</indent>",
+  "• <indent=3%>Effective at all ranges</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can charge</indent>": "• <indent=3%>すべての距離を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>突撃可能</indent>",
+  "• <indent=3%>Excels versus all targets</indent>\n• <indent=3%>Can raise a shield</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>すべての対象にきわめて有効</indent>\n• <indent=3%>シールドを展開可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Strengthens units nearby</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>周囲のユニットを強化する</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can throw grenades</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>遠くからは見えない</indent>\n• <indent=3%>グレネードを投擲可能</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can become Venatari</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>ヴェナタリに変更可能</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>近接攻撃をきわめて得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>周囲のユニットを防護する</indent>",
+  "Jetbike Cavalry": "ジェットバイク騎兵",
+  "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>": "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>機動力が非常に高い</indent>\n• <indent=3%>逃げるユニットを狩る</indent>",
+  "Swift Allarus Muster": "アラルス迅速召集",
+  "Las-Pulser: Overcharge": "ラスパルサー：オーバーチャージ",
+  "Master Strategist": "戦略の達人",
+  "Searing Shot": "灼熱の一射",
+  "Captain's Shield Host": "キャプテンのシールドホスト",
+  "Plasma Overcharge": "プラズマ・オーバーチャージ",
+  "Skyfire Missile Pod": "スカイファイア・ミサイルポッド",
+  "Vigil: Null Ward": "見張り：ヌルの護り",
+  "Conclave: Unyielding": "コンクラーヴェ：不屈",
+  "Allarus Conclave": "アラルス・コンクラーヴェ",
+  "Null Charge": "ヌル・チャージ",
+  "Executioner Shot": "処刑の一射",
+  "Balistus Launcher": "バリストゥス・ランチャー",
+  "Vigilator Superior: Blade and Plasma Pistol": "スーペリア：ブレイド/プラズマピストル",
+  "Sentinel Commander: Falchion and Plasma Pistol": "コマンダー：ファルシオン/プラズマピストル",
+  "Leader: Adrastus Carbine": "リーダー：アドラストゥス・カービン",
+  "Improved Executioner Shot": "処刑の一射（強化）",
+  "Pyrithite Blast": "パイリサイト・ブラスト",
+  "Sentinel Commander: Sentinel Blade": "コマンダー：センチネルブレイド",
+  "Refuse to Fall": "倒れることを拒む者",
+  "Executioner Greatblade": "エクスキューショナー・グレートブレイド",
+  "Vigil: Witch Hunt": "見張り：魔女狩り",
+  "Blinding Speed": "目にも留まらぬ速さ",
+  "Dawneagle Escort": "ドーンイーグル護衛隊",
+  "Marksman Spear Bolters": "狙撃スピアボルター",
+  "Master-crafted Castellan Axe": "名匠のキャステランアックス",
+  "Emergency Teleport Reserve": "緊急テレポート予備戦力",
+  "Centura's Vigil": "センチュラの見張り",
+  "Vigil Medicae": "見張りの医療術",
+  "Sentinel Commander: Castellan Axe": "コマンダー：キャステランアックス",
+  "Interceptor Lance": "インターセプターランス",
+  "Pyrithite Castellan Axe": "パイリサイト・キャステランアックス",
+  "Auramite Plate": "オーラマイトの装甲",
+  "Adrathic Castellan Axe": "アドラシック・キャステランアックス",
+  "Unwavering Sentinel": "揺るぎなき番人",
+  "Arcane Genetic Alchemy": "神秘の遺伝錬金術",
+  "Vigilator Superior: Tempered Greatblade": "スーペリア：鍛え抜かれたグレートブレイド",
+  "Sentinel Commander: Tempered Lance": "コマンダー：鍛え抜かれたランス",
+  "Sentinel Commander: Sentinel Blade and Plasma Pistol": "コマンダー：センチネルブレイド/プラズマピストル",
+  "Guardian Spear": "ガーディアンスピア",
+  "Blessed Promethium": "祝福されしプロメチウム",
+  "Emperor's Judgement": "皇帝の裁き",
+  "Vigilator Superior: Burning Greatblade": "スーペリア：燃え盛るグレートブレイド",
+  "Sentinel Commander: Burning Lance": "コマンダー：燃え盛るランス",
+  "Swift Charge": "迅速突撃",
+  "Lastrum Storm Bolter": "ラストルム・ストームボルター",
+  "Corvae Las-Pulser": "コルヴァエ・ラスパルサー",
+  "Rapid-fire Spear Bolters": "速射スピアボルター",
+  "Twin Arachnus Blaze Cannons": "ツイン・アラクヌス・ブレイズキャノン",
+  "Rites of Warding": "護りの儀式",
+  "Rites of Wrath": "憤怒の儀式",
+  "Castellan Axe": "キャステランアックス",
+  "Master of Ka'tah": "カ＝タの達人",
+  "Golden Bulwark": "黄金の防壁",
+  "Rendax Stance": "レンダクスの構え",
+  "Vigilator Superior: Hammer and Bolt Pistol": "スーペリア：ハンマー/ボルトピストル",
+  "Vigilator Superior: Power Blade and Bolt Pistol": "スーペリア：パワーブレイド/ボルトピストル",
+  "Sentinel Commander: Castellan Axe and Spear Bolter": "コマンダー：キャステランアックス/スピアボルター",
+  "Sentinel Commander: Sentinel Blade and Spear Bolter": "コマンダー：センチネルブレイド/スピアボルター",
+  "Twin Lascannon Mount": "ツイン・ラスキャノン砲架",
+  "Warded Plate": "護法の装甲",
+  "Conclave: Oathbound": "コンクラーヴェ：誓約に縛られし者",
+  "Venatari Harness": "ヴェナタリ・ハーネス",
+  "Swift Execution": "迅速処刑",
+  "Pyrithite Spears": "パイリサイト・スピア",
+  "Sentinel Commander: Pyrithite Spear": "コマンダー：パイリサイト・スピア",
+  "Particle Lance": "パーティクルランス",
+  "Listening Post Reinforcement": "監視哨の増強",
+  "Heavy Plasma Cannon": "ヘヴィ・プラズマキャノン",
+  "Heavy Flamer Mount": "ヘヴィフレイマー砲架",
+  "Fortified Emplacements I": "砲座の要塞化 I",
+  "Fortified Emplacements II": "砲座の要塞化 II",
+  "Hardened Listening Posts I": "監視哨の強化 I",
+  "Hardened Listening Posts II": "監視哨の強化 II",
+  "Hardened Listening Posts III": "監視哨の強化 III",
+  "Veteran Crews": "ベテラン乗員",
+  "Sagittarum Guard Reinforcements": "サギッタルム・ガード増援部隊",
+  "Allarus from Terra": "テラより来たるアラルス",
+  "Call the Venatari": "ヴェナタリ召喚",
+  "Culling Stroke: Stunning": "間引きの一太刀：気絶付与",
+  "Heavy Pyrithite Spears": "ヘヴィ・パイリサイト・スピア",
+  "Auxiliary Grenade Launcher": "サブ・グレネードランチャー",
+  "Listening Post Upgrade I": "監視哨のアップグレード I",
+  "Listening Post Upgrade II": "監視哨のアップグレード II",
+  "Reinforced Bastions": "砦の強化",
+  "Blessed Armour I": "祝福されし装甲 I",
+  "Blessed Armour II": "祝福されし装甲 II",
+  "Blessed Armour III": "祝福されし装甲 III",
+  "Honed Interceptor Lances": "研ぎ澄まされしインターセプターランス",
+  "Word of the Emperor": "皇帝の御言葉",
+  "Shrouding": "隠蔽",
+  "Consecrated Armaments": "聖別されし兵装",
+  "Consecrated Armaments II": "聖別されし兵装 II",
+  "Consecrated Armaments III": "聖別されし兵装 III",
+  "Trials of the Blood Games": "血の競技の試練",
+  "Strike Force Armour": "打撃部隊の装甲",
+  "Rapid Muster": "急速召集",
+  "Golden Example": "黄金の模範",
+  "Orbital Bombardment": "軌道爆撃",
+  "Auspex Scan": "アウスペックス・スキャン",
+  "Vertus Praetors Reinforcements": "ヴェルトゥス・プラエトル増援部隊",
+  "Hall of Guardians Upgrade": "守護者の間のアップグレード",
+  "Forge of the Ten Thousand Upgrade": "一万の鍛造所のアップグレード",
+  "Hall of Armouries Upgrade": "武具の間のアップグレード",
+  "Pyrithite Spear": "パイリサイト・スピア",
+  "Expanded Teleportarium": "テレポータリウムの拡張",
+  "Orion Gunship Strike": "オリオン・ガンシップ空爆",
+  "Eyes of the Emperor": "皇帝の眼",
+  "Adrastus Disintegrators": "アドラストゥス・ディスインテグレイター",
+  "Teleport Reserve": "テレポート予備戦力",
+  "Caladius Grav-Tank": "カラディウス・グラヴタンク",
+  "Medicae Kit": "医療キット",
+  "Twin Plasma Projector": "ツイン・プラズマプロジェクター",
+  "Reinforced Drop Pods": "ドロップポッドの強化",
+  "Improved Concealment": "隠蔽の改良",
+  "Rites of Veterancy": "古参兵の儀式",
+  "Walker Fortitude": "ウォーカーの不屈",
+  "Pallas Grav-Attack": "パラス・グラヴアタック",
+  "Swift Vigil": "迅速なる見張り",
+  "Armed Drop Pods": "ドロップポッドの武装化",
+  "Blessed Hull Plating I": "祝福されし車体装甲 I",
+  "Blessed Hull Plating II": "祝福されし車体装甲 II",
+  "Rites of the Ten Thousand": "一万の衛士の儀式",
+  "Fire on the Advance": "前進射撃",
+  "Warding Fields": "防護フィールド",
+  "Reinforced Wargear": "ウォーギアの強化",
+  "Carapace Armour II": "カラペイス・アーマー II",
+  "Blessed Sarcophagus I": "祝福されし石棺 I",
+  "Blessed Sarcophagus II": "祝福されし石棺 II",
+  "Contemptor-Achillus Dreadnought": "コンテンプター・アキルス・ドレッドノート",
+  "Generator Output I": "発電機の出力 I",
+  "Generator Output II": "発電機の出力 II",
+  "Generator Output III": "発電機の出力 III",
+  "Expanded Reserves": "予備戦力の拡張",
+  "Vigilators": "ヴィジレイター",
+  "Venatari Custodians": "ヴェナタリ・カストーディアン",
+  "Archivum": "記録保管庫",
+  "Plasma Generator": "プラズマ発電機",
+  "Captain-General's Command": "キャプテン・ジェネラルの号令",
+  "Swift Capture": "迅速制圧",
+  "Swift Capture II": "迅速制圧 II",
+  "Plasma Conduits I": "プラズマ導管 I",
+  "Plasma Conduits II": "プラズマ導管 II",
+  "Plasma Conduits III": "プラズマ導管 III",
+  "Rapid Reserves": "急速予備戦力",
+  "Coronus Grav-Carrier": "コロヌス・グラヴキャリアー",
+  "Listening Post": "監視哨",
+  "Custodian Guard": "カストーディアンガード",
+  "Teleportarium": "テレポータリウム",
+  "Captain-General's Presence": "キャプテン・ジェネラルの威容",
+  "Custodian Guard (Sentinel Blades)": "カストーディアンガード（ブレイド）",
+  "Sagittarum Guard": "サギッタルム・ガード",
+  "Allarus Custodians": "アラルス・カストーディアン",
+  "Hall of Guardians": "守護者の間",
+  "Forge of the Ten Thousand": "一万の鍛造所",
+  "Hall of Armouries": "武具の間",
+  "Sentinel Turret": "センチネル・タレット",
+  "Auric Bunker": "黄金のバンカー",
+  "Unbending Will": "不撓の意志",
+  "Prosecutors": "プロセキューター",
+  "Custodian Guard (Pyrithite Spears)": "カストーディアンガード（パイリサイト）",
+  "Vertus Praetors": "ヴェルトゥス・プラエトル",
+  "Telemon Heavy Dreadnought": "テレモン・ヘヴィドレッドノート",
+  "Power Node": "電力ノード",
+  "Sentinel Commanders": "センチネル・コマンダー",
+  "Custodian Wardens": "カストーディアン・ウォーデン",
+  "Orbital Drop Pod": "軌道ドロップポッド",
+  "Golden Bastion": "黄金の砦",
+  "Shield Host": "シールドホスト",
+  "Aquilan Shield": "アクィラン・シールド",
+  "Dread Host": "ドレッドホスト",
+  "Emissaries Imperatus": "エミッサリー・インペラトゥス",
+  "Shadowkeepers": "シャドウキーパー",
+  "Sisters of Silence": "シスター・オヴ・サイレンス",
+  "Solar Watch": "ソーラーウォッチ",
+  "Custodian Sentinel": "カストーディアン・センチネル",
+  "Custodian Warden": "カストーディアン・ウォーデン",
+  "Sagittarum": "サギッタルム",
+  "Venatari": "ヴェナタリ",
+  "Allarus": "アラルス",
+  "Praetor": "プラエトル",
+  "Prosecutor": "プロセキューター",
+  "Vigilator": "ヴィジレイター",
+  "Achillus": "アキルス",
+  "Telemon": "テレモン",
+  "Pallas": "パラス",
+  "Caladius": "カラディウス",
+  "Coronus": "コロヌス",
+  "Trajann": "トラヤン",
+  "Shield Captain": "シールドキャプテン",
+  "Allarus Captain": "アラルス・キャプテン",
+  "Dawneagle Captain": "ドーンイーグル・キャプテン",
+  "Knight Centura": "ナイト・センチュラ",
+  "Headquarters": "本拠地",
+  "Barracks": "兵舎",
+  "Machine Shrine": "機械の祭殿",
+  "Hall": "広間",
+  "Librarium": "司書館",
+  "Teleporter": "テレポーター",
+  "Generator": "発電機",
+  "Powernode": "電力ノード",
+  "Turret": "タレット",
+  "Bunker": "バンカー",
+  "Guard Pyrithite": "ガード（パイリサイト）",
+  "Guard Vexilla": "ガード（ヴェクシラ）",
+  "Sentinel Leader": "センチネル・リーダー",
+  "Warden Leader": "ウォーデン・リーダー",
+  "Sagittarum Leader": "サギッタルム・リーダー",
+  "Venatari Leader": "ヴェナタリ・リーダー",
+  "Allarus Leader": "アラルス・リーダー",
+  "Prosecutor Leader": "プロセキューター・リーダー",
+  "Vigilator Leader": "ヴィジレイター・リーダー",
+  "Guard Leader Pyrithite": "ガード・リーダー（パイリサイト）",
+  "Allarus Pyrithite": "アラルス（パイリサイト）",
+  "Allarus Captain Spear": "アラルス・キャプテン（スピア）",
+  "Telemon Fist": "テレモン（フィスト）"
+ },
+ "borrowed": {
+  "bdg_spm_droppod_stormbolter_s1_name": [
+   "655929dd",
+   "軌道ドロップポッド"
+  ],
+  "bdg_spm_hq_s1_name": [
+   "409ce9ba",
+   "黄金の砦"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "監視哨 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "3589b943",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>ツイン・ラストルム・ボルトキャノン装備</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "監視哨 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "5ca24ab7",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>ツイン・ラスキャノン装備</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "監視哨 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "3103cbd8",
+   "守護者の間"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "3103cbd8",
+   "守護者の間"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "be876e95",
+   "一万の鍛造所"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "be876e95",
+   "一万の鍛造所"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "18006d35",
+   "武具の間"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "18006d35",
+   "武具の間"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "9babf0ee",
+   "テレポータリウム"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "c0415d3c",
+   "記録保管庫"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "55b643f7",
+   "黄金のバンカー"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "55b643f7",
+   "黄金のバンカー"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "03393b37",
+   "センチネル・タレット"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "03393b37",
+   "センチネル・タレット"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "3f171662",
+   "アップグレード済みの以下の建造物が必要：武具の間"
+  ],
+  "rec_spm_build_production1": [
+   "180b1ecc",
+   "守護者の間を建設する"
+  ],
+  "rec_spm_build_production2": [
+   "1907e706",
+   "一万の鍛造所を建設する"
+  ],
+  "rec_spm_build_production3": [
+   "0e1656e6",
+   "武具の間を建設する"
+  ],
+  "rec_spm_build_production3_plain": [
+   "e5a7302b",
+   "建設して軍勢の精鋭を生産可能にする"
+  ],
+  "rec_spm_build_redeployment": [
+   "b1382e61",
+   "テレポータリウムを建設する"
+  ],
+  "rec_spm_build_researchcenter": [
+   "4218dbb4",
+   "記録保管庫を建設する"
+  ],
+  "rec_spm_research_production1_s1": [
+   "504bbb9c",
+   "研究が利用可能：守護者の間"
+  ],
+  "rec_spm_research_production1_s2": [
+   "504bbb9c",
+   "研究が利用可能：守護者の間"
+  ],
+  "rec_spm_research_production2_s1": [
+   "b9589e04",
+   "研究が利用可能：一万の鍛造所"
+  ],
+  "rec_spm_research_production2_s2": [
+   "b9589e04",
+   "研究が利用可能：一万の鍛造所"
+  ],
+  "rec_spm_research_production3_s1": [
+   "c6c88229",
+   "研究が利用可能：武具の間"
+  ],
+  "rec_spm_research_production3_s2": [
+   "c6c88229",
+   "研究が利用可能：武具の間"
+  ],
+  "rec_spm_research_researchcenter": [
+   "12c84945",
+   "研究が利用可能：記録保管庫"
+  ],
+  "rec_spm_upgrade_production1": [
+   "dc84436b",
+   "アップグレードが利用可能：守護者の間"
+  ],
+  "rec_spm_upgrade_production2": [
+   "7d3c9500",
+   "アップグレードが利用可能：一万の鍛造所"
+  ],
+  "rec_spm_upgrade_production3": [
+   "c24b752c",
+   "アップグレードが利用可能：武具の間"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "5ce51971",
+   "武具の間が生産したユニットの与ダメージが増加する"
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "3e52e152",
+   "ヴェルトゥス・プラエトルの近接攻撃の与ダメージが増加する"
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "696d65b1",
+   "アラルス・カストーディアンの生産時間と、予備戦力での生産時間が大幅に短縮される"
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "32e0f713",
+   "武具の間が生産したユニットの獲得経験値が増加する"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "feecf762",
+   "守護者の間が生産するユニットの生産時間が短縮される"
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ed86ade7",
+   "テレポータリウムの最大容量が増加する"
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "b6e97843",
+   "予備戦力とテレポータリウムから出るユニットの配置時間が短縮される\n\n黄金の砦の範囲外に建てる建造物の追加配置時間がなくなる"
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "95980ddf",
+   "以下のユニットのアーマーが強化される\n• <indent=3%>プロセキューター</indent>\n• <indent=3%>カストーディアンガード</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "dd201a41",
+   "以下のユニットの無敵セーヴ率が上がる\n• <indent=3%>コンテンプター・アキルス・ドレッドノート</indent>\n• <indent=3%>パラス・グラヴアタックとカラディウス・グラヴタンク</indent>\n• <indent=3%>コロヌス・グラヴキャリアー</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "e7eb268d",
+   "以下のユニットの最大HPが強化される\n• <indent=3%>プロセキューター</indent>\n• <indent=3%>サギッタルム・ガード</indent>\n• <indent=3%>テレモン・ヘヴィドレッドノート</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "監視哨とビークルの最大HPが増加する"
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "d7ea4a97",
+   "守護者の間と武具の間が生産する全ユニットが、ベテラン度1で登場する\n\n以下には適用されない\n• <indent=3%>コンテンプター・アキルス・ドレッドノート</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "63a4f0e8",
+   "一万の鍛造所が生産する全ユニットが、ベテラン度1で登場する"
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "91435a12",
+   "以下のユニットの最大HPが強化される\n• <indent=3%>テレモン・ヘヴィドレッドノート</indent>\n• <indent=3%>コンテンプター・アキルス・ドレッドノート</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "ac63f339",
+   "ヴェナタリ・ハーネス"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "灼熱の一射"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "灼熱の一射"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "0210cb63",
+   "間引きの一太刀"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "035d8fb7",
+   "スピクルス・ランチャー"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "プラズマ・オーバーチャージ"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "21fb6516",
+   "警戒の獲得量が増加する"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "255ba9b7",
+   "プロセキューター通信装置"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "灼熱の一射"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "035d8fb7",
+   "スピクルス・ランチャー"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "0d500f79",
+   "カストーディアンの全ユニットの与ダメージが増加し、被ダメージが減少する"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "729e8b5f",
+   "警戒の獲得量と、全ユニットのすべての与ダメージが増加する"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "f78991b3",
+   "パイリサイト・ブラスト"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "f78991b3",
+   "パイリサイト・ブラスト"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "421916dd",
+   "処刑の一射"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "035d8fb7",
+   "スピクルス・ランチャー"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "プラズマ・オーバーチャージ"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "e78d18c6",
+   "オリオン・ガンシップが指定位置を爆撃し、範囲内のすべてにダメージを与える"
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "e597176c",
+   "指定位置にアラルス・カストーディアンを配置する"
+  ],
+  "tooltip_vet_spm_content": [
+   "888db7a0",
+   "ユニットは戦闘で経験値を獲得する。経験値が一定の値に達するとベテラン度が上がる\n\nベテラン度が上がるごとに、ユニットの最大HPが増加する\n\nカストーディアンのユニットは、ベテラン度が上がるごとに与ダメージも増加する"
+  ],
+  "tooltip_vet_spm_title": [
+   "659464ad",
+   "カストーディアンのベテラン度"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "83277b1a",
+   "ヴィジレイター"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "83277b1a",
+   "ヴィジレイター"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "093c5899",
+   "カストーディアンガード（ブレイド）"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "5f0cafcf",
+   "シールドキャプテン（ドーンイーグル騎乗）"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "44413723",
+   "ナイト・センチュラ"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "1eafe67e",
+   "コンテンプター・アキルス・ドレッドノート"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "1eafe67e",
+   "コンテンプター・アキルス・ドレッドノート"
+  ],
+  "unit_spm_droppod_stormbolter_name": [
+   "655929dd",
+   "軌道ドロップポッド"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "12de3e7a",
+   "サギッタルム・ガード"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "12de3e7a",
+   "サギッタルム・ガード"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "a14c72bc",
+   "カストーディアン・ウォーデン"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "677269e6",
+   "パラス・グラヴアタック"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "10cd8130",
+   "カラディウス・グラヴタンク"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "f7dc6a69",
+   "プロセキューター"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "ce7d0fcb",
+   "カストーディアンガード"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "ce7d0fcb",
+   "カストーディアンガード"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "985acd4d",
+   "テレモン・ヘヴィドレッドノート"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "985acd4d",
+   "テレモン・ヘヴィドレッドノート"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "8647b624",
+   "ヴェルトゥス・プラエトル"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "1215076e",
+   "シールドキャプテン"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "a0b879d4",
+   "コロヌス・グラヴキャリアー"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "a0b879d4",
+   "コロヌス・グラヴキャリアー"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "950c1cb4",
+   "アラルス・シールドキャプテン"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "950c1cb4",
+   "アラルス・シールドキャプテン"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "950c1cb4",
+   "アラルス・シールドキャプテン"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "acc7d04c",
+   "アラルス・カストーディアン"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>灼熱の一射</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "640773ba",
+   "• <indent=3%>ユニットの装備がアップグレードされる</indent>\n• <indent=3%>最大HPが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>ヴェナタリ・ハーネス</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>灼熱の一射</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "0210cb63",
+   "間引きの一太刀"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "3647c9e8",
+   "アビリティ「<b>間引きの一太刀</b>」が「<b>間引きの一太刀：薙ぎ払い</b>」にアップグレードされる。効果範囲が拡大する"
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "スピクルス・ランチャー"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "e733e27a",
+   "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>遮蔽物と駐屯地を無効化する</indent>\n\nアビリティを付与：\n• <indent=3%><b>スピクルス・ランチャー</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>プラズマ・オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "21fb6516",
+   "警戒の獲得量が増加する"
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "255ba9b7",
+   "プロセキューター通信装置"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>灼熱の一射</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "スピクルス・ランチャー"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "監視哨 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "監視哨 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "監視哨 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "729e8b5f",
+   "警戒の獲得量と、全ユニットのすべての与ダメージが増加する"
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "fb1008f7",
+   "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>射程が長い</indent>\n\nアビリティを付与：\n• <indent=3%><b>処刑の一射</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "3c52b3f1",
+   "• <indent=3%>ビークルに有効</indent>\n• <indent=3%>移動速度が上がる</indent>\n\nアビリティを付与：\n• <indent=3%><b>パイリサイト・ブラスト</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "62e3862d",
+   "サギッタルム・ガード、テレモン・ヘヴィドレッドノート、追加の研究が解除される"
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "be2aa5a9",
+   "パラス・グラヴアタック、コロヌス・グラヴキャリアー、追加の研究が解除される"
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "8c275357",
+   "アラルス・カストーディアン、コンテンプター・アキルス・ドレッドノート、追加の研究が解除される"
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "035d8fb7",
+   "スピクルス・ランチャー"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>アーマーに有効</indent>\n• <indent=3%>範囲ダメージを与える</indent>\n\nアビリティを付与：\n• <indent=3%><b>プラズマ・オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "プラズマ・オーバーチャージ"
+  ]
+ }
+}
