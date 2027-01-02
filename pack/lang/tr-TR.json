@@ -83,6 +83,7 @@
   "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Yakın dövüşte çok iyi</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Birimlere kalkan olur</indent>",
   "Jetbike Cavalry": "Jet Motosikletli Süvari",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>": "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Çok hareketli</indent>\n• <indent=3%>Kaçan birimleri avlar</indent>",
+  "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>": "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>",
   "Swift Allarus Muster": "Süratli Allarus İçtiması",
   "Las-Pulser: Overcharge": "Lazatım Silahı: Aşırı Yükleme",
   "Master Strategist": "Usta Stratejist",
@@ -700,10 +701,6 @@
   "unit_spm_invictor_incendium_default_role": [
    "b41da2c0",
    "Piyade Avcısı"
-  ],
-  "unit_spm_invictor_twinautocannon_description": [
-   "f68976bf",
-   "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "985acd4d",

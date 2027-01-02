@@ -83,6 +83,7 @@
   "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Excellent en mêlée</indent>\n• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Abrite les alliés</indent>",
   "Jetbike Cavalry": "Cavalerie sur motojets",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>": "• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Très grande mobilité</indent>\n• <indent=3%>Traque les fuyards</indent>",
+  "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>": "• <indent=3%>Bon contre le blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Grande mobilité</indent>",
   "Swift Allarus Muster": "Mobilisation rapide d'Allarus",
   "Las-Pulser: Overcharge": "Pulseur laser : Surcharge",
   "Master Strategist": "Maître stratège",
@@ -704,10 +705,6 @@
   "unit_spm_invictor_incendium_default_role": [
    "b41da2c0",
    "Anti-infanterie"
-  ],
-  "unit_spm_invictor_twinautocannon_description": [
-   "f68976bf",
-   "• <indent=3%>Bon contre le blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Grande mobilité</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "985acd4d",

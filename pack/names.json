@@ -145,7 +145,8 @@
   "unit_cus_asintercessor_sgt-hammer_description": "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can become Venatari</indent>",
   "unit_cus_bladeguard_default_description": "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>",
   "unit_cus_outrider_standard_default_role": "Jetbike Cavalry",
-  "unit_cus_outrider_standard_default_description": "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>"
+  "unit_cus_outrider_standard_default_description": "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>",
+  "unit_cus_invictor_twinautocannon_description": "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>"
  },
  "prefixes": {
   "unit_cus_infiltrat": "Prosecutors",

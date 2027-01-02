@@ -83,6 +83,7 @@
   "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Świetne w zwarciu</indent>\n• <indent=3%>Dobre na każdy cel</indent>\n• <indent=3%>Osłania sojuszników</indent>",
   "Jetbike Cavalry": "Kawaleria na Ścigaczach",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>": "• <indent=3%>Dobre na piechotę</indent>\n• <indent=3%>Ogromna mobilność</indent>\n• <indent=3%>Ściga uciekinierów</indent>",
+  "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>": "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Wysoka mobilność</indent>",
   "Swift Allarus Muster": "Szybki Zaciąg Allarus",
   "Las-Pulser: Overcharge": "Pulser Laserowy: Przeciążenie",
   "Master Strategist": "Mistrz Strategii",
@@ -712,10 +713,6 @@
   "unit_spm_invictor_incendium_default_role": [
    "b41da2c0",
    "Kroczący na piechotę"
-  ],
-  "unit_spm_invictor_twinautocannon_description": [
-   "f68976bf",
-   "• <indent=3%>Dobre na pancerz</indent>\n• <indent=3%>Dobre na pojazdy</indent>\n• <indent=3%>Wysoka mobilność</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "985acd4d",

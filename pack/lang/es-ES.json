@@ -83,6 +83,7 @@
   "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Shields units nearby</indent>": "• <indent=3%>Demoledor de cerca</indent>\n• <indent=3%>Bueno contra todo</indent>\n• <indent=3%>Escuda a los aliados</indent>",
   "Jetbike Cavalry": "Caballería en moto a reacción",
   "• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>\n• <indent=3%>Hunts fleeing units</indent>": "• <indent=3%>Bueno: infantería</indent>\n• <indent=3%>Movilidad muy alta</indent>\n• <indent=3%>Da caza a fugitivos</indent>",
+  "• <indent=3%>Breaks heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>\n• <indent=3%>High mobility</indent>": "• <indent=3%>Bueno contra blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Movilidad alta</indent>",
   "Swift Allarus Muster": "Movilización rápida de Allarus",
   "Las-Pulser: Overcharge": "Pulsador láser: Sobrecarga",
   "Master Strategist": "Maestro estratega",
@@ -708,10 +709,6 @@
   "unit_spm_invictor_incendium_default_name": [
    "985acd4d",
    "Dreadnought Pesado Telemon"
-  ],
-  "unit_spm_invictor_twinautocannon_description": [
-   "f68976bf",
-   "• <indent=3%>Bueno contra blindaje</indent>\n• <indent=3%>Bueno: vehículos</indent>\n• <indent=3%>Movilidad alta</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "985acd4d",
