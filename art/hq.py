@@ -1,6 +1,6 @@
 """hq.py -- <hq.glb> <guard.glb> <out dir>: the headquarters with giant Guard statues: one mesh, one double-width sheet (left: building, right: statue).
 
-The building comes with its skeleton and clips (dow4-factions tools/remake/staged.py); the statues follow its joints statue0 to statue4, so they are set up last."""
+The building comes with its skeleton and clips (dow4-factions tools/remake/addstages.py); the statues follow its joints statue0 to statue4, so they are set up last."""
 import bpy, sys, os
 import numpy as np
 from mathutils import Vector, Matrix

@@ -1,4 +1,4 @@
-"""The buildings of the Custodes in the pack: those of the Inquisition (its art/buildings) in gold, with a still golden light and without smoke. See dow4-factions tools/remake/staged_install.py."""
+"""The buildings of the Custodes in the pack: those of the Inquisition (its art/buildings) in gold, with a still golden light and without smoke. See dow4-factions tools/remake/addstages_install.py."""
 import os
 import runpy
 
