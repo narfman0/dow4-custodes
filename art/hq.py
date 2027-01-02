@@ -1,4 +1,6 @@
-"""hq.py -- <hq.glb> <guard.glb> <out dir>: the headquarters with giant Guard statues: one mesh, one double-width sheet (left: building, right: statue)"""
+"""hq.py -- <hq.glb> <guard.glb> <out dir>: the headquarters with giant Guard statues: one mesh, one double-width sheet (left: building, right: statue).
+
+The building comes with its skeleton and clips (dow4-factions tools/remake/staged.py); the statues follow its joints statue0 to statue4, so they are set up last."""
 import bpy, sys, os
 import numpy as np
 from mathutils import Vector, Matrix
@@ -29,7 +31,11 @@ def pics(o):
                 st += [l.from_node for i in n.inputs for l in i.links]
         d = dict(base=img(b.inputs["Base Color"]), normal=img(b.inputs["Normal"]), orm=img(b.inputs["Roughness"])); break
     return d
-H = load(hq); ph = pics(H); G = load(gu); pg = pics(G); print("PART", len(H.data.polygons), len(G.data.polygons), ph, pg)
+def rigged(f):
+    """The building as it is, on its skeleton in rest pose, with all its clips."""
+    old = set(bpy.data.objects); bpy.ops.import_scene.gltf(filepath=f); new = [o for o in bpy.data.objects if o not in old]; a = next(o for o in new if o.type == "ARMATURE"); a.data.pose_position = "REST"
+    ms = [o for o in new if o.type == "MESH" and not o.name.startswith("Icosphere")]; [bpy.data.objects.remove(o) for o in new if o.type == "MESH" and o not in ms]; assert len(ms) == 1, ms; bpy.context.view_layer.update(); print("PART clips", [x.name for x in bpy.data.actions], "world", [round(v, 3) for r in ms[0].matrix_world for v in r]); return ms[0], a
+H, ARM = rigged(hq); ACTS = list(bpy.data.actions); ph = pics(H); G = load(gu); pg = pics(G); [bpy.data.actions.remove(x) for x in list(bpy.data.actions) if x not in ACTS]; print("PART", len(H.data.polygons), len(G.data.polygons), ph, pg)
 # the statue: thinner mesh, smooth
 m = G.modifiers.new("d", "DECIMATE"); m.ratio = .4; bpy.context.view_layer.objects.active = G; bpy.ops.object.modifier_apply(modifier="d")
 def uv(o, k):
@@ -37,16 +43,19 @@ def uv(o, k):
 uv(H, 0); uv(G, .5); bpy.context.view_layer.update(); dg = bpy.context.evaluated_depsgraph_get()
 def ground(x, y): ok, p, n, *_ = sc.ray_cast(dg, Vector((x, y, 60)), Vector((0, 0, -1))); return p.z if ok else 0
 G.hide_set(True); G.hide_viewport = True; bpy.context.view_layer.update(); dg = bpy.context.evaluated_depsgraph_get()
-b = [Vector(c) for c in H.bound_box]; lo = [min(p[i] for p in b) for i in range(3)]; hi = [max(p[i] for p in b) for i in range(3)]; print("PART box", [round(v, 2) for v in lo + hi]); roof = ground(0, 0); print("PART roof", round(roof, 2))
+b = [Vector(c) for c in H.bound_box]; lo = [min(p[i] for p in b) for i in range(3)]; hi = [max(p[i] for p in b) for i in range(3)]; print("PART box", [round(v, 2) for v in lo + hi]); roof = ground(.15, .15); print("PART roof", round(roof, 2))
 G.hide_viewport = False; G.hide_set(False); parts = [H]; gold = None
 def plinth(x, y, z, r, h):
     bpy.ops.mesh.primitive_cylinder_add(vertices=8, radius=r, depth=h, location=(x, y, z + h / 2)); o = bpy.context.object; bpy.ops.object.transform_apply(location=True, rotation=True, scale=True); u = o.data.uv_layers.active.data
     for i in range(len(u)): u[i].uv = SPOT
-    parts.append(o)
+    parts.append(o); follow(o)
+def follow(o):
+    o.vertex_groups.clear(); g = o.vertex_groups.new(name=f"statue{(len(parts) - 2) // 2}"); g.add(range(len(o.data.vertices)), 1.0, "REPLACE")
 # a plain gold point of the statue sheet for the plinths
-im = pg["base"]; px = np.array(im.pixels[:]).reshape(im.size[1], im.size[0], 4)[::16, ::16, :3]; s = np.linalg.norm(px - np.array((.55, .40, .17)), axis=2); j, i = np.unravel_index(s.argmin(), s.shape); SPOT = ((i * 16 + 8) / im.size[0] * .5 + .5, (j * 16 + 8) / im.size[1])
-for x, y, z, sz, turn in ((0, 0, roof, 1.95, 0), (-4.1, -5.0, 0, 1.6, 0), (4.1, -5.0, 0, 1.6, 0), (-4.1, 5.0, 0, 1.6, 180), (4.1, 5.0, 0, 1.6, 180)):
-    h = .5 if z else .9; plinth(x, y, z, .75 * sz, h); o = G.copy(); o.data = G.data.copy(); sc.collection.objects.link(o); o.data.transform(Matrix.Translation((x, y, z + h)) @ Matrix.Rotation(np.radians(turn), 4, "Z") @ Matrix.Scale(sz, 4)); parts.append(o)
+im = pg["base"]; px = np.array(im.pixels[:]).reshape(im.size[1], im.size[0], 4)[:, :, :3]; n = 16; q = px[:im.size[1] // n * n, :im.size[0] // n * n].reshape(im.size[1] // n, n, im.size[0] // n, n, 3)
+s = np.linalg.norm(q.mean((1, 3)) - np.array((.55, .40, .17)), axis=2) + 2 * q.std((1, 3)).max(-1); j, i = np.unravel_index(s.argmin(), s.shape); SPOT = ((i * n + n / 2) / im.size[0] * .5 + .5, (j * n + n / 2) / im.size[1])
+for x, y, z, sz, turn in ((0, 0, roof, 1.95, 0), (-4.1, -5.0, lo[2], 1.6, 0), (4.1, -5.0, lo[2], 1.6, 0), (-4.1, 5.0, lo[2], 1.6, 180), (4.1, 5.0, lo[2], 1.6, 180)):
+    h = .5 if z > 0 else 1.3; plinth(x, y, z, .75 * sz, h); o = G.copy(); o.data = G.data.copy(); sc.collection.objects.link(o); o.data.transform(Matrix.Translation((x, y, z + h)) @ Matrix.Rotation(np.radians(turn), 4, "Z") @ Matrix.Scale(sz, 4)); parts.append(o); follow(o)
 bpy.data.objects.remove(G)
 for d, k in ((ph, "h"), (pg, "g")):
     for n, i in d.items():
@@ -79,6 +88,18 @@ bpy.ops.object.select_all(action="DESELECT")
 for o in parts:
     o.data.materials.clear(); o.data.materials.append(M); o.data.uv_layers.active.name = "UVMap"; o.select_set(True)
     for l in [x for x in o.data.uv_layers if x != o.data.uv_layers.active]: o.data.uv_layers.remove(l)
-bpy.context.view_layer.objects.active = H; bpy.ops.object.join(); H.name = "bld_hq"
+bpy.context.view_layer.objects.active = H; bpy.ops.object.join(); H.name = "bld_hq"; bpy.context.view_layer.update(); ARM.data.pose_position = "POSE"
 b = [Vector(c) for c in H.bound_box]; print("PART box", [round(f(p[i] for p in b), 2) for f in (min, max) for i in range(3)], len(H.data.polygons))
-bpy.ops.export_scene.gltf(filepath=f"{out}/bld_hq.glb", use_selection=True, export_yup=True, export_animations=False); print("PART done")
+ARM.select_set(True)
+if ARM.animation_data:
+    for t in list(ARM.animation_data.nla_tracks): ARM.animation_data.nla_tracks.remove(t)
+for b in ARM.pose.bones: b.matrix_basis = Matrix.Identity(4)
+# a stage clip names only the joints it moves; the export would write the others as the last clip left them: they get one key in the finished building's place
+for act in ACTS:
+    ARM.animation_data_create(); ARM.animation_data.action = act; ARM.animation_data.action_slot = act.slots[0]; have = {c.data_path.split('"')[1] for l in act.layers for st in l.strips for bag in st.channelbags for c in bag.fcurves if '"' in c.data_path}
+    for b in ARM.pose.bones:
+        if b.name in have: continue
+        b.rotation_mode = "QUATERNION"; b.matrix_basis = Matrix.Identity(4)
+        for k in ("location", "rotation_quaternion", "scale"): b.keyframe_insert(k, frame=act.frame_range[0])
+    print("PART clip", act.name, len(have), "joints of its own of", len(ARM.pose.bones))
+bpy.ops.export_scene.gltf(filepath=f"{out}/bld_hq.glb", use_selection=True, export_yup=True, export_animations=True, export_animation_mode="ACTIONS", export_force_sampling=True, export_optimize_animation_size=False, export_def_bones=False, export_rest_position_armature=False); print("PART done")

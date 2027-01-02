@@ -29,6 +29,5 @@ for n in ("bld_teleporter", "bld_turret", "bld_bunker"):
 h = f"{REPO}/out/hq/bld_hq.glb"
 if os.path.exists(h):
     old = share("bld_hq", (2048, 2048)) if not os.path.exists(f"{REPO}/out/hq/share.npy") else np.load(f"{REPO}/out/hq/share.npy"); np.save(f"{REPO}/out/hq/share.npy", old); doc, blob = read_glb(h); k, a = pic(doc, blob); st = a[:, 2048:]; w = np.clip(np.minimum((st @ LUM) / (first[0] @ LUM), (st / np.maximum(first[0], .04)).min(-1)), 0, 1); q = np.zeros(a.shape, np.float32); q[:, :2048] = old; q[:, 2048:, 0] = w; new["bld_hq"] = q; shutil.copy(h, f"{REPO}/out/remake/bld_hq/bld_hq.glb")
-    m = json.load(open(f"{REPO}/pack/mapping.json")); m["models"]["bld_hq"]["height"] = 28.9; json.dump(m, open(f"{REPO}/pack/mapping.json", "w"), indent=2); open(f"{REPO}/pack/mapping.json", "a").write("\n")
 subprocess.run(["/usr/bin/python3", f"{TOOLS}/pack_models.py", REPO, "--force", *new], check=True)
 for n, q in new.items(): pack_paint.write(f"{REPO}/out/models/{n}.paint", q)
